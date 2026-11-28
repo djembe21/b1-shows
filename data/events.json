@@ -1,205 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "doors": "18:30",
-    "start": "19:00",
-    "title": "Thursday Vibes",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Sern",
-      "Mandarin Juice",
-      "Sayang",
-      "Other",
-      "Lego",
-      "James Kiss"
-    ],
-    "lineup_ko": [
-      "Sern",
-      "만다린쥬스",
-      "사양",
-      "아더",
-      "레고",
-      "제임스키스"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "rock",
-      "punk",
-      "pop"
-    ],
-    "notes": "Door sales only, no advance booking. Under-19s must leave by 22:00 unless with a guardian. Caption also says 8pm.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgCu7TuS1Ur/",
-        "posted": "2026-11-22T20:51:11+09:00"
-      }
-    ],
-    "id": "1a407bcf2174",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-11-26",
-    "doors": null,
-    "start": "23:00",
-    "title": "Eurobash",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "DJ Eddie"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "pop"
-    ],
-    "notes": "No cover. European hits and party anthems, DJ Eddie all night.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgADFBeyvrm/",
-        "posted": "2026-11-21T19:54:08+09:00"
-      }
-    ],
-    "id": "645e8dc8aeb5",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-11-26",
-    "doors": "19:00",
-    "start": "20:00",
-    "title": "Thursday Music Life",
-    "title_ko": "목요음악생활",
-    "venue": "Channel 1969",
-    "venue_ko": "채널1969",
-    "venue_handle": "channel1969.seoul",
-    "area": "Yeonnam",
-    "city": "Seoul",
-    "lineup": [
-      "Gneuldance",
-      "Nazare"
-    ],
-    "lineup_ko": [
-      "그늘춤",
-      "나자레"
-    ],
-    "price": "₩10,000",
-    "ticket_url": null,
-    "genres": [],
-    "notes": "Sets at 20:00 and 21:00. Bookable via Naver Reservation.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "channel1969.seoul",
-        "url": "https://www.instagram.com/p/Dfg-nK8PCX3/",
-        "posted": "2026-11-09T18:11:58+09:00"
-      }
-    ],
-    "id": "86a3290f6917",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-11-26",
-    "doors": null,
-    "start": "20:00",
-    "title": "SoundDog 4 Days",
-    "title_ko": "송하연 Quartet",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Song Hayeon",
-      "Hayeon Song (drums)",
-      "Junseo Park (tenor sax)",
-      "Yan Kim (piano)",
-      "Hangook Jeon (bass)"
-    ],
-    "lineup_ko": [
-      "송하연",
-      "박준서",
-      "Yan Kim",
-      "전한국"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/reel/DgFTsz8SOfC/",
-        "posted": "2026-11-23T20:48:04+09:00"
-      },
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgKl-vIyL0X/",
-        "posted": "2026-11-25T22:03:39+09:00"
-      }
-    ],
-    "id": "9d26f8dbf02b",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-26T06:54:47+09:00"
-  },
-  {
-    "date": "2026-11-26",
-    "doors": null,
-    "start": "19:00",
-    "title": "Jazz Live Show",
-    "title_ko": null,
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Lee Dohyun and Friends",
-      "Hwang Inseon Quartet"
-    ],
-    "lineup_ko": [
-      "이도현",
-      "황인선 QUARTET"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DgL09eDE0Ve/",
-        "posted": "2026-11-26T09:33:44+09:00"
-      }
-    ],
-    "id": "7dd525e28645",
-    "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
-  },
-  {
     "date": "2026-11-27",
     "doors": null,
     "start": "23:00",
@@ -702,18 +502,25 @@
     "date": "2026-11-28",
     "doors": null,
     "start": "20:00",
-    "title": null,
-    "title_ko": null,
+    "title": "Jazz Live Show!",
+    "title_ko": "해방촌 서브라이엇 재즈 라이브",
     "venue": "Subriot",
     "venue_ko": "서브라이엇 HBC",
     "venue_handle": "subriot_hbc",
     "area": "Haebangchon",
     "city": "Seoul",
     "lineup": [
-      "Gritty Kitty"
+      "Gritty Kitty",
+      "Jin Kim Quintet",
+      "BB Collective",
+      "YUUE SAN",
+      "Noah Lee Quartet"
     ],
     "lineup_ko": [
-      "그리티 키티"
+      "그리티 키티",
+      "진 김 퀸텟",
+      "BB 컬렉티브",
+      "노아 리 쿼텟"
     ],
     "price": "Free",
     "ticket_url": null,
@@ -723,17 +530,22 @@
       "funk"
     ],
     "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.93,
+    "confidence": 0.95,
     "sources": [
       {
         "handle": "subriot_hbc",
         "url": "https://www.instagram.com/p/Df9VRY_k6g4/",
         "posted": "2026-11-20T18:27:28+09:00"
+      },
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DgQ_Qt9E-wB/",
+        "posted": "2026-11-28T09:39:56+09:00"
       }
     ],
     "id": "a01cc79b095c",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-11-29T06:41:57+09:00"
   },
   {
     "date": "2026-11-28",
@@ -901,6 +713,46 @@
     "id": "ddbf5b79ab96",
     "first_seen": "2026-11-24T08:35:31+09:00",
     "updated": "2026-11-24T08:35:31+09:00"
+  },
+  {
+    "date": "2026-11-29",
+    "doors": null,
+    "start": "20:00",
+    "title": "Bae Min-hyuk Organ Trio",
+    "title_ko": "배민혁 Organ Trio",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Bae Min-hyuk",
+      "Bae Young-hyun",
+      "Kim Tae-seon"
+    ],
+    "lineup_ko": [
+      "배민혁",
+      "배영현",
+      "김태선"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "blues"
+    ],
+    "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DgST2gGSEUy/",
+        "posted": "2026-11-28T21:59:09+09:00"
+      }
+    ],
+    "id": "c1da428e3100",
+    "first_seen": "2026-11-29T06:41:57+09:00",
+    "updated": "2026-11-29T06:41:57+09:00"
   },
   {
     "date": "2026-12-03",
@@ -1383,6 +1235,47 @@
     "id": "36cd02fc0d88",
     "first_seen": "2026-11-24T08:35:31+09:00",
     "updated": "2026-11-24T08:35:31+09:00"
+  },
+  {
+    "date": "2026-12-06",
+    "doors": "17:00",
+    "start": "18:00",
+    "title": "Get Away",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "ABEL",
+      "Illuvan",
+      "OAH!",
+      "BAEKGYEUL"
+    ],
+    "lineup_ko": [
+      "아벨",
+      "일루반",
+      "오아!",
+      "백결"
+    ],
+    "price": "₩35,000 (door only)",
+    "ticket_url": null,
+    "genres": [
+      "rock"
+    ],
+    "notes": "Door sales only, no advance booking; tickets from about 1 hour before start. Minors must leave by 22:00. Rock party after 21:00.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgSXVdGSgR0/",
+        "posted": "2026-11-28T22:33:52+09:00"
+      }
+    ],
+    "id": "1ce9ecba4103",
+    "first_seen": "2026-11-29T06:41:57+09:00",
+    "updated": "2026-11-29T06:41:57+09:00"
   },
   {
     "date": "2026-12-11",
@@ -2682,5 +2575,50 @@
     "id": "184c36f08f9d",
     "first_seen": "2026-11-27T06:51:34+09:00",
     "updated": "2026-11-27T06:51:34+09:00"
+  },
+  {
+    "date": "2027-01-29",
+    "doors": "18:55",
+    "start": "19:10",
+    "title": "Delay Relay AI 2027 – Day 9",
+    "title_ko": "딜레이 릴레이 AI",
+    "venue": "1nfinity Club",
+    "venue_ko": "인피니티클럽",
+    "venue_handle": "1nfntclb",
+    "area": "Sinchon",
+    "city": "Seoul",
+    "lineup": [
+      "syntapunk",
+      "Dear DeMON",
+      "Cheongnan",
+      "HAN",
+      "Narotic",
+      "NoK"
+    ],
+    "lineup_ko": [
+      "syntapunk",
+      "Dear DeMON",
+      "청난",
+      "HAN",
+      "Narotic",
+      "NoK"
+    ],
+    "price": null,
+    "ticket_url": "https://linktr.ee/delayrelay",
+    "genres": [
+      "rock"
+    ],
+    "notes": "Day 9 of a multi-day festival (8 Jan–13 Feb); tickets via linktr.ee/delayrelay. 15-minute intermission.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "1nfntclb",
+        "url": "https://www.instagram.com/p/DgRS8AHpdaK/",
+        "posted": "2026-11-28T12:31:56+09:00"
+      }
+    ],
+    "id": "8f8b3b67fd67",
+    "first_seen": "2026-11-29T06:41:57+09:00",
+    "updated": "2026-11-29T06:41:57+09:00"
   }
 ]

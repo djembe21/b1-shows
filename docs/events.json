@@ -1,82 +1,45 @@
 {
-  "generated": "2026-11-29T06:41:57.707072+09:00",
-  "count": 49,
+  "generated": "2026-11-30T06:44:14.405839+09:00",
+  "count": 48,
   "events": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "doors": null,
       "start": "20:00",
-      "title": "Bae Min-hyuk Organ Trio",
-      "title_ko": "배민혁 Organ Trio",
+      "title": "Jin Younghwan LACMA",
+      "title_ko": "진영환 LACMA",
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
       "venue_handle": "sounddog_jazz",
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Bae Min-hyuk",
-        "Bae Young-hyun",
-        "Kim Tae-seon"
+        "Jin Younghwan",
+        "Bae Gayoung",
+        "Kim Taehyun"
       ],
       "lineup_ko": [
-        "배민혁",
-        "배영현",
-        "김태선"
+        "진영환",
+        "배가영",
+        "김태현"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
-        "jazz",
-        "blues"
+        "jazz"
       ],
-      "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people). Ends 22:00.",
       "confidence": 0.9,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DgST2gGSEUy/",
-          "posted": "2026-11-28T21:59:09+09:00"
+          "url": "https://www.instagram.com/p/DgU4V-9Sjqs/",
+          "posted": "2026-11-29T21:56:30+09:00"
         }
       ],
-      "id": "c1da428e3100",
-      "first_seen": "2026-11-29T06:41:57+09:00",
-      "updated": "2026-11-29T06:41:57+09:00"
-    },
-    {
-      "date": "2026-11-29",
-      "doors": null,
-      "start": "21:00",
-      "title": "Rock Party",
-      "title_ko": "락파티",
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Felix",
-        "Jay",
-        "Eddie"
-      ],
-      "lineup_ko": [],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "rock"
-      ],
-      "notes": "No cover, but order a drink first. Wear a rock band T-shirt for a free Rock N Roll cocktail.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/reel/Df9xuq9M0kw/",
-          "posted": "2026-11-20T22:51:43+09:00"
-        }
-      ],
-      "id": "ddbf5b79ab96",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "id": "41be904476d6",
+      "first_seen": "2026-11-30T06:44:14+09:00",
+      "updated": "2026-11-30T06:44:14+09:00"
     },
     {
       "date": "2026-12-03",

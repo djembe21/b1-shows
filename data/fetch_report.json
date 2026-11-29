@@ -1,11 +1,11 @@
 {
-  "run": "2026-11-29T06:41:57+09:00",
+  "run": "2026-11-30T06:44:14+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "strangefruitseoul": {
       "status": "error",
@@ -26,7 +26,7 @@
     "ssmadang_live": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 0,
       "events": 0
     },
     "clubsteelface": {
@@ -44,8 +44,8 @@
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "club_sharp": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "1nfntclb": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "spinandgrind": {
       "status": "ok",
@@ -80,20 +80,20 @@
     "morene__sukha": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 1,
       "events": 0
     },
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 1,
       "events": 0
     },
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
       "new": 1,
-      "events": 3
+      "events": 2
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -120,7 +120,7 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 4,
+      "new": 5,
       "events": 1
     },
     "bandbyebyebadman": {
@@ -153,7 +153,7 @@
     }
   },
   "posts_checked": 9,
-  "added": 4,
-  "merged": 2,
+  "added": 3,
+  "merged": 1,
   "errors": 3
 }

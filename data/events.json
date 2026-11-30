@@ -1,185 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "20:00",
-    "title": "Jazz Live Show!",
-    "title_ko": "해방촌 서브라이엇 재즈 라이브",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Gritty Kitty",
-      "Jin Kim Quintet",
-      "BB Collective",
-      "YUUE SAN",
-      "Noah Lee Quartet"
-    ],
-    "lineup_ko": [
-      "그리티 키티",
-      "진 김 퀸텟",
-      "BB 컬렉티브",
-      "노아 리 쿼텟"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "r&b/soul",
-      "funk"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/Df9VRY_k6g4/",
-        "posted": "2026-11-20T18:27:28+09:00"
-      },
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DgQ_Qt9E-wB/",
-        "posted": "2026-11-28T09:39:56+09:00"
-      }
-    ],
-    "id": "a01cc79b095c",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-29T06:41:57+09:00"
-  },
-  {
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "16:00",
-    "title": "Lily's Winter Preparations",
-    "title_ko": "릴리의 겨울나기",
-    "venue": "Lily Music Studio",
-    "venue_ko": "릴리뮤직스튜디오",
-    "venue_handle": "lily_music_studio",
-    "area": "Chungmuro",
-    "city": "Seoul",
-    "lineup": [
-      "Noh Ayoon",
-      "Baek Seunghwan",
-      "Joo Taejung"
-    ],
-    "lineup_ko": [
-      "노아윤",
-      "백승환",
-      "주태중"
-    ],
-    "price": "₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "singer-songwriter",
-      "acoustic"
-    ],
-    "notes": "Book via the link in the Lily Music Studio Instagram profile. Venue is in the basement (B1).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "lily_music_studio",
-        "url": "https://www.instagram.com/p/Dfj1__lnbw6/",
-        "posted": "2026-11-10T20:53:11+09:00"
-      }
-    ],
-    "id": "7a7b7483bd20",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "20:00",
-    "title": "SoundDog 4 Days",
-    "title_ko": "송하연 Quintet",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Song Hayeon",
-      "Hayeon Song Quintet",
-      "Hayeon Song",
-      "Junseo Park",
-      "Taeguk Kim",
-      "Minjun Kim",
-      "Hangook Jeon"
-    ],
-    "lineup_ko": [
-      "송하연",
-      "송하연 퀸텟",
-      "박준서",
-      "김태국",
-      "김민준",
-      "전한국"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/reel/DgFTsz8SOfC/",
-        "posted": "2026-11-23T20:48:04+09:00"
-      },
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgPuLBASFjF/",
-        "posted": "2026-11-27T21:51:25+09:00"
-      }
-    ],
-    "id": "853ea183ade8",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-28T06:52:49+09:00"
-  },
-  {
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "18:30",
-    "title": "Swim, Dance, Love",
-    "title_ko": "SWIM, DANCE, LOVE",
-    "venue": "Pet Sounds",
-    "venue_ko": "펫사운즈",
-    "venue_handle": "petsoundsmusicpub",
-    "area": "Itaewon",
-    "city": "Seoul",
-    "lineup": [
-      "Bulgogi Disco",
-      "Polyamory",
-      "Swiimers"
-    ],
-    "lineup_ko": [
-      "불고기디스코",
-      "폴리아모리",
-      "스위머스"
-    ],
-    "price": "Adv ₩30k / Door ₩35k",
-    "ticket_url": null,
-    "genres": [
-      "rock",
-      "pop"
-    ],
-    "notes": "One drink purchase required per person. Tickets via link in the Pet Sounds Instagram bio.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "petsoundsmusicpub",
-        "url": "https://www.instagram.com/p/DgMtW0rBPOH/",
-        "posted": "2026-11-26T17:46:35+09:00"
-      }
-    ],
-    "id": "a1fa6c655d32",
-    "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
-  },
-  {
     "date": "2026-11-29",
     "doors": null,
     "start": "21:00",
@@ -369,6 +189,45 @@
     "updated": "2026-11-30T06:44:14+09:00"
   },
   {
+    "date": "2026-12-01",
+    "doors": null,
+    "start": "19:30",
+    "title": "Jazz Jam Day",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Lee Yong-seok (sax)",
+      "Kim In-young (bass)",
+      "Lee Seong-gu (drums)"
+    ],
+    "lineup_ko": [
+      "이용석",
+      "김인영",
+      "이성구"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DgXlo9MSjBk/",
+        "posted": "2026-11-30T23:10:47+09:00"
+      }
+    ],
+    "id": "40dd665326bd",
+    "first_seen": "2026-12-01T06:53:56+09:00",
+    "updated": "2026-12-01T06:53:56+09:00"
+  },
+  {
     "date": "2026-12-03",
     "doors": null,
     "start": "20:00",
@@ -413,6 +272,86 @@
     "updated": "2026-11-27T06:51:34+09:00"
   },
   {
+    "date": "2026-12-03",
+    "doors": null,
+    "start": "23:00",
+    "title": "Still in Seoul",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Möwe",
+      "Iggoe",
+      "Eddie"
+    ],
+    "lineup_ko": [],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "electronic",
+      "pop"
+    ],
+    "notes": "Exchange student party; price covers unlimited cocktails 23:00–02:00.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgXqeaTSQBc/",
+        "posted": "2026-11-30T23:56:30+09:00"
+      }
+    ],
+    "id": "3bbe40464469",
+    "first_seen": "2026-12-01T06:53:56+09:00",
+    "updated": "2026-12-01T06:53:56+09:00"
+  },
+  {
+    "date": "2026-12-03",
+    "doors": "19:30",
+    "start": "20:00",
+    "title": "Fresh Thursday",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Grand Cinema Theme Park",
+      "Caesar",
+      "Parakho",
+      "Operation Universe Destruction"
+    ],
+    "lineup_ko": [
+      "그랜드시네마테마파크",
+      "시저",
+      "파락호",
+      "우주멸망작전"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "punk",
+      "rock",
+      "pop"
+    ],
+    "notes": "Door sales only, no advance booking. Under-18s must leave by 10pm. Alternative party follows from 10pm.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgXhK4NyLDp/",
+        "posted": "2026-11-30T22:32:29+09:00"
+      }
+    ],
+    "id": "34bf3669dea4",
+    "first_seen": "2026-12-01T06:53:56+09:00",
+    "updated": "2026-12-01T06:53:56+09:00"
+  },
+  {
     "date": "2026-12-04",
     "doors": "19:00",
     "start": "20:00",
@@ -425,7 +364,8 @@
     "city": "Seoul",
     "lineup": [
       "Swell City",
-      "Hathaw9y"
+      "Hathaw9y",
+      "Hathaway"
     ],
     "lineup_ko": [
       "스웰시티",
@@ -438,17 +378,27 @@
       "indie rock"
     ],
     "notes": "Tickets open 23 Nov 8PM; standing, first come. No door sales if sold out; minors with guardian only; 1 drink required.",
-    "confidence": 0.85,
+    "confidence": 0.9,
     "sources": [
       {
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/Df8qkIEI_GP/",
         "posted": "2026-11-20T12:14:17+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DgXJUAJziWC/",
+        "posted": "2026-11-30T19:03:49+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DgXI2pvTIQo/",
+        "posted": "2026-11-30T19:02:54+09:00"
       }
     ],
     "id": "e0138e78d7da",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-01T06:53:56+09:00"
   },
   {
     "date": "2026-12-04",
@@ -565,6 +515,39 @@
     "id": "6d3c78b46b8a",
     "first_seen": "2026-11-28T06:52:49+09:00",
     "updated": "2026-11-28T06:52:49+09:00"
+  },
+  {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "19:00",
+    "title": "See You Again Guillermo: Dinner & Free Talk with JAM Session",
+    "title_ko": "기예르모 또 만나요",
+    "venue": "Yogiga",
+    "venue_ko": "요기가",
+    "venue_handle": "yogigahanjoo",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Guillermo"
+    ],
+    "lineup_ko": [
+      "기예르모"
+    ],
+    "price": "₩15,000",
+    "ticket_url": null,
+    "genres": [],
+    "notes": "Farewell dinner (chicken or tofu rice), talk and jam session. Reservation required: loadcon@gmail.com or 010-3895-7976.",
+    "confidence": 0.65,
+    "sources": [
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/p/DgXbHRVD5vN/",
+        "posted": "2026-11-30T21:38:46+09:00"
+      }
+    ],
+    "id": "3887272c4337",
+    "first_seen": "2026-12-01T06:53:56+09:00",
+    "updated": "2026-12-01T06:53:56+09:00"
   },
   {
     "date": "2026-12-05",
@@ -890,6 +873,42 @@
     "id": "1ce9ecba4103",
     "first_seen": "2026-11-29T06:41:57+09:00",
     "updated": "2026-11-29T06:41:57+09:00"
+  },
+  {
+    "date": "2026-12-06",
+    "doors": null,
+    "start": "21:00",
+    "title": "EMO NIGHT",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Lenny",
+      "Jay",
+      "Eddie"
+    ],
+    "lineup_ko": [],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "emo"
+    ],
+    "notes": "No cover but a drink pre-order is required; first 30 guests in full emo look get a free cocktail.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgXkmwjyweQ/",
+        "posted": "2026-11-30T23:04:20+09:00"
+      }
+    ],
+    "id": "a28520312136",
+    "first_seen": "2026-12-01T06:53:56+09:00",
+    "updated": "2026-12-01T06:53:56+09:00"
   },
   {
     "date": "2026-12-11",
@@ -1933,7 +1952,8 @@
     "price": "₩55,000",
     "ticket_url": null,
     "genres": [
-      "singer-songwriter"
+      "singer-songwriter",
+      "folk"
     ],
     "notes": "Reserved seating. Tickets open 30 Nov 6PM exclusively on Melon Ticket.",
     "confidence": 0.95,
@@ -1942,11 +1962,16 @@
         "handle": "ssmadang_live",
         "url": "https://www.instagram.com/p/DgJg6hEiZyl/",
         "posted": "2026-11-25T12:00:06+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/reel/DgW9R88vZIC/",
+        "posted": "2026-11-30T17:18:19+09:00"
       }
     ],
     "id": "6385ee4c72bb",
     "first_seen": "2026-11-26T06:54:47+09:00",
-    "updated": "2026-11-26T06:54:47+09:00"
+    "updated": "2026-12-01T06:53:56+09:00"
   },
   {
     "date": "2026-12-27",

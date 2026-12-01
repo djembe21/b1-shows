@@ -1,11 +1,11 @@
 {
-  "run": "2026-12-01T06:53:56+09:00",
+  "run": "2026-12-02T07:40:01+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 3,
-      "events": 3
+      "new": 0,
+      "events": 0
     },
     "strangefruitseoul": {
       "status": "error",
@@ -14,20 +14,20 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "channel1969.seoul": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 2,
+      "events": 5
     },
     "ssmadang_live": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 3,
+      "events": 0
     },
     "clubsteelface": {
       "status": "ok",
@@ -44,8 +44,8 @@
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "club_sharp": {
       "status": "ok",
@@ -62,8 +62,8 @@
     "babydoll_seoul": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 2,
+      "events": 4
     },
     "1nfntclb": {
       "status": "ok",
@@ -86,7 +86,7 @@
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
+      "new": 3,
       "events": 0
     },
     "subriot_hbc": {
@@ -138,7 +138,7 @@
     "hyundaicard_dive": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 0,
       "events": 0
     },
     "liveclubday": {
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 13,
-  "added": 5,
-  "merged": 3,
+  "posts_checked": 15,
+  "added": 11,
+  "merged": 2,
   "errors": 3
 }

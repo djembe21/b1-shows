@@ -1,45 +1,80 @@
 {
-  "generated": "2026-12-01T06:53:56.599584+09:00",
-  "count": 52,
+  "generated": "2026-12-02T07:40:01.349331+09:00",
+  "count": 62,
   "events": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "doors": null,
-      "start": "19:30",
-      "title": "Jazz Jam Day",
-      "title_ko": null,
+      "start": "20:00",
+      "title": "Jeong Wooyeon Trio",
+      "title_ko": "정우연 Trio",
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
       "venue_handle": "sounddog_jazz",
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Lee Yong-seok (sax)",
-        "Kim In-young (bass)",
-        "Lee Seong-gu (drums)"
+        "Jeong Wooyeon (piano)",
+        "Baek Yonghun (bass)",
+        "Jeong Seongjae (drums)"
       ],
       "lineup_ko": [
-        "이용석",
-        "김인영",
-        "이성구"
+        "정우연",
+        "백용훈",
+        "정성재"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.85,
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.9,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DgXlo9MSjBk/",
-          "posted": "2026-11-30T23:10:47+09:00"
+          "url": "https://www.instagram.com/p/DgaEvaYS9Sw/",
+          "posted": "2026-12-01T22:21:02+09:00"
         }
       ],
-      "id": "40dd665326bd",
-      "first_seen": "2026-12-01T06:53:56+09:00",
-      "updated": "2026-12-01T06:53:56+09:00"
+      "id": "933ba13e4c88",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-03",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "Thursday Music Life",
+      "title_ko": "목요음악생활",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Gangchi",
+        "Chiin"
+      ],
+      "lineup_ko": [
+        "강치",
+        "치인"
+      ],
+      "price": "₩10,000",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
+          "posted": "2026-12-01T12:30:10+09:00"
+        }
+      ],
+      "id": "a1bd48f3e2db",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-03",
@@ -661,7 +696,8 @@
       "lineup": [
         "Kim Ildu",
         "Windy City",
-        "Ureuk and the Pungakjaengi"
+        "Ureuk and the Pungakjaengi",
+        "Ureuk & the Pungakjaengi"
       ],
       "lineup_ko": [
         "김일두",
@@ -682,11 +718,21 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/Df_NwDRo-EJ/",
           "posted": "2026-11-21T12:00:13+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DgZlkVfz_2f/",
+          "posted": "2026-12-01T17:49:02+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DgZldpYT4SD/",
+          "posted": "2026-12-01T17:48:15+09:00"
         }
       ],
       "id": "36cd02fc0d88",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-06",
@@ -723,6 +769,41 @@
       "id": "a28520312136",
       "first_seen": "2026-12-01T06:53:56+09:00",
       "updated": "2026-12-01T06:53:56+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "Thursday Music Life",
+      "title_ko": "목요음악생활",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Rockin Pepperoni",
+        "Papercoat"
+      ],
+      "lineup_ko": [
+        "락킨페퍼로니",
+        "종이코트"
+      ],
+      "price": "₩10,000",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
+          "posted": "2026-12-01T12:30:10+09:00"
+        }
+      ],
+      "id": "ef7520cf12ad",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-11",
@@ -834,6 +915,40 @@
       "id": "eb5eb5dce7ef",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-12",
+      "doors": null,
+      "start": "17:00",
+      "title": "Oh, Caroline – Maggie's Garden 2nd EP Release Party",
+      "title_ko": null,
+      "venue": "Baby Doll",
+      "venue_ko": "베이비돌",
+      "venue_handle": "babydoll_seoul",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "Maggie's Garden"
+      ],
+      "lineup_ko": [],
+      "price": "Adv ₩30,000 / Door ₩35,000",
+      "ticket_url": null,
+      "genres": [
+        "folk",
+        "singer-songwriter"
+      ],
+      "notes": "Advance tickets via the link in the maggiesgarden_official Instagram profile.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/DgZJwSlk-fA/",
+          "posted": "2026-12-01T13:45:33+09:00"
+        }
+      ],
+      "id": "66a2e2252db7",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-12",
@@ -950,6 +1065,50 @@
     },
     {
       "date": "2026-12-12",
+      "doors": "21:50",
+      "start": null,
+      "title": "Night Show: Lady Action",
+      "title_ko": "Night Show : Lady Action",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Universe Mongae",
+        "jacqui (Band set)",
+        "MADDYXP",
+        "CHARMING HEO",
+        "leejeehyang"
+      ],
+      "lineup_ko": [
+        "우주멍게",
+        "재키",
+        "매디엑스피",
+        "허챠밍",
+        "이지향"
+      ],
+      "price": "Adv ₩20,000 / Door ₩25,000",
+      "ticket_url": null,
+      "genres": [
+        "electronic",
+        "dj"
+      ],
+      "notes": "Advance includes 1 free shot; book via Naver Reservation (채널1969). Live sets plus DJs Charming Heo and leejeehyang.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DgZl5lOlJ3F/",
+          "posted": "2026-12-01T17:51:30+09:00"
+        }
+      ],
+      "id": "10f10af24dab",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-12",
       "doors": null,
       "start": null,
       "title": "Very First Last Month Ever",
@@ -1031,6 +1190,51 @@
     {
       "date": "2026-12-13",
       "doors": "17:00",
+      "start": "17:30",
+      "title": "Another Strive Presents: moreru Live in Seoul 2026",
+      "title_ko": null,
+      "venue": "Baby Doll",
+      "venue_ko": "베이비돌",
+      "venue_handle": "babydoll_seoul",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "moreru",
+        "RunCamelRun",
+        "CHASM",
+        "Naiite",
+        "palecistus"
+      ],
+      "lineup_ko": [
+        "moreru",
+        "낙타야도망가",
+        "CHASM",
+        "Naiite",
+        "palecistus"
+      ],
+      "price": "Adv ₩40k / Door ₩50k",
+      "ticket_url": null,
+      "genres": [
+        "hardcore",
+        "noise",
+        "experimental"
+      ],
+      "notes": "Teen ticket ₩25,000. Ticket link in @another_strive bio. Moshing and diving may occur.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/DgZJ5HFz88T/",
+          "posted": "2026-12-01T13:47:13+09:00"
+        }
+      ],
+      "id": "1507d4f9c8d5",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-13",
+      "doors": "17:00",
       "start": "18:00",
       "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
       "title_ko": "월하정인",
@@ -1068,6 +1272,41 @@
       "id": "3e6698a79302",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "Thursday Music Life",
+      "title_ko": "목요음악생활",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Oodot",
+        "Glide!"
+      ],
+      "lineup_ko": [
+        "웃옷",
+        "Glide!"
+      ],
+      "price": "₩10,000",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
+          "posted": "2026-12-01T12:30:10+09:00"
+        }
+      ],
+      "id": "a09b52cc3575",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-18",
@@ -1112,6 +1351,40 @@
     {
       "date": "2026-12-18",
       "doors": null,
+      "start": "20:00",
+      "title": "Oh, Caroline – Maggie's Garden 2nd EP Release Party",
+      "title_ko": null,
+      "venue": "Vleanderen",
+      "venue_ko": "블렌데렌",
+      "venue_handle": null,
+      "area": null,
+      "city": "Cheonan",
+      "lineup": [
+        "Maggie's Garden"
+      ],
+      "lineup_ko": [],
+      "price": "Adv ₩25,000 / Door ₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "folk",
+        "singer-songwriter"
+      ],
+      "notes": "Advance tickets via the link in the maggiesgarden_official Instagram profile.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/DgZJwSlk-fA/",
+          "posted": "2026-12-01T13:45:33+09:00"
+        }
+      ],
+      "id": "1915f912455c",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-18",
+      "doors": null,
       "start": "21:20",
       "title": "Disco Surf Party",
       "title_ko": null,
@@ -1143,6 +1416,40 @@
       "id": "dde54dbdb3ed",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-19",
+      "doors": null,
+      "start": "17:00",
+      "title": "Oh, Caroline – Maggie's Garden 2nd EP Release Party",
+      "title_ko": null,
+      "venue": "Ovantgarde",
+      "venue_ko": "오방가르드",
+      "venue_handle": null,
+      "area": null,
+      "city": "Busan",
+      "lineup": [
+        "Maggie's Garden"
+      ],
+      "lineup_ko": [],
+      "price": "Adv ₩30,000 / Door ₩35,000",
+      "ticket_url": null,
+      "genres": [
+        "folk",
+        "singer-songwriter"
+      ],
+      "notes": "Advance tickets via the link in the maggiesgarden_official Instagram profile.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/DgZJwSlk-fA/",
+          "posted": "2026-12-01T13:45:33+09:00"
+        }
+      ],
+      "id": "90594839c75b",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-19",
@@ -1390,6 +1697,43 @@
       "id": "332bfc994315",
       "first_seen": "2026-11-25T06:54:24+09:00",
       "updated": "2026-11-28T06:52:49+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "Thursday Music Life",
+      "title_ko": "목요음악생활",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Gneuldance",
+        "Fream",
+        "kwacamolee"
+      ],
+      "lineup_ko": [
+        "그늘춤",
+        "프림",
+        "kwacamolee"
+      ],
+      "price": "₩10,000",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00, 21:00 and 22:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
+          "posted": "2026-12-01T12:30:10+09:00"
+        }
+      ],
+      "id": "142589d467c1",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2026-12-24",
@@ -2028,6 +2372,41 @@
       "id": "184c36f08f9d",
       "first_seen": "2026-11-27T06:51:34+09:00",
       "updated": "2026-11-27T06:51:34+09:00"
+    },
+    {
+      "date": "2027-01-08",
+      "doors": null,
+      "start": "20:00",
+      "title": "Natasha Solo Concert 'New Year's Party' - Rolling Hall 32nd Anniversary",
+      "title_ko": "나타샤 단독 콘서트 '신년회' : 롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Natasha"
+      ],
+      "lineup_ko": [
+        "나타샤"
+      ],
+      "price": "₩55,000",
+      "ticket_url": "ticket.melon.com",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Tickets on Melon Ticket; booking opens 8 Dec 2026 at 20:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DgY9sEOvhjf/",
+          "posted": "2026-12-01T12:00:09+09:00"
+        }
+      ],
+      "id": "4d30020c01ea",
+      "first_seen": "2026-12-02T07:40:01+09:00",
+      "updated": "2026-12-02T07:40:01+09:00"
     },
     {
       "date": "2027-01-29",

@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "doors": null,
-    "start": "20:00",
-    "title": "Jin Younghwan LACMA",
-    "title_ko": "진영환 LACMA",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Jin Younghwan",
-      "Bae Gayoung",
-      "Kim Taehyun"
-    ],
-    "lineup_ko": [
-      "진영환",
-      "배가영",
-      "김태현"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people). Ends 22:00.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgU4V-9Sjqs/",
-        "posted": "2026-11-29T21:56:30+09:00"
-      }
-    ],
-    "id": "41be904476d6",
-    "first_seen": "2026-11-30T06:44:14+09:00",
-    "updated": "2026-11-30T06:44:14+09:00"
-  },
-  {
     "date": "2026-12-01",
     "doors": null,
     "start": "19:30",
@@ -154,11 +115,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/DgMh0yvk7Do/",
         "posted": "2026-11-26T16:05:02+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
       }
     ],
     "id": "f3fafa195b3e",
     "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-03",
@@ -274,6 +240,83 @@
     "id": "a1bd48f3e2db",
     "first_seen": "2026-12-02T07:40:01+09:00",
     "updated": "2026-12-02T07:40:01+09:00"
+  },
+  {
+    "date": "2026-12-03",
+    "doors": null,
+    "start": "21:00",
+    "title": "Wani Wani Quartet",
+    "title_ko": "와니와니 퀄텟",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Wani Wani Quartet"
+    ],
+    "lineup_ko": [
+      "와니와니 퀄텟"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "funk"
+    ],
+    "notes": "Free entry, pay after the show. Contemporary jazz and jazz-funk quartet.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DgcsaYRznUa/",
+        "posted": "2026-12-02T22:46:10+09:00"
+      }
+    ],
+    "id": "ca6b1a9a19ae",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-03",
+    "doors": null,
+    "start": "20:00",
+    "title": "Seo Sujin Quartet",
+    "title_ko": "서수진 Quartet",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Seo Sujin",
+      "Kim Taeguk",
+      "Paul JB Lee",
+      "Bruce Kang"
+    ],
+    "lineup_ko": [
+      "서수진",
+      "김태국",
+      "Paul JB Lee",
+      "Bruce Kang"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text to 010-5368-2584 and pay by bank deposit; outside snacks allowed (₩5,000 charge per 2 people). Ends 22:00.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DgcjK3mSsC5/",
+        "posted": "2026-12-02T21:25:24+09:00"
+      }
+    ],
+    "id": "8e068310d914",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-04",
@@ -474,6 +517,41 @@
     "updated": "2026-12-01T06:53:56+09:00"
   },
   {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "20:00",
+    "title": "Sohn Minsu Curated 34 Yu Dayoon",
+    "title_ko": "손민수 Curated 34 유다윤",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "Yu Dayoon"
+    ],
+    "lineup_ko": [
+      "유다윤"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "world"
+    ],
+    "notes": "Violin performance. Tickets via NOL.",
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
+      }
+    ],
+    "id": "d4602ee6b20d",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
     "date": "2026-12-05",
     "doors": "17:30",
     "start": "18:00",
@@ -602,6 +680,43 @@
     "id": "32614f6c276e",
     "first_seen": "2026-11-27T06:51:34+09:00",
     "updated": "2026-11-27T06:51:34+09:00"
+  },
+  {
+    "date": "2026-12-05",
+    "doors": null,
+    "start": "19:00",
+    "title": "Pet Sounds Indie Live",
+    "title_ko": "펫사운즈 인디 라이브",
+    "venue": "Pet Sounds",
+    "venue_ko": "펫사운즈",
+    "venue_handle": "petsoundsmusicpub",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "Parakho",
+      "Sayang"
+    ],
+    "lineup_ko": [
+      "파락호",
+      "사양"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "rock"
+    ],
+    "notes": "Free entry; located on the 3F of SUB RIOT, Itaewon.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "petsoundsmusicpub",
+        "url": "https://www.instagram.com/p/DgcGVHzmHy8/",
+        "posted": "2026-12-02T17:13:21+09:00"
+      }
+    ],
+    "id": "a5c4f1593ab5",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-06",
@@ -892,15 +1007,25 @@
     "area": "West Seoul",
     "city": "Seoul",
     "lineup": [
-      "Yoo Younghyun"
+      "Yoo Younghyun",
+      "Reverty Crew Party",
+      "String North Noodle",
+      "DoongGae",
+      "Queazy",
+      "NWPH.",
+      "POSE"
     ],
     "lineup_ko": [
-      "유영현"
+      "유영현",
+      "스트링노스누들",
+      "둥개"
     ],
     "price": "₩30,000",
     "ticket_url": null,
     "genres": [
-      "singer-songwriter"
+      "singer-songwriter",
+      "dj",
+      "electronic"
     ],
     "notes": "Tickets open 23 Nov 8PM via link in bio. Standing, first come. No door sales if sold out. Minors need a guardian; ID check.",
     "confidence": 0.9,
@@ -909,52 +1034,16 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/Df_3A02o5Zw/",
         "posted": "2026-11-21T18:00:47+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DgcUPPEz21n/",
+        "posted": "2026-12-02T19:16:18+09:00"
       }
     ],
     "id": "a8ded7681b92",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "21:00",
-    "title": "Reverty Crew Party",
-    "title_ko": "Reverty Crew Party",
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "String North Noodle",
-      "DoongGae",
-      "Queazy",
-      "NWPH.",
-      "POSE"
-    ],
-    "lineup_ko": [
-      "스트링노스누들",
-      "둥개"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "electronic"
-    ],
-    "notes": "Free entry. Part of the Wolha Jeongin year-end series; String North Noodle plays live, the rest DJ.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/Df_3A02o5Zw/",
-        "posted": "2026-11-21T18:00:47+09:00"
-      }
-    ],
-    "id": "eb5eb5dce7ef",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-11",
@@ -1128,7 +1217,8 @@
       "RAKUNELAMA"
     ],
     "lineup_ko": [
-      "라쿠네라마"
+      "라쿠네라마",
+      "라쿠넬라마"
     ],
     "price": "₩55,000",
     "ticket_url": null,
@@ -1143,11 +1233,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/Df90j8cIBth/",
         "posted": "2026-11-20T11:00:40+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
       }
     ],
     "id": "822b1343d84d",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-12",
@@ -1653,6 +1748,42 @@
     "updated": "2026-12-02T07:40:01+09:00"
   },
   {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "18:00",
+    "title": "Hyundai Card Curated 110 ADOY",
+    "title_ko": "현대카드 Curated 110 ADOY",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "ADOY"
+    ],
+    "lineup_ko": [
+      "아도이"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "shoegaze",
+      "pop"
+    ],
+    "notes": "Two-day run (19 and 20 Dec). Tickets via Melon Ticket.",
+    "confidence": 0.88,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
+      }
+    ],
+    "id": "1fec292bafce",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
     "date": "2026-12-20",
     "doors": null,
     "start": "18:00",
@@ -1732,6 +1863,42 @@
     "id": "3ebeaac7a0d7",
     "first_seen": "2026-11-26T06:54:47+09:00",
     "updated": "2026-11-26T06:54:47+09:00"
+  },
+  {
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "17:00",
+    "title": "Hyundai Card Curated 110 ADOY",
+    "title_ko": "현대카드 Curated 110 ADOY",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "ADOY"
+    ],
+    "lineup_ko": [
+      "아도이"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "shoegaze",
+      "pop"
+    ],
+    "notes": "Second day of two-day run. Tickets via Melon Ticket.",
+    "confidence": 0.88,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
+      }
+    ],
+    "id": "287389f6ecd5",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-24",
@@ -1932,6 +2099,41 @@
     "id": "142589d467c1",
     "first_seen": "2026-12-02T07:40:01+09:00",
     "updated": "2026-12-02T07:40:01+09:00"
+  },
+  {
+    "date": "2026-12-24",
+    "doors": null,
+    "start": "20:00",
+    "title": "DADADA Christmas Party",
+    "title_ko": "다다다 크리스마스 파티",
+    "venue": "KT&G Sangsangmadang Live Hall",
+    "venue_ko": "KT&G 상상마당 라이브홀",
+    "venue_handle": "ssmadang_live",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "DADADA"
+    ],
+    "lineup_ko": [
+      "다다다"
+    ],
+    "price": "₩55,000",
+    "ticket_url": null,
+    "genres": [
+      "pop"
+    ],
+    "notes": "All standing. Tickets open 4 Dec 8PM exclusively on Melon Ticket. Inquiries: 02-2014-2022.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/Dgbiev4iZcd/",
+        "posted": "2026-12-02T12:00:06+09:00"
+      }
+    ],
+    "id": "a9ccb11588a2",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-25",
@@ -2207,6 +2409,41 @@
     "updated": "2026-12-01T06:53:56+09:00"
   },
   {
+    "date": "2026-12-26",
+    "doors": null,
+    "start": "17:00",
+    "title": "Kiss & Ride : Give & Groove 2026",
+    "title_ko": "키스앤라이드 : Give & Groove 2026",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "Kiss & Ride"
+    ],
+    "lineup_ko": [
+      "키스앤라이드"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "r&b/soul"
+    ],
+    "notes": "Year-end charity party featuring the Korean R&B scene. Tickets via NOL.",
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
+      }
+    ],
+    "id": "cd256187bf6d",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
     "date": "2026-12-27",
     "doors": null,
     "start": "17:00",
@@ -2325,6 +2562,42 @@
     "id": "a26e8e75b7a1",
     "first_seen": "2026-11-24T08:35:31+09:00",
     "updated": "2026-11-24T08:35:31+09:00"
+  },
+  {
+    "date": "2026-12-27",
+    "doors": null,
+    "start": "19:00",
+    "title": "YVES TOUR 2026 THE HOMECOMING",
+    "title_ko": "YVES TOUR 2026 THE HOMECOMING",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "YVES"
+    ],
+    "lineup_ko": [
+      "이브"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "pop",
+      "electronic"
+    ],
+    "notes": "Tour finale. Tickets via Melon Ticket.",
+    "confidence": 0.88,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
+        "posted": "2026-12-02T16:07:16+09:00"
+      }
+    ],
+    "id": "14398aaf4496",
+    "first_seen": "2026-12-03T07:47:03+09:00",
+    "updated": "2026-12-03T07:47:03+09:00"
   },
   {
     "date": "2026-12-31",

@@ -1,248 +1,7 @@
 {
-  "generated": "2026-12-03T07:47:03.196690+09:00",
-  "count": 69,
+  "generated": "2026-12-04T07:39:33.606910+09:00",
+  "count": 66,
   "events": [
-    {
-      "date": "2026-12-03",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Thursday Music Life",
-      "title_ko": "목요음악생활",
-      "venue": "Channel 1969",
-      "venue_ko": "채널1969",
-      "venue_handle": "channel1969.seoul",
-      "area": "Yeonnam",
-      "city": "Seoul",
-      "lineup": [
-        "Gangchi",
-        "Chiin"
-      ],
-      "lineup_ko": [
-        "강치",
-        "치인"
-      ],
-      "price": "₩10,000",
-      "ticket_url": null,
-      "genres": [],
-      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
-          "posted": "2026-12-01T12:30:10+09:00"
-        }
-      ],
-      "id": "a1bd48f3e2db",
-      "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
-    },
-    {
-      "date": "2026-12-03",
-      "doors": "19:30",
-      "start": "20:00",
-      "title": "Fresh Thursday",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Grand Cinema Theme Park",
-        "Caesar",
-        "Parakho",
-        "Operation Universe Destruction"
-      ],
-      "lineup_ko": [
-        "그랜드시네마테마파크",
-        "시저",
-        "파락호",
-        "우주멸망작전"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "punk",
-        "rock",
-        "pop"
-      ],
-      "notes": "Door sales only, no advance booking. Under-18s must leave by 10pm. Alternative party follows from 10pm.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgXhK4NyLDp/",
-          "posted": "2026-11-30T22:32:29+09:00"
-        }
-      ],
-      "id": "34bf3669dea4",
-      "first_seen": "2026-12-01T06:53:56+09:00",
-      "updated": "2026-12-01T06:53:56+09:00"
-    },
-    {
-      "date": "2026-12-03",
-      "doors": null,
-      "start": "20:00",
-      "title": "Music Library X UNDERSTAGE <R&B AFFAIR>: DJ Soulscape Presents 90s R&B with 8BallTown",
-      "title_ko": "Music Library X UNDERSTAGE <R&B AFFAIR>",
-      "venue": "Hyundai Card Understage",
-      "venue_ko": "현대카드 언더스테이지",
-      "venue_handle": "understage",
-      "area": "Itaewon",
-      "city": "Seoul",
-      "lineup": [
-        "DJ Soulscape",
-        "8BallTown",
-        "KIRIN",
-        "Jason Lee",
-        "Ye-in"
-      ],
-      "lineup_ko": [
-        "DJ Soulscape",
-        "8BallTown",
-        "KIRIN",
-        "Jason Lee",
-        "예인"
-      ],
-      "price": "₩33,000",
-      "ticket_url": null,
-      "genres": [
-        "r&b/soul",
-        "dj"
-      ],
-      "notes": "Tickets on sale now via the Hyundai Card DIVE app. Runs 20:00–21:30.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/DgMh0yvk7Do/",
-          "posted": "2026-11-26T16:05:02+09:00"
-        },
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
-          "posted": "2026-12-02T16:07:16+09:00"
-        }
-      ],
-      "id": "f3fafa195b3e",
-      "first_seen": "2026-11-27T06:51:34+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
-    },
-    {
-      "date": "2026-12-03",
-      "doors": null,
-      "start": "20:00",
-      "title": "Seo Sujin Quartet",
-      "title_ko": "서수진 Quartet",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Seo Sujin",
-        "Kim Taeguk",
-        "Paul JB Lee",
-        "Bruce Kang"
-      ],
-      "lineup_ko": [
-        "서수진",
-        "김태국",
-        "Paul JB Lee",
-        "Bruce Kang"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text to 010-5368-2584 and pay by bank deposit; outside snacks allowed (₩5,000 charge per 2 people). Ends 22:00.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DgcjK3mSsC5/",
-          "posted": "2026-12-02T21:25:24+09:00"
-        }
-      ],
-      "id": "8e068310d914",
-      "first_seen": "2026-12-03T07:47:03+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
-    },
-    {
-      "date": "2026-12-03",
-      "doors": null,
-      "start": "21:00",
-      "title": "Wani Wani Quartet",
-      "title_ko": "와니와니 퀄텟",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "Wani Wani Quartet"
-      ],
-      "lineup_ko": [
-        "와니와니 퀄텟"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "jazz",
-        "funk"
-      ],
-      "notes": "Free entry, pay after the show. Contemporary jazz and jazz-funk quartet.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DgcsaYRznUa/",
-          "posted": "2026-12-02T22:46:10+09:00"
-        }
-      ],
-      "id": "ca6b1a9a19ae",
-      "first_seen": "2026-12-03T07:47:03+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
-    },
-    {
-      "date": "2026-12-03",
-      "doors": null,
-      "start": "23:00",
-      "title": "Still in Seoul",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Möwe",
-        "Iggoe",
-        "Eddie"
-      ],
-      "lineup_ko": [],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "electronic",
-        "pop"
-      ],
-      "notes": "Exchange student party; price covers unlimited cocktails 23:00–02:00.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgXqeaTSQBc/",
-          "posted": "2026-11-30T23:56:30+09:00"
-        }
-      ],
-      "id": "3bbe40464469",
-      "first_seen": "2026-12-01T06:53:56+09:00",
-      "updated": "2026-12-01T06:53:56+09:00"
-    },
     {
       "date": "2026-12-04",
       "doors": "17:30",
@@ -367,17 +126,20 @@
       "city": "Seoul",
       "lineup": [
         "Yena",
-        "Seungyeon"
+        "Seungyeon",
+        "Yena & Seungyeon"
       ],
       "lineup_ko": [
         "예나",
-        "승연"
+        "승연",
+        "예나&승연"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "acoustic",
-        "world"
+        "world",
+        "singer-songwriter"
       ],
       "notes": "Talk concert with violin and piano. Book via the link in the profile. Venue is in the basement (B1).",
       "confidence": 0.93,
@@ -386,11 +148,16 @@
           "handle": "lily_music_studio",
           "url": "https://www.instagram.com/p/Dfigy-_E0Ed/",
           "posted": "2026-11-10T08:28:40+09:00"
+        },
+        {
+          "handle": "lily_music_studio",
+          "url": "https://www.instagram.com/p/DgfAPtOndv3/",
+          "posted": "2026-12-03T20:17:54+09:00"
         }
       ],
       "id": "fba0e81aa86f",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-04T07:39:33+09:00"
     },
     {
       "date": "2026-12-04",
@@ -475,6 +242,83 @@
       "id": "6d3c78b46b8a",
       "first_seen": "2026-11-28T06:52:49+09:00",
       "updated": "2026-11-28T06:52:49+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "doors": null,
+      "start": "20:00",
+      "title": "Kim Chamchi Trio",
+      "title_ko": "김참치 Trio",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Kim Chamchi",
+        "Kim Jonghyun",
+        "Heo Yechan"
+      ],
+      "lineup_ko": [
+        "김참치",
+        "김종현",
+        "허예찬"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DgfH7zTvIMS/",
+          "posted": "2026-12-03T21:25:08+09:00"
+        }
+      ],
+      "id": "d627fac84bd0",
+      "first_seen": "2026-12-04T07:39:33+09:00",
+      "updated": "2026-12-04T07:39:33+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "doors": null,
+      "start": "22:00",
+      "title": "Big Night Out",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Maggod (Mongolia)",
+        "Drumatic (Mongolia)",
+        "Eddie",
+        "Sodef"
+      ],
+      "lineup_ko": [],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "pop",
+        "hip-hop"
+      ],
+      "notes": "No cover, but you must order a drink before entry. Runs all night; requests welcome.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DgfNxeaBJ3E/",
+          "posted": "2026-12-03T22:17:57+09:00"
+        }
+      ],
+      "id": "f3b35bd9a792",
+      "first_seen": "2026-12-04T07:39:33+09:00",
+      "updated": "2026-12-04T07:39:33+09:00"
     },
     {
       "date": "2026-12-05",
@@ -2640,11 +2484,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DgMFt4uMRhF/",
           "posted": "2026-11-26T12:00:10+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/DgeHZb7FYhd/",
+          "posted": "2026-12-03T12:01:15+09:00"
         }
       ],
       "id": "184c36f08f9d",
       "first_seen": "2026-11-27T06:51:34+09:00",
-      "updated": "2026-11-27T06:51:34+09:00"
+      "updated": "2026-12-04T07:39:33+09:00"
     },
     {
       "date": "2027-01-08",
@@ -2680,6 +2529,42 @@
       "id": "4d30020c01ea",
       "first_seen": "2026-12-02T07:40:01+09:00",
       "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2027-01-10",
+      "doors": null,
+      "start": "17:00",
+      "title": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' - Rolling Hall 32nd Anniversary",
+      "title_ko": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' : 롤링32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Hi-Fi Un!corn"
+      ],
+      "lineup_ko": [
+        "하이파이유니콘"
+      ],
+      "price": "₩99,000",
+      "ticket_url": "ticket.melon.com",
+      "genres": [
+        "pop",
+        "rock"
+      ],
+      "notes": "Tickets on Melon Ticket; sales open 10 Dec 2026 at 20:00 KST.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DgeHR30sWRf/",
+          "posted": "2026-12-03T12:00:09+09:00"
+        }
+      ],
+      "id": "7687fcbb0d4e",
+      "first_seen": "2026-12-04T07:39:33+09:00",
+      "updated": "2026-12-04T07:39:33+09:00"
     },
     {
       "date": "2027-01-29",

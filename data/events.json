@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "doors": null,
-    "start": "19:30",
-    "title": "Jazz Jam Day",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Lee Yong-seok (sax)",
-      "Kim In-young (bass)",
-      "Lee Seong-gu (drums)"
-    ],
-    "lineup_ko": [
-      "이용석",
-      "김인영",
-      "이성구"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgXlo9MSjBk/",
-        "posted": "2026-11-30T23:10:47+09:00"
-      }
-    ],
-    "id": "40dd665326bd",
-    "first_seen": "2026-12-01T06:53:56+09:00",
-    "updated": "2026-12-01T06:53:56+09:00"
-  },
-  {
     "date": "2026-12-02",
     "doors": null,
     "start": "20:00",
@@ -120,11 +81,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
         "posted": "2026-12-02T16:07:16+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/DgejX66oWvb/",
+        "posted": "2026-12-03T16:05:37+09:00"
       }
     ],
     "id": "f3fafa195b3e",
     "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
+    "updated": "2026-12-04T07:39:33+09:00"
   },
   {
     "date": "2026-12-03",
@@ -380,17 +346,20 @@
     "city": "Seoul",
     "lineup": [
       "Yena",
-      "Seungyeon"
+      "Seungyeon",
+      "Yena & Seungyeon"
     ],
     "lineup_ko": [
       "예나",
-      "승연"
+      "승연",
+      "예나&승연"
     ],
     "price": "₩20,000",
     "ticket_url": null,
     "genres": [
       "acoustic",
-      "world"
+      "world",
+      "singer-songwriter"
     ],
     "notes": "Talk concert with violin and piano. Book via the link in the profile. Venue is in the basement (B1).",
     "confidence": 0.93,
@@ -399,11 +368,16 @@
         "handle": "lily_music_studio",
         "url": "https://www.instagram.com/p/Dfigy-_E0Ed/",
         "posted": "2026-11-10T08:28:40+09:00"
+      },
+      {
+        "handle": "lily_music_studio",
+        "url": "https://www.instagram.com/p/DgfAPtOndv3/",
+        "posted": "2026-12-03T20:17:54+09:00"
       }
     ],
     "id": "fba0e81aa86f",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-04T07:39:33+09:00"
   },
   {
     "date": "2026-12-04",
@@ -550,6 +524,83 @@
     "id": "d4602ee6b20d",
     "first_seen": "2026-12-03T07:47:03+09:00",
     "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "22:00",
+    "title": "Big Night Out",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Maggod (Mongolia)",
+      "Drumatic (Mongolia)",
+      "Eddie",
+      "Sodef"
+    ],
+    "lineup_ko": [],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "pop",
+      "hip-hop"
+    ],
+    "notes": "No cover, but you must order a drink before entry. Runs all night; requests welcome.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgfNxeaBJ3E/",
+        "posted": "2026-12-03T22:17:57+09:00"
+      }
+    ],
+    "id": "f3b35bd9a792",
+    "first_seen": "2026-12-04T07:39:33+09:00",
+    "updated": "2026-12-04T07:39:33+09:00"
+  },
+  {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "20:00",
+    "title": "Kim Chamchi Trio",
+    "title_ko": "김참치 Trio",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Chamchi",
+      "Kim Jonghyun",
+      "Heo Yechan"
+    ],
+    "lineup_ko": [
+      "김참치",
+      "김종현",
+      "허예찬"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DgfH7zTvIMS/",
+        "posted": "2026-12-03T21:25:08+09:00"
+      }
+    ],
+    "id": "d627fac84bd0",
+    "first_seen": "2026-12-04T07:39:33+09:00",
+    "updated": "2026-12-04T07:39:33+09:00"
   },
   {
     "date": "2026-12-05",
@@ -2715,11 +2766,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DgMFt4uMRhF/",
         "posted": "2026-11-26T12:00:10+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/reel/DgeHZb7FYhd/",
+        "posted": "2026-12-03T12:01:15+09:00"
       }
     ],
     "id": "184c36f08f9d",
     "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
+    "updated": "2026-12-04T07:39:33+09:00"
   },
   {
     "date": "2027-01-08",
@@ -2755,6 +2811,42 @@
     "id": "4d30020c01ea",
     "first_seen": "2026-12-02T07:40:01+09:00",
     "updated": "2026-12-02T07:40:01+09:00"
+  },
+  {
+    "date": "2027-01-10",
+    "doors": null,
+    "start": "17:00",
+    "title": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' - Rolling Hall 32nd Anniversary",
+    "title_ko": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' : 롤링32주년 기념공연",
+    "venue": "Rolling Hall",
+    "venue_ko": "롤링홀",
+    "venue_handle": "rollinghall",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Hi-Fi Un!corn"
+    ],
+    "lineup_ko": [
+      "하이파이유니콘"
+    ],
+    "price": "₩99,000",
+    "ticket_url": "ticket.melon.com",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "notes": "Tickets on Melon Ticket; sales open 10 Dec 2026 at 20:00 KST.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/DgeHR30sWRf/",
+        "posted": "2026-12-03T12:00:09+09:00"
+      }
+    ],
+    "id": "7687fcbb0d4e",
+    "first_seen": "2026-12-04T07:39:33+09:00",
+    "updated": "2026-12-04T07:39:33+09:00"
   },
   {
     "date": "2027-01-29",

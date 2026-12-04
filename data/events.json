@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "20:00",
-    "title": "Jeong Wooyeon Trio",
-    "title_ko": "정우연 Trio",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Jeong Wooyeon (piano)",
-      "Baek Yonghun (bass)",
-      "Jeong Seongjae (drums)"
-    ],
-    "lineup_ko": [
-      "정우연",
-      "백용훈",
-      "정성재"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgaEvaYS9Sw/",
-        "posted": "2026-12-01T22:21:02+09:00"
-      }
-    ],
-    "id": "933ba13e4c88",
-    "first_seen": "2026-12-02T07:40:01+09:00",
-    "updated": "2026-12-02T07:40:01+09:00"
-  },
-  {
     "date": "2026-12-03",
     "doors": null,
     "start": "20:00",
@@ -603,6 +564,79 @@
     "updated": "2026-12-04T07:39:33+09:00"
   },
   {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "20:00",
+    "title": "Quartet 9 with Tommy Pratomo",
+    "title_ko": null,
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Quartet 9",
+      "Tommy Pratomo"
+    ],
+    "lineup_ko": [
+      "콰르텟 9",
+      "토미 프라토모"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "hip-hop"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DggeEqyk9xi/",
+        "posted": "2026-12-04T09:57:47+09:00"
+      }
+    ],
+    "id": "38bbe2a967fb",
+    "first_seen": "2026-12-05T06:49:19+09:00",
+    "updated": "2026-12-05T06:49:19+09:00"
+  },
+  {
+    "date": "2026-12-04",
+    "doors": null,
+    "start": "22:00",
+    "title": "Kim Youngjik Quintet",
+    "title_ko": "김영직 QUINTET",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Youngjik Quintet"
+    ],
+    "lineup_ko": [
+      "김영직 QUINTET"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DggeEqyk9xi/",
+        "posted": "2026-12-04T09:57:47+09:00"
+      }
+    ],
+    "id": "377751e5b743",
+    "first_seen": "2026-12-05T06:49:19+09:00",
+    "updated": "2026-12-05T06:49:19+09:00"
+  },
+  {
     "date": "2026-12-05",
     "doors": "17:30",
     "start": "18:00",
@@ -768,6 +802,53 @@
     "id": "a5c4f1593ab5",
     "first_seen": "2026-12-03T07:47:03+09:00",
     "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-05",
+    "doors": null,
+    "start": "20:00",
+    "title": "Jazz People Rising Star",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Yejin Angela Park",
+      "Kim Taeguk",
+      "Min Hongki",
+      "Kim Minjun",
+      "Jo Yuyun",
+      "Kim Jonghyun",
+      "Song Hayeon"
+    ],
+    "lineup_ko": [
+      "예진 안젤라 박",
+      "김태국",
+      "민홍기",
+      "김민준",
+      "조유윤",
+      "김종현",
+      "송하연"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 charge per 2 people). Runs 20:00-22:00.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dgh4YigPl7l/",
+        "posted": "2026-12-04T23:06:59+09:00"
+      }
+    ],
+    "id": "8793d292529b",
+    "first_seen": "2026-12-05T06:49:19+09:00",
+    "updated": "2026-12-05T06:49:19+09:00"
   },
   {
     "date": "2026-12-06",
@@ -1422,7 +1503,8 @@
     "lineup": [
       "Sagong",
       "Cadejo",
-      "Maibai"
+      "Maibai",
+      "Maibai (Shin Seungtae)"
     ],
     "lineup_ko": [
       "사공",
@@ -1443,11 +1525,21 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DgCb_CUo99w/",
         "posted": "2026-11-22T18:02:19+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DghSHo9T68t/",
+        "posted": "2026-12-04T17:33:47+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DghRb6ozSUY/",
+        "posted": "2026-12-04T17:31:02+09:00"
       }
     ],
     "id": "3e6698a79302",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-05T06:49:19+09:00"
   },
   {
     "date": "2026-12-13",
@@ -1833,6 +1925,47 @@
     "id": "1fec292bafce",
     "first_seen": "2026-12-03T07:47:03+09:00",
     "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "23:00",
+    "title": "DiVe!!! vol.21",
+    "title_ko": null,
+    "venue": "1nfinity Club",
+    "venue_ko": "인피니티 클럽",
+    "venue_handle": "1nfntclb",
+    "area": "Sinchon",
+    "city": "Seoul",
+    "lineup": [
+      "CHUYO",
+      "Entee",
+      "HARUMiNG",
+      "HKC",
+      "Mê",
+      "Mizore",
+      "Siru",
+      "Unmei",
+      "VoidMain"
+    ],
+    "lineup_ko": [],
+    "price": "Adv ₩20k / Door ₩25k",
+    "ticket_url": "https://diveinto.fun",
+    "genres": [
+      "dj"
+    ],
+    "notes": "All-night A-POP (anime song) DJ party, 23:00 to 05:00. Advance tickets via diveinto.fun.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "1nfntclb",
+        "url": "https://www.instagram.com/p/DghIVA2hw2L/",
+        "posted": "2026-12-04T16:07:04+09:00"
+      }
+    ],
+    "id": "63a065e0d4f5",
+    "first_seen": "2026-12-05T06:49:19+09:00",
+    "updated": "2026-12-05T06:49:19+09:00"
   },
   {
     "date": "2026-12-20",
@@ -2685,11 +2818,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DfgUQY_kZhM/",
         "posted": "2026-11-09T12:00:37+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/reel/DghcLmbjvvb/",
+        "posted": "2026-12-04T19:00:56+09:00"
       }
     ],
     "id": "f47d485a5bdd",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-05T06:49:19+09:00"
   },
   {
     "date": "2026-12-31",

@@ -1,396 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "title": "Marshall Live from Wolhajeongin (月下情人)",
-    "title_ko": "Marshall Live from 월하정인",
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "Swell City",
-      "Hathaw9y",
-      "Hathaway"
-    ],
-    "lineup_ko": [
-      "스웰시티",
-      "해서웨이"
-    ],
-    "price": "Adv ₩40,000 / Door ₩45,000",
-    "ticket_url": null,
-    "genres": [
-      "rock",
-      "indie rock"
-    ],
-    "notes": "Tickets open 23 Nov 8PM; standing, first come. No door sales if sold out; minors with guardian only; 1 drink required.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/Df8qkIEI_GP/",
-        "posted": "2026-11-20T12:14:17+09:00"
-      },
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/reel/DgXJUAJziWC/",
-        "posted": "2026-11-30T19:03:49+09:00"
-      },
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/reel/DgXI2pvTIQo/",
-        "posted": "2026-11-30T19:02:54+09:00"
-      }
-    ],
-    "id": "e0138e78d7da",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-01T06:53:56+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "title": "Bedside Radio '26 Finale: That Time, That Season",
-    "title_ko": "침대맡라디오 그때 그시절",
-    "venue": "Lily Music Studio",
-    "venue_ko": "릴리뮤직스튜디오",
-    "venue_handle": "lily_music_studio",
-    "area": "Chungmuro",
-    "city": "Seoul",
-    "lineup": [
-      "Yena",
-      "Seungyeon",
-      "Yena & Seungyeon"
-    ],
-    "lineup_ko": [
-      "예나",
-      "승연",
-      "예나&승연"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "acoustic",
-      "world",
-      "singer-songwriter"
-    ],
-    "notes": "Talk concert with violin and piano. Book via the link in the profile. Venue is in the basement (B1).",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "lily_music_studio",
-        "url": "https://www.instagram.com/p/Dfigy-_E0Ed/",
-        "posted": "2026-11-10T08:28:40+09:00"
-      },
-      {
-        "handle": "lily_music_studio",
-        "url": "https://www.instagram.com/p/DgfAPtOndv3/",
-        "posted": "2026-12-03T20:17:54+09:00"
-      }
-    ],
-    "id": "fba0e81aa86f",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-04T07:39:33+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": "17:30",
-    "start": "18:30",
-    "title": "Eyes Without a Face",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Dirty Shoe",
-      "PNR",
-      "JULYWANTSMORE",
-      "GUGU",
-      "NATASHA"
-    ],
-    "lineup_ko": [
-      "더티슈",
-      "PNR",
-      "줄라이원츠모어",
-      "구구",
-      "나타샤"
-    ],
-    "price": "₩35,000",
-    "ticket_url": null,
-    "genres": [
-      "rock"
-    ],
-    "notes": "Door sales only, no advance booking. Under-18s must leave by 22:00. Set times start 18:30.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgNJwRmSxvZ/",
-        "posted": "2026-11-26T21:58:13+09:00"
-      }
-    ],
-    "id": "2a4da704b948",
-    "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "title": "Korean Indie & British Indie Party",
-    "title_ko": "한국 인디 & 영국 인디 파티",
-    "venue": "Pet Sounds",
-    "venue_ko": "펫사운즈",
-    "venue_handle": "petsoundsmusicpub",
-    "area": "Itaewon",
-    "city": "Seoul",
-    "lineup": [
-      "DJ Jamie"
-    ],
-    "lineup_ko": [
-      "DJ 제이미"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj"
-    ],
-    "notes": "Korean indie 8-11pm, then British indie from 11pm/midnight. Free entry.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "petsoundsmusicpub",
-        "url": "https://www.instagram.com/p/DgPRDfcJKIC/",
-        "posted": "2026-11-27T17:37:00+09:00"
-      }
-    ],
-    "id": "6d3c78b46b8a",
-    "first_seen": "2026-11-28T06:52:49+09:00",
-    "updated": "2026-11-28T06:52:49+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "19:00",
-    "title": "See You Again Guillermo: Dinner & Free Talk with JAM Session",
-    "title_ko": "기예르모 또 만나요",
-    "venue": "Yogiga",
-    "venue_ko": "요기가",
-    "venue_handle": "yogigahanjoo",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Guillermo"
-    ],
-    "lineup_ko": [
-      "기예르모"
-    ],
-    "price": "₩15,000",
-    "ticket_url": null,
-    "genres": [],
-    "notes": "Farewell dinner (chicken or tofu rice), talk and jam session. Reservation required: loadcon@gmail.com or 010-3895-7976.",
-    "confidence": 0.65,
-    "sources": [
-      {
-        "handle": "yogigahanjoo",
-        "url": "https://www.instagram.com/p/DgXbHRVD5vN/",
-        "posted": "2026-11-30T21:38:46+09:00"
-      }
-    ],
-    "id": "3887272c4337",
-    "first_seen": "2026-12-01T06:53:56+09:00",
-    "updated": "2026-12-01T06:53:56+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "title": "Sohn Minsu Curated 34 Yu Dayoon",
-    "title_ko": "손민수 Curated 34 유다윤",
-    "venue": "Hyundai Card Understage",
-    "venue_ko": "현대카드 언더스테이지",
-    "venue_handle": "understage",
-    "area": "Itaewon",
-    "city": "Seoul",
-    "lineup": [
-      "Yu Dayoon"
-    ],
-    "lineup_ko": [
-      "유다윤"
-    ],
-    "price": null,
-    "ticket_url": null,
-    "genres": [
-      "world"
-    ],
-    "notes": "Violin performance. Tickets via NOL.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "hyundaicard_dive",
-        "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
-        "posted": "2026-12-02T16:07:16+09:00"
-      }
-    ],
-    "id": "d4602ee6b20d",
-    "first_seen": "2026-12-03T07:47:03+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "22:00",
-    "title": "Big Night Out",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Maggod (Mongolia)",
-      "Drumatic (Mongolia)",
-      "Eddie",
-      "Sodef"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "pop",
-      "hip-hop"
-    ],
-    "notes": "No cover, but you must order a drink before entry. Runs all night; requests welcome.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgfNxeaBJ3E/",
-        "posted": "2026-12-03T22:17:57+09:00"
-      }
-    ],
-    "id": "f3b35bd9a792",
-    "first_seen": "2026-12-04T07:39:33+09:00",
-    "updated": "2026-12-04T07:39:33+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "title": "Kim Chamchi Trio",
-    "title_ko": "김참치 Trio",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Kim Chamchi",
-      "Kim Jonghyun",
-      "Heo Yechan"
-    ],
-    "lineup_ko": [
-      "김참치",
-      "김종현",
-      "허예찬"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DgfH7zTvIMS/",
-        "posted": "2026-12-03T21:25:08+09:00"
-      }
-    ],
-    "id": "d627fac84bd0",
-    "first_seen": "2026-12-04T07:39:33+09:00",
-    "updated": "2026-12-04T07:39:33+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "title": "Quartet 9 with Tommy Pratomo",
-    "title_ko": null,
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Quartet 9",
-      "Tommy Pratomo"
-    ],
-    "lineup_ko": [
-      "콰르텟 9",
-      "토미 프라토모"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "hip-hop"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DggeEqyk9xi/",
-        "posted": "2026-12-04T09:57:47+09:00"
-      }
-    ],
-    "id": "38bbe2a967fb",
-    "first_seen": "2026-12-05T06:49:19+09:00",
-    "updated": "2026-12-05T06:49:19+09:00"
-  },
-  {
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "22:00",
-    "title": "Kim Youngjik Quintet",
-    "title_ko": "김영직 QUINTET",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Kim Youngjik Quintet"
-    ],
-    "lineup_ko": [
-      "김영직 QUINTET"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DggeEqyk9xi/",
-        "posted": "2026-12-04T09:57:47+09:00"
-      }
-    ],
-    "id": "377751e5b743",
-    "first_seen": "2026-12-05T06:49:19+09:00",
-    "updated": "2026-12-05T06:49:19+09:00"
-  },
-  {
     "date": "2026-12-05",
     "doors": "17:30",
     "start": "18:00",
@@ -965,6 +574,61 @@
     "id": "b1e1da9b32a6",
     "first_seen": "2026-12-06T06:44:22+09:00",
     "updated": "2026-12-06T06:44:22+09:00"
+  },
+  {
+    "date": "2026-12-07",
+    "doors": null,
+    "start": "20:00",
+    "title": "Kim Taeguk Quintet",
+    "title_ko": "김태국 퀸텟",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Taeguk",
+      "Ojiik",
+      "Kim Minjun",
+      "Lee Dongmin",
+      "Manuel Weyand",
+      "Kim Taeguk Quintet",
+      "Kim Taeguk (alto sax)",
+      "Ojiik (alto sax)",
+      "Kim Minjun (piano)",
+      "Lee Dongmin (bass)",
+      "Manuel Weyand (drums)"
+    ],
+    "lineup_ko": [
+      "김태국",
+      "Ojiik",
+      "김민준",
+      "이동민",
+      "Manuel Weyand",
+      "김태국 퀸텟"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and bank transfer, then confirm name/date. Outside snacks allowed (₩5,000 per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dgm2ytwP1hB/",
+        "posted": "2026-12-06T21:29:16+09:00"
+      },
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/reel/DgmxtnvSopQ/",
+        "posted": "2026-12-06T20:45:47+09:00"
+      }
+    ],
+    "id": "857651e33e6d",
+    "first_seen": "2026-12-07T06:44:45+09:00",
+    "updated": "2026-12-07T06:44:45+09:00"
   },
   {
     "date": "2026-12-10",

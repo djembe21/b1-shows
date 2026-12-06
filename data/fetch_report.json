@@ -1,11 +1,11 @@
 {
-  "run": "2026-12-06T06:44:22+09:00",
+  "run": "2026-12-07T06:44:45+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
-      "events": 2
+      "new": 0,
+      "events": 0
     },
     "strangefruitseoul": {
       "status": "error",
@@ -14,8 +14,8 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "channel1969.seoul": {
       "status": "ok",
@@ -86,14 +86,14 @@
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 1,
       "events": 0
     },
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
-      "events": 5
+      "new": 0,
+      "events": 0
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -120,8 +120,8 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 4,
-      "events": 1
+      "new": 3,
+      "events": 2
     },
     "bandbyebyebadman": {
       "status": "ok",
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 9,
-  "added": 5,
-  "merged": 4,
+  "posts_checked": 4,
+  "added": 1,
+  "merged": 1,
   "errors": 3
 }

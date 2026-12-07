@@ -1,254 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "doors": "17:30",
-    "start": "18:00",
-    "title": "Very First Last Month Ever",
-    "title_ko": "샤프의 12월",
-    "venue": "Club SHARP",
-    "venue_ko": "클럽 샤프",
-    "venue_handle": "club_sharp",
-    "area": "Mangwon",
-    "city": "Seoul",
-    "lineup": [
-      "The Reseters",
-      "Seoul Dolmangchi",
-      "...Whatever That Means",
-      "18Fevers",
-      "Startline",
-      "Lustrouble"
-    ],
-    "lineup_ko": [
-      "서울 돌망치"
-    ],
-    "price": "Adv ₩30k / Door ₩35k",
-    "ticket_url": null,
-    "genres": [
-      "punk",
-      "hardcore"
-    ],
-    "notes": "Advance by bank transfer to Woori Bank by 4 Dec 23:59; no refunds. Say your name at the door.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "club_sharp",
-        "url": "https://www.instagram.com/p/DfT2uaZP2GM/",
-        "posted": "2026-11-04T15:52:46+09:00"
-      },
-      {
-        "handle": "club_sharp",
-        "url": "https://www.instagram.com/p/De8Xei5sU29/",
-        "posted": "2026-10-26T12:57:06+09:00"
-      }
-    ],
-    "id": "b8cc388d5e12",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-12-05",
-    "doors": "18:00",
-    "start": "19:00",
-    "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-    "title_ko": "월하정인",
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "omm..",
-      "Noridogam",
-      "Geukrakjo DJ Party: B.RALTA",
-      "Tiger Disco",
-      "Range Vak"
-    ],
-    "lineup_ko": [
-      "옴",
-      "놀이도감",
-      "극락조"
-    ],
-    "price": "Adv ₩40,000 / Door ₩45,000",
-    "ticket_url": null,
-    "genres": [
-      "experimental",
-      "dj"
-    ],
-    "notes": "Live show tickets open 23 Nov 8PM via profile linktree; standing, no door sales if sold out. DJ party alone ₩10,000 at door; free for live ticket holders.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/Df9SD5Do5Hb/",
-        "posted": "2026-11-20T17:59:24+09:00"
-      }
-    ],
-    "id": "bc928d5d2172",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-12-05",
-    "doors": "19:15",
-    "start": "20:15",
-    "title": "Dirty Boots",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Varnish",
-      "Merry Hey Day",
-      "Long Time No Shit",
-      "Low High Low"
-    ],
-    "lineup_ko": [
-      "바니쉬",
-      "메리헤이데이",
-      "롱타임노쉿",
-      "로우하이로우"
-    ],
-    "price": "₩30,000 (door)",
-    "ticket_url": null,
-    "genres": [
-      "punk",
-      "rock"
-    ],
-    "notes": "Door sales only, no advance booking; tickets from ~1 hr before. Minors must leave by 10pm. DJ party from 11pm.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgNS4SjyBKd/",
-        "posted": "2026-11-26T23:22:28+09:00"
-      }
-    ],
-    "id": "32614f6c276e",
-    "first_seen": "2026-11-27T06:51:34+09:00",
-    "updated": "2026-11-27T06:51:34+09:00"
-  },
-  {
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "19:00",
-    "title": "Pet Sounds Indie Live",
-    "title_ko": "펫사운즈 인디 라이브",
-    "venue": "Pet Sounds",
-    "venue_ko": "펫사운즈",
-    "venue_handle": "petsoundsmusicpub",
-    "area": "Itaewon",
-    "city": "Seoul",
-    "lineup": [
-      "Parakho",
-      "Sayang"
-    ],
-    "lineup_ko": [
-      "파락호",
-      "사양"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "rock"
-    ],
-    "notes": "Free entry; located on the 3F of SUB RIOT, Itaewon.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "petsoundsmusicpub",
-        "url": "https://www.instagram.com/p/DgcGVHzmHy8/",
-        "posted": "2026-12-02T17:13:21+09:00"
-      }
-    ],
-    "id": "a5c4f1593ab5",
-    "first_seen": "2026-12-03T07:47:03+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
-  },
-  {
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "20:00",
-    "title": "Jazz People Rising Star",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Yejin Angela Park",
-      "Kim Taeguk",
-      "Min Hongki",
-      "Kim Minjun",
-      "Jo Yuyun",
-      "Kim Jonghyun",
-      "Song Hayeon"
-    ],
-    "lineup_ko": [
-      "예진 안젤라 박",
-      "김태국",
-      "민홍기",
-      "김민준",
-      "조유윤",
-      "김종현",
-      "송하연"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 charge per 2 people). Runs 20:00-22:00.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dgh4YigPl7l/",
-        "posted": "2026-12-04T23:06:59+09:00"
-      }
-    ],
-    "id": "8793d292529b",
-    "first_seen": "2026-12-05T06:49:19+09:00",
-    "updated": "2026-12-05T06:49:19+09:00"
-  },
-  {
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "18:00",
-    "title": "Jazz Live Show",
-    "title_ko": null,
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Paul Kirby Quintet",
-      "IBQ (Ilsan Baekseok Quartet)",
-      "Matthew Bae Quintet"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay for drinks after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/Dgi7onHE2Gy/",
-        "posted": "2026-12-05T08:54:35+09:00"
-      }
-    ],
-    "id": "e34d825d908a",
-    "first_seen": "2026-12-06T06:44:22+09:00",
-    "updated": "2026-12-06T06:44:22+09:00"
-  },
-  {
     "date": "2026-12-06",
     "doors": null,
     "start": "17:00",
@@ -629,6 +380,47 @@
     "id": "857651e33e6d",
     "first_seen": "2026-12-07T06:44:45+09:00",
     "updated": "2026-12-07T06:44:45+09:00"
+  },
+  {
+    "date": "2026-12-08",
+    "doors": null,
+    "start": "19:30",
+    "title": "Jazz Jam Day",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Oh Young-jun (piano)",
+      "Jun Smith (guitar)",
+      "Jang Seung-ho (bass)",
+      "Lee Seong-gu (drums)"
+    ],
+    "lineup_ko": [
+      "오영준",
+      "준스미스",
+      "장승호",
+      "이성구"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dgpa19NPXu9/",
+        "posted": "2026-12-07T21:22:47+09:00"
+      }
+    ],
+    "id": "6dfc5869f2fb",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
   },
   {
     "date": "2026-12-10",
@@ -1205,6 +997,44 @@
     "updated": "2026-12-02T07:40:01+09:00"
   },
   {
+    "date": "2026-12-13",
+    "doors": "20:30",
+    "start": "21:00",
+    "title": "Tiny AF Show",
+    "title_ko": null,
+    "venue": "Spin and Grind",
+    "venue_ko": "스핀앤그라인드",
+    "venue_handle": "spinandgrind",
+    "area": "Sinchon",
+    "city": "Seoul",
+    "lineup": [
+      "Things We Say",
+      "Tone Deaf"
+    ],
+    "lineup_ko": [
+      "띵스 위 세이",
+      "톤 데프"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "hardcore",
+      "punk"
+    ],
+    "notes": "Free, but check in via QR code at the door; first-come, first-served. Can check in early during the 4-8pm record market.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "spinandgrind",
+        "url": "https://www.instagram.com/p/Dgo_AuLkgRq/",
+        "posted": "2026-12-07T17:19:32+09:00"
+      }
+    ],
+    "id": "6124ed314258",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
+  },
+  {
     "date": "2026-12-17",
     "doors": "19:00",
     "start": "20:00",
@@ -1349,6 +1179,35 @@
     "updated": "2026-12-02T07:40:01+09:00"
   },
   {
+    "date": "2026-12-18",
+    "doors": null,
+    "start": null,
+    "title": "Year-End Special: Gayo Night (Day 1)",
+    "title_ko": "송년 특집 가요의밤",
+    "venue": "Channel 1969",
+    "venue_ko": "채널1969",
+    "venue_handle": "channel1969.seoul",
+    "area": "Yeonnam",
+    "city": "Seoul",
+    "lineup": [],
+    "lineup_ko": [],
+    "price": null,
+    "ticket_url": null,
+    "genres": [],
+    "notes": "Lineup, times and ticket info to be announced; two-day run on 18 and 19 Dec.",
+    "confidence": 0.55,
+    "sources": [
+      {
+        "handle": "channel1969.seoul",
+        "url": "https://www.instagram.com/reel/DgpL5SDuh7t/",
+        "posted": "2026-12-07T19:16:13+09:00"
+      }
+    ],
+    "id": "98aab82f1f9a",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
+  },
+  {
     "date": "2026-12-19",
     "doors": null,
     "start": "17:00",
@@ -1447,7 +1306,8 @@
       "Omar and the Eastern Power",
       "Huladang",
       "NAUN",
-      "SUN"
+      "SUN",
+      "Omar & The Eastern Power"
     ],
     "lineup_ko": [
       "오마르와 동방전력",
@@ -1459,7 +1319,8 @@
     "ticket_url": null,
     "genres": [
       "world",
-      "dj"
+      "dj",
+      "rock"
     ],
     "notes": "Tickets open 27 Nov 8PM via profile Linktree. Hula party ₩11,000 extra; DJ party free. Minors need guardian and ID.",
     "confidence": 0.85,
@@ -1468,11 +1329,21 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DgFBbFoo3RS/",
         "posted": "2026-11-23T18:07:57+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DgpE6q4zQ4A/",
+        "posted": "2026-12-07T18:12:09+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/reel/DgpE0xyTLUe/",
+        "posted": "2026-12-07T18:10:52+09:00"
       }
     ],
     "id": "49c2ba07025a",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-08T06:55:56+09:00"
   },
   {
     "date": "2026-12-19",
@@ -1584,6 +1455,71 @@
     "id": "63a065e0d4f5",
     "first_seen": "2026-12-05T06:49:19+09:00",
     "updated": "2026-12-05T06:49:19+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": null,
+    "title": "Year-End Special: Gayo Night (Day 2)",
+    "title_ko": "송년 특집 가요의밤",
+    "venue": "Channel 1969",
+    "venue_ko": "채널1969",
+    "venue_handle": "channel1969.seoul",
+    "area": "Yeonnam",
+    "city": "Seoul",
+    "lineup": [],
+    "lineup_ko": [],
+    "price": null,
+    "ticket_url": null,
+    "genres": [],
+    "notes": "Lineup, times and ticket info to be announced; two-day run on 18 and 19 Dec.",
+    "confidence": 0.55,
+    "sources": [
+      {
+        "handle": "channel1969.seoul",
+        "url": "https://www.instagram.com/reel/DgpL5SDuh7t/",
+        "posted": "2026-12-07T19:16:13+09:00"
+      }
+    ],
+    "id": "2010e37314e3",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "17:30",
+    "title": "2026 One Over N",
+    "title_ko": "2026 엔분의일",
+    "venue": "KT&G Sangsangmadang Live Hall",
+    "venue_ko": "KT&G 상상마당 라이브홀",
+    "venue_handle": "ssmadang_live",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "One Over N"
+    ],
+    "lineup_ko": [
+      "엔분의일"
+    ],
+    "price": "₩66,000",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "notes": "Final One Over N show of 2026. Book via Melon Ticket; inquiries via DM to with_palette_.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/DgooMKmHHDg/",
+        "posted": "2026-12-07T14:00:07+09:00"
+      }
+    ],
+    "id": "269dbcb21ee9",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
   },
   {
     "date": "2026-12-20",
@@ -2400,6 +2336,50 @@
     "id": "14398aaf4496",
     "first_seen": "2026-12-03T07:47:03+09:00",
     "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-27",
+    "doors": null,
+    "start": "17:00",
+    "title": "All You Need Is Love",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Baekgyeul",
+      "Nyteh",
+      "KYSB",
+      "Dayangsung",
+      "V01D"
+    ],
+    "lineup_ko": [
+      "백결",
+      "나이테",
+      "김영석밴드",
+      "다양성",
+      "보이드"
+    ],
+    "price": "₩35,000",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "notes": "Door sales only, no advance booking; tickets on sale 1 hour before start. Minors must leave by 21:00.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgoubQhuEJN/",
+        "posted": "2026-12-07T14:54:40+09:00"
+      }
+    ],
+    "id": "63c77bb06756",
+    "first_seen": "2026-12-08T06:55:56+09:00",
+    "updated": "2026-12-08T06:55:56+09:00"
   },
   {
     "date": "2026-12-31",

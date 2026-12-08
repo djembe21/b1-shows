@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-08T06:55:56.194411+09:00",
-  "count": 57,
+  "generated": "2026-12-09T06:54:48.209538+09:00",
+  "count": 60,
   "events": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "doors": null,
-      "start": "19:30",
-      "title": "Jazz Jam Day",
+      "start": "20:00",
+      "title": "Bjorn Solli Band",
       "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
@@ -14,34 +14,33 @@
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Oh Young-jun (piano)",
-        "Jun Smith (guitar)",
-        "Jang Seung-ho (bass)",
-        "Lee Seong-gu (drums)"
+        "Bjorn Solli",
+        "Kim Ji-seok",
+        "Paul Kirby",
+        "Kim Dae-ho",
+        "Manuel Weyand"
       ],
       "lineup_ko": [
-        "오영준",
-        "준스미스",
-        "장승호",
-        "이성구"
+        "김지석",
+        "김대호"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.85,
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.93,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dgpa19NPXu9/",
-          "posted": "2026-12-07T21:22:47+09:00"
+          "url": "https://www.instagram.com/p/DgsJKAEvtIu/",
+          "posted": "2026-12-08T22:45:56+09:00"
         }
       ],
-      "id": "6dfc5869f2fb",
-      "first_seen": "2026-12-08T06:55:56+09:00",
-      "updated": "2026-12-08T06:55:56+09:00"
+      "id": "b093d921d898",
+      "first_seen": "2026-12-09T06:54:48+09:00",
+      "updated": "2026-12-09T06:54:48+09:00"
     },
     {
       "date": "2026-12-10",
@@ -77,6 +76,49 @@
       "id": "ef7520cf12ad",
       "first_seen": "2026-12-02T07:40:01+09:00",
       "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "doors": "19:30",
+      "start": "20:00",
+      "title": "Thirsty Thursday",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Cursor",
+        "Bulnabangdeul",
+        "Sundown Club",
+        "Nomer Noise"
+      ],
+      "lineup_ko": [
+        "커서",
+        "불나방들",
+        "선다운클럽",
+        "노머노이즈"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "punk",
+        "pop"
+      ],
+      "notes": "Door sales only, no advance tickets. Under-18s must leave by 10pm. Alternative party follows from 10pm.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DgrH_BwPLcr/",
+          "posted": "2026-12-08T13:18:57+09:00"
+        }
+      ],
+      "id": "316443d8004d",
+      "first_seen": "2026-12-09T06:54:48+09:00",
+      "updated": "2026-12-09T06:54:48+09:00"
     },
     {
       "date": "2026-12-11",
@@ -1301,6 +1343,51 @@
     },
     {
       "date": "2026-12-24",
+      "doors": "17:30",
+      "start": "18:30",
+      "title": "Christmas Tribute Party",
+      "title_ko": "FF 크리스마스 이브 트리뷰트 파티",
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Welcome to Chocholand (Green Day tribute)",
+        "Anarki Culture (Skid Row tribute)",
+        "Kyudo (Oasis tribute)",
+        "HarryBigButton (Motörhead tribute)",
+        "Poser (My Chemical Romance tribute)"
+      ],
+      "lineup_ko": [
+        "웰컴투 초초랜드",
+        "아나키 컬쳐",
+        "규도",
+        "해리빅버튼",
+        "포져군단"
+      ],
+      "price": "₩35,000 (door only)",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "punk",
+        "metal"
+      ],
+      "notes": "Door sales only, no advance booking; ticketing opens about 1 hour before. Under-18s must leave by 22:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dgr_k3GROVm/",
+          "posted": "2026-12-08T21:22:14+09:00"
+        }
+      ],
+      "id": "e72cd71ab340",
+      "first_seen": "2026-12-09T06:54:48+09:00",
+      "updated": "2026-12-09T06:54:48+09:00"
+    },
+    {
+      "date": "2026-12-24",
       "doors": "19:00",
       "start": "20:00",
       "title": "Thursday Music Life",
@@ -1741,7 +1828,8 @@
       "ticket_url": null,
       "genres": [
         "singer-songwriter",
-        "folk"
+        "folk",
+        "rock"
       ],
       "notes": "Reserved seating. Tickets open 30 Nov 6PM exclusively on Melon Ticket.",
       "confidence": 0.95,
@@ -1755,11 +1843,16 @@
           "handle": "ssmadang_live",
           "url": "https://www.instagram.com/reel/DgW9R88vZIC/",
           "posted": "2026-11-30T17:18:19+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/reel/DgrNBAGJkCt/",
+          "posted": "2026-12-08T14:00:38+09:00"
         }
       ],
       "id": "6385ee4c72bb",
       "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-01T06:53:56+09:00"
+      "updated": "2026-12-09T06:54:48+09:00"
     },
     {
       "date": "2026-12-26",
@@ -2163,11 +2256,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DgY9sEOvhjf/",
           "posted": "2026-12-01T12:00:09+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/Dgq_XhrCBvV/",
+          "posted": "2026-12-08T12:01:14+09:00"
         }
       ],
       "id": "4d30020c01ea",
       "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
+      "updated": "2026-12-09T06:54:48+09:00"
     },
     {
       "date": "2027-01-10",
@@ -2204,6 +2302,41 @@
       "id": "7687fcbb0d4e",
       "first_seen": "2026-12-04T07:39:33+09:00",
       "updated": "2026-12-04T07:39:33+09:00"
+    },
+    {
+      "date": "2027-01-15",
+      "doors": null,
+      "start": "20:00",
+      "title": "as we are: Rolling 32nd Anniversary Concert",
+      "title_ko": "Whiteusedsocks 단독 콘서트 'as we are' : 롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Whiteusedsocks"
+      ],
+      "lineup_ko": [
+        "Whiteusedsocks"
+      ],
+      "price": "₩50,000",
+      "ticket_url": "ticket.melon.com",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Melon Ticket booking opens 15 Dec 2026 at 20:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DgrPeEhBmxt/",
+          "posted": "2026-12-08T14:21:51+09:00"
+        }
+      ],
+      "id": "61cd85ff73b8",
+      "first_seen": "2026-12-09T06:54:48+09:00",
+      "updated": "2026-12-09T06:54:48+09:00"
     },
     {
       "date": "2027-01-29",

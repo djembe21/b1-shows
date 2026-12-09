@@ -1,47 +1,7 @@
 {
-  "generated": "2026-12-09T06:54:48.209538+09:00",
-  "count": 60,
+  "generated": "2026-12-10T07:07:26.650425+09:00",
+  "count": 61,
   "events": [
-    {
-      "date": "2026-12-09",
-      "doors": null,
-      "start": "20:00",
-      "title": "Bjorn Solli Band",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Bjorn Solli",
-        "Kim Ji-seok",
-        "Paul Kirby",
-        "Kim Dae-ho",
-        "Manuel Weyand"
-      ],
-      "lineup_ko": [
-        "김지석",
-        "김대호"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DgsJKAEvtIu/",
-          "posted": "2026-12-08T22:45:56+09:00"
-        }
-      ],
-      "id": "b093d921d898",
-      "first_seen": "2026-12-09T06:54:48+09:00",
-      "updated": "2026-12-09T06:54:48+09:00"
-    },
     {
       "date": "2026-12-10",
       "doors": "19:00",
@@ -119,6 +79,80 @@
       "id": "316443d8004d",
       "first_seen": "2026-12-09T06:54:48+09:00",
       "updated": "2026-12-09T06:54:48+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "doors": null,
+      "start": "20:00",
+      "title": "Paul Kirby Quartet",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Paul Kirby",
+        "Im Dalgyun",
+        "Sean Pentland",
+        "Kim Minchan"
+      ],
+      "lineup_ko": [
+        "임달균",
+        "김민찬"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dgupw3RvJgX/",
+          "posted": "2026-12-09T22:09:22+09:00"
+        }
+      ],
+      "id": "1f75bf2ebb68",
+      "first_seen": "2026-12-10T07:07:26+09:00",
+      "updated": "2026-12-10T07:07:26+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "doors": null,
+      "start": "23:00",
+      "title": "Rock Meets Pop",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "DJ Eddie"
+      ],
+      "lineup_ko": [],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "rock",
+        "pop"
+      ],
+      "notes": "No cover. Half rock, half chart hits (pop, EDM, hip-hop, R&B) all night in Hongdae.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DgvKmSkyObU/",
+          "posted": "2026-12-10T02:57:33+09:00"
+        }
+      ],
+      "id": "e9cdfeac1b8e",
+      "first_seen": "2026-12-10T07:07:26+09:00",
+      "updated": "2026-12-10T07:07:26+09:00"
     },
     {
       "date": "2026-12-11",

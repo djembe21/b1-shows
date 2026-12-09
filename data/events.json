@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "doors": null,
-    "start": "20:00",
-    "title": "Kim Taeguk Quintet",
-    "title_ko": "김태국 퀸텟",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Kim Taeguk",
-      "Ojiik",
-      "Kim Minjun",
-      "Lee Dongmin",
-      "Manuel Weyand",
-      "Kim Taeguk Quintet",
-      "Kim Taeguk (alto sax)",
-      "Ojiik (alto sax)",
-      "Kim Minjun (piano)",
-      "Lee Dongmin (bass)",
-      "Manuel Weyand (drums)"
-    ],
-    "lineup_ko": [
-      "김태국",
-      "Ojiik",
-      "김민준",
-      "이동민",
-      "Manuel Weyand",
-      "김태국 퀸텟"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and bank transfer, then confirm name/date. Outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dgm2ytwP1hB/",
-        "posted": "2026-12-06T21:29:16+09:00"
-      },
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/reel/DgmxtnvSopQ/",
-        "posted": "2026-12-06T20:45:47+09:00"
-      }
-    ],
-    "id": "857651e33e6d",
-    "first_seen": "2026-12-07T06:44:45+09:00",
-    "updated": "2026-12-07T06:44:45+09:00"
-  },
-  {
     "date": "2026-12-08",
     "doors": null,
     "start": "19:30",
@@ -136,6 +81,43 @@
     "updated": "2026-12-09T06:54:48+09:00"
   },
   {
+    "date": "2026-12-09",
+    "doors": null,
+    "start": "19:00",
+    "title": "Jazz Live Show!",
+    "title_ko": null,
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Sanghyun Quartet",
+      "Kim Jeongrae Standard Quartet"
+    ],
+    "lineup_ko": [
+      "김상현 퀄텟",
+      "김정래 스탠다드 퀄텟"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DgtyJWmkwOO/",
+        "posted": "2026-12-09T14:03:19+09:00"
+      }
+    ],
+    "id": "29623c526e81",
+    "first_seen": "2026-12-10T07:07:26+09:00",
+    "updated": "2026-12-10T07:07:26+09:00"
+  },
+  {
     "date": "2026-12-10",
     "doors": "19:00",
     "start": "20:00",
@@ -212,6 +194,80 @@
     "id": "316443d8004d",
     "first_seen": "2026-12-09T06:54:48+09:00",
     "updated": "2026-12-09T06:54:48+09:00"
+  },
+  {
+    "date": "2026-12-10",
+    "doors": null,
+    "start": "23:00",
+    "title": "Rock Meets Pop",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "DJ Eddie"
+    ],
+    "lineup_ko": [],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "rock",
+      "pop"
+    ],
+    "notes": "No cover. Half rock, half chart hits (pop, EDM, hip-hop, R&B) all night in Hongdae.",
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgvKmSkyObU/",
+        "posted": "2026-12-10T02:57:33+09:00"
+      }
+    ],
+    "id": "e9cdfeac1b8e",
+    "first_seen": "2026-12-10T07:07:26+09:00",
+    "updated": "2026-12-10T07:07:26+09:00"
+  },
+  {
+    "date": "2026-12-10",
+    "doors": null,
+    "start": "20:00",
+    "title": "Paul Kirby Quartet",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Paul Kirby",
+      "Im Dalgyun",
+      "Sean Pentland",
+      "Kim Minchan"
+    ],
+    "lineup_ko": [
+      "임달균",
+      "김민찬"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dgupw3RvJgX/",
+        "posted": "2026-12-09T22:09:22+09:00"
+      }
+    ],
+    "id": "1f75bf2ebb68",
+    "first_seen": "2026-12-10T07:07:26+09:00",
+    "updated": "2026-12-10T07:07:26+09:00"
   },
   {
     "date": "2026-12-11",

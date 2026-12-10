@@ -1,46 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "19:30",
-    "title": "Jazz Jam Day",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Oh Young-jun (piano)",
-      "Jun Smith (guitar)",
-      "Jang Seung-ho (bass)",
-      "Lee Seong-gu (drums)"
-    ],
-    "lineup_ko": [
-      "오영준",
-      "준스미스",
-      "장승호",
-      "이성구"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dgpa19NPXu9/",
-        "posted": "2026-12-07T21:22:47+09:00"
-      }
-    ],
-    "id": "6dfc5869f2fb",
-    "first_seen": "2026-12-08T06:55:56+09:00",
-    "updated": "2026-12-08T06:55:56+09:00"
-  },
-  {
     "date": "2026-12-09",
     "doors": null,
     "start": "20:00",
@@ -398,6 +357,80 @@
     "updated": "2026-12-06T06:44:22+09:00"
   },
   {
+    "date": "2026-12-11",
+    "doors": null,
+    "start": "22:00",
+    "title": "Big Christmas Night Out",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "DJ Eddie",
+      "DJ Sodef"
+    ],
+    "lineup_ko": [],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "pop"
+    ],
+    "notes": "No cover. Pop hits, throwbacks and Christmas classics, requests welcome; runs all night.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgxKCOlRVs1/",
+        "posted": "2026-12-10T21:41:42+09:00"
+      }
+    ],
+    "id": "5583e800eb85",
+    "first_seen": "2026-12-11T07:15:39+09:00",
+    "updated": "2026-12-11T07:15:39+09:00"
+  },
+  {
+    "date": "2026-12-11",
+    "doors": null,
+    "start": "20:00",
+    "title": "Lee Miyoung Super Trio",
+    "title_ko": "이미영 Super Trio",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Lee Miyoung",
+      "Im Songhyeok",
+      "Moon Saerom"
+    ],
+    "lineup_ko": [
+      "이미영",
+      "임송혁",
+      "문새롬"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and deposit to Woori Bank; outside snacks allowed (₩5,000 per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DgxKuiMyheI/",
+        "posted": "2026-12-10T21:35:53+09:00"
+      }
+    ],
+    "id": "766989b5b329",
+    "first_seen": "2026-12-11T07:15:39+09:00",
+    "updated": "2026-12-11T07:15:39+09:00"
+  },
+  {
     "date": "2026-12-12",
     "doors": null,
     "start": "18:00",
@@ -541,7 +574,8 @@
     "ticket_url": null,
     "genres": [
       "r&b/soul",
-      "electronic"
+      "electronic",
+      "rock"
     ],
     "notes": "Tickets via Melon Ticket from 23 Nov, 18:00; Hyundai Card holders get 10% off (₩49,500), max 2 tickets.",
     "confidence": 0.95,
@@ -555,11 +589,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
         "posted": "2026-12-02T16:07:16+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/DgwkUy7oayI/",
+        "posted": "2026-12-10T16:00:01+09:00"
       }
     ],
     "id": "822b1343d84d",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2026-12-12",
@@ -675,6 +714,47 @@
     "id": "de05d63f1bd0",
     "first_seen": "2026-12-06T06:44:22+09:00",
     "updated": "2026-12-06T06:44:22+09:00"
+  },
+  {
+    "date": "2026-12-12",
+    "doors": null,
+    "start": null,
+    "title": "Kim Minchan Quartet",
+    "title_ko": "김민찬 Quartet",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Minchan (drums)",
+      "Im Mijeong (piano)",
+      "OJIIK (saxophone)",
+      "Lee Dongmin (bass)"
+    ],
+    "lineup_ko": [
+      "김민찬",
+      "임미정",
+      "OJIIK",
+      "이동민"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": null,
+    "confidence": 0.85,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/reel/DgxF_sZyhps/",
+        "posted": "2026-12-10T20:55:33+09:00"
+      }
+    ],
+    "id": "e715a6228ffc",
+    "first_seen": "2026-12-11T07:15:39+09:00",
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2026-12-13",
@@ -1212,7 +1292,8 @@
     "ticket_url": null,
     "genres": [
       "shoegaze",
-      "pop"
+      "pop",
+      "rock"
     ],
     "notes": "Two-day run (19 and 20 Dec). Tickets via Melon Ticket.",
     "confidence": 0.88,
@@ -1221,11 +1302,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
         "posted": "2026-12-02T16:07:16+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/DgwkUy7oayI/",
+        "posted": "2026-12-10T16:00:01+09:00"
       }
     ],
     "id": "1fec292bafce",
     "first_seen": "2026-12-03T07:47:03+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2026-12-19",
@@ -1334,6 +1420,46 @@
     "updated": "2026-12-08T06:55:56+09:00"
   },
   {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "21:15",
+    "title": "Winter Wonderland",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "SERO",
+      "ONDO",
+      "WE STEAL ORANGES"
+    ],
+    "lineup_ko": [
+      "세로",
+      "온도",
+      "감귤서리단"
+    ],
+    "price": "₩30,000 (door only)",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "punk"
+    ],
+    "notes": "Door sales only, no presale; minors must leave by 10pm. DJ party follows at 23:15.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgxRDDLxh9O/",
+        "posted": "2026-12-10T22:33:52+09:00"
+      }
+    ],
+    "id": "9989a8f5ebc2",
+    "first_seen": "2026-12-11T07:15:39+09:00",
+    "updated": "2026-12-11T07:15:39+09:00"
+  },
+  {
     "date": "2026-12-20",
     "doors": null,
     "start": "18:00",
@@ -1435,7 +1561,8 @@
     "ticket_url": null,
     "genres": [
       "shoegaze",
-      "pop"
+      "pop",
+      "rock"
     ],
     "notes": "Second day of two-day run. Tickets via Melon Ticket.",
     "confidence": 0.88,
@@ -1444,11 +1571,16 @@
         "handle": "hyundaicard_dive",
         "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
         "posted": "2026-12-02T16:07:16+09:00"
+      },
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/DgwkUy7oayI/",
+        "posted": "2026-12-10T16:00:01+09:00"
       }
     ],
     "id": "287389f6ecd5",
     "first_seen": "2026-12-03T07:47:03+09:00",
-    "updated": "2026-12-03T07:47:03+09:00"
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2026-12-24",
@@ -1920,6 +2052,48 @@
     "id": "bf6bfb9c9b15",
     "first_seen": "2026-11-28T06:52:49+09:00",
     "updated": "2026-11-28T06:52:49+09:00"
+  },
+  {
+    "date": "2026-12-25",
+    "doors": "17:00",
+    "start": "18:00",
+    "title": "Christmas Lights",
+    "title_ko": "크리스마스 라이트",
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "FuturePeerClub",
+      "DEFAULT",
+      "sonlmor",
+      "NATASHA"
+    ],
+    "lineup_ko": [
+      "퓨처피어클럽",
+      "디폴트",
+      "손을모아",
+      "나타샤"
+    ],
+    "price": "₩40,000",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "notes": "Door sales only, no advance booking; first 50 guests get a Christmas gift; minors leave by 22:00. One more act TBA.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DgwNXGJRQzN/",
+        "posted": "2026-12-10T12:39:39+09:00"
+      }
+    ],
+    "id": "589e526332f5",
+    "first_seen": "2026-12-11T07:15:39+09:00",
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2026-12-26",
@@ -2446,11 +2620,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DgeHR30sWRf/",
         "posted": "2026-12-03T12:00:09+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/reel/DgwI2u5CkJk/",
+        "posted": "2026-12-10T12:00:36+09:00"
       }
     ],
     "id": "7687fcbb0d4e",
     "first_seen": "2026-12-04T07:39:33+09:00",
-    "updated": "2026-12-04T07:39:33+09:00"
+    "updated": "2026-12-11T07:15:39+09:00"
   },
   {
     "date": "2027-01-15",

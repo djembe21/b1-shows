@@ -1,209 +1,7 @@
 {
-  "generated": "2026-12-11T07:15:39.911961+09:00",
-  "count": 62,
+  "generated": "2026-12-12T07:02:28.654286+09:00",
+  "count": 59,
   "events": [
-    {
-      "date": "2026-12-11",
-      "doors": "17:30",
-      "start": "18:30",
-      "title": "Friday I'm in Love FF",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Sitzar",
-        "Terus",
-        "Gohi",
-        "Peeppeep",
-        "Freewill"
-      ],
-      "lineup_ko": [
-        "시저",
-        "뚜루스",
-        "고히",
-        "핍핍",
-        "프리윌"
-      ],
-      "price": "₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "rock"
-      ],
-      "notes": "Door sales only, no advance booking; tickets from 1 hour before start. Under-18s must leave by 22:00.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgkE1-mPAfQ/",
-          "posted": "2026-12-05T19:38:42+09:00"
-        }
-      ],
-      "id": "8ded067022f6",
-      "first_seen": "2026-12-06T06:44:22+09:00",
-      "updated": "2026-12-06T06:44:22+09:00"
-    },
-    {
-      "date": "2026-12-11",
-      "doors": null,
-      "start": "20:00",
-      "title": "MARIE Christmas",
-      "title_ko": "2026 김마리 연말 단독 콘서트 <MARIE Christmas>",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Kim Mari"
-      ],
-      "lineup_ko": [
-        "김마리"
-      ],
-      "price": "₩77,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter"
-      ],
-      "notes": "Tickets via Melon Ticket. Inquiries: 02-323-2460.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DgMTcVqltru/",
-          "posted": "2026-11-26T14:00:06+09:00"
-        }
-      ],
-      "id": "57bf9a9bd067",
-      "first_seen": "2026-11-27T06:51:34+09:00",
-      "updated": "2026-11-27T06:51:34+09:00"
-    },
-    {
-      "date": "2026-12-11",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Marshall Live from Wolha Jeongin",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "Yoo Younghyun",
-        "Reverty Crew Party",
-        "String North Noodle",
-        "DoongGae",
-        "Queazy",
-        "NWPH.",
-        "POSE"
-      ],
-      "lineup_ko": [
-        "유영현",
-        "스트링노스누들",
-        "둥개"
-      ],
-      "price": "₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter",
-        "dj",
-        "electronic"
-      ],
-      "notes": "Tickets open 23 Nov 8PM via link in bio. Standing, first come. No door sales if sold out. Minors need a guardian; ID check.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/Df_3A02o5Zw/",
-          "posted": "2026-11-21T18:00:47+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DgcUPPEz21n/",
-          "posted": "2026-12-02T19:16:18+09:00"
-        }
-      ],
-      "id": "a8ded7681b92",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
-    },
-    {
-      "date": "2026-12-11",
-      "doors": null,
-      "start": "20:00",
-      "title": "Lee Miyoung Super Trio",
-      "title_ko": "이미영 Super Trio",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Lee Miyoung",
-        "Im Songhyeok",
-        "Moon Saerom"
-      ],
-      "lineup_ko": [
-        "이미영",
-        "임송혁",
-        "문새롬"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and deposit to Woori Bank; outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DgxKuiMyheI/",
-          "posted": "2026-12-10T21:35:53+09:00"
-        }
-      ],
-      "id": "766989b5b329",
-      "first_seen": "2026-12-11T07:15:39+09:00",
-      "updated": "2026-12-11T07:15:39+09:00"
-    },
-    {
-      "date": "2026-12-11",
-      "doors": null,
-      "start": "22:00",
-      "title": "Big Christmas Night Out",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "DJ Eddie",
-        "DJ Sodef"
-      ],
-      "lineup_ko": [],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "pop"
-      ],
-      "notes": "No cover. Pop hits, throwbacks and Christmas classics, requests welcome; runs all night.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgxKCOlRVs1/",
-          "posted": "2026-12-10T21:41:42+09:00"
-        }
-      ],
-      "id": "5583e800eb85",
-      "first_seen": "2026-12-11T07:15:39+09:00",
-      "updated": "2026-12-11T07:15:39+09:00"
-    },
     {
       "date": "2026-12-12",
       "doors": null,
@@ -240,7 +38,7 @@
     },
     {
       "date": "2026-12-12",
-      "doors": null,
+      "doors": "18:30",
       "start": "18:00",
       "title": "Chanmin Solo Concert: Breathing Method (呼吸法)",
       "title_ko": "呼吸法 호흡법",
@@ -267,11 +65,16 @@
           "handle": "ssmadang_live",
           "url": "https://www.instagram.com/p/DfgUP6SiQ9A/",
           "posted": "2026-11-09T12:00:33+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DgzW4OsjAF-/",
+          "posted": "2026-12-11T18:00:29+09:00"
         }
       ],
       "id": "ab8ee882ed02",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-12T07:02:28+09:00"
     },
     {
       "date": "2026-12-12",
@@ -362,6 +165,56 @@
       "id": "2b5257bdfefa",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-12",
+      "doors": null,
+      "start": "20:00",
+      "title": "Kim Minchan Quartet",
+      "title_ko": "김민찬 Quartet",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Kim Minchan (drums)",
+        "Im Mijeong (piano)",
+        "OJIIK (saxophone)",
+        "Lee Dongmin (bass)",
+        "Kim Minchan Quartet",
+        "Im Mijeong",
+        "Lee Dongmin"
+      ],
+      "lineup_ko": [
+        "김민찬",
+        "임미정",
+        "OJIIK",
+        "이동민",
+        "김민찬 Quartet"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/reel/DgxF_sZyhps/",
+          "posted": "2026-12-10T20:55:33+09:00"
+        },
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dgzw7TAyaTk/",
+          "posted": "2026-12-11T21:48:09+09:00"
+        }
+      ],
+      "id": "e715a6228ffc",
+      "first_seen": "2026-12-11T07:15:39+09:00",
+      "updated": "2026-12-12T07:02:28+09:00"
     },
     {
       "date": "2026-12-12",
@@ -490,49 +343,8 @@
       "updated": "2026-11-24T08:35:31+09:00"
     },
     {
-      "date": "2026-12-12",
-      "doors": null,
-      "start": null,
-      "title": "Kim Minchan Quartet",
-      "title_ko": "김민찬 Quartet",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Kim Minchan (drums)",
-        "Im Mijeong (piano)",
-        "OJIIK (saxophone)",
-        "Lee Dongmin (bass)"
-      ],
-      "lineup_ko": [
-        "김민찬",
-        "임미정",
-        "OJIIK",
-        "이동민"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": null,
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/reel/DgxF_sZyhps/",
-          "posted": "2026-12-10T20:55:33+09:00"
-        }
-      ],
-      "id": "e715a6228ffc",
-      "first_seen": "2026-12-11T07:15:39+09:00",
-      "updated": "2026-12-11T07:15:39+09:00"
-    },
-    {
       "date": "2026-12-13",
-      "doors": null,
+      "doors": "17:30",
       "start": "17:00",
       "title": "Chanmin Solo Concert: Breathing Method (呼吸法)",
       "title_ko": "呼吸法 호흡법",
@@ -559,11 +371,16 @@
           "handle": "ssmadang_live",
           "url": "https://www.instagram.com/p/DfgUP6SiQ9A/",
           "posted": "2026-11-09T12:00:33+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DgzW4OsjAF-/",
+          "posted": "2026-12-11T18:00:29+09:00"
         }
       ],
       "id": "49bc543115cd",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-12T07:02:28+09:00"
     },
     {
       "date": "2026-12-13",
@@ -688,17 +505,22 @@
         "punk"
       ],
       "notes": "Free, but check in via QR code at the door; first-come, first-served. Can check in early during the 4-8pm record market.",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "sources": [
         {
           "handle": "spinandgrind",
           "url": "https://www.instagram.com/p/Dgo_AuLkgRq/",
           "posted": "2026-12-07T17:19:32+09:00"
+        },
+        {
+          "handle": "spinandgrind",
+          "url": "https://www.instagram.com/p/Dgyu8WOSBnR/",
+          "posted": "2026-12-11T12:15:45+09:00"
         }
       ],
       "id": "6124ed314258",
       "first_seen": "2026-12-08T06:55:56+09:00",
-      "updated": "2026-12-08T06:55:56+09:00"
+      "updated": "2026-12-12T07:02:28+09:00"
     },
     {
       "date": "2026-12-17",
@@ -2323,6 +2145,86 @@
       "id": "184c36f08f9d",
       "first_seen": "2026-11-27T06:51:34+09:00",
       "updated": "2026-12-04T07:39:33+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
+      "start": "18:00",
+      "title": "ONE LOUD NEW YEAR",
+      "title_ko": null,
+      "venue": "KT&G Sangsangmadang Live Hall",
+      "venue_ko": "KT&G 상상마당 라이브홀",
+      "venue_handle": "ssmadang_live",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "ChRocktikal",
+        "Rolling Quartz"
+      ],
+      "lineup_ko": [
+        "크록티칼",
+        "롤링쿼츠"
+      ],
+      "price": "₩88,000",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "All standing. Tickets open 16 Dec 2026 at 18:00 exclusively on Melon Ticket.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DgytpHjidxL/",
+          "posted": "2026-12-11T12:00:11+09:00"
+        }
+      ],
+      "id": "3868493d687b",
+      "first_seen": "2026-12-12T07:02:28+09:00",
+      "updated": "2026-12-12T07:02:28+09:00"
+    },
+    {
+      "date": "2027-01-08",
+      "doors": "17:30",
+      "start": "18:30",
+      "title": "SPECIALZ",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "BWL",
+        "THE SSYNDROME",
+        "HANGRONAN",
+        "SHIN SOOHYUN",
+        "AGAMI"
+      ],
+      "lineup_ko": [
+        "벤치위레오",
+        "더씬드롬",
+        "행로난",
+        "신수현",
+        "아가미"
+      ],
+      "price": "₩40,000",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "Door sales only, no advance booking. Under-18s must leave by 10pm. No outside food or drink.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DgzkJVVx4es/",
+          "posted": "2026-12-11T19:56:28+09:00"
+        }
+      ],
+      "id": "1531bba96f83",
+      "first_seen": "2026-12-12T07:02:28+09:00",
+      "updated": "2026-12-12T07:02:28+09:00"
     },
     {
       "date": "2027-01-08",

@@ -1,11 +1,11 @@
 {
-  "run": "2026-12-11T07:15:39+09:00",
+  "run": "2026-12-12T07:02:28+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 3,
-      "events": 3
+      "new": 1,
+      "events": 1
     },
     "strangefruitseoul": {
       "status": "error",
@@ -14,8 +14,8 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "channel1969.seoul": {
       "status": "ok",
@@ -26,8 +26,8 @@
     "ssmadang_live": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 2,
+      "events": 3
     },
     "clubsteelface": {
       "status": "ok",
@@ -44,7 +44,7 @@
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 1,
       "events": 0
     },
     "club_sharp": {
@@ -74,13 +74,13 @@
     "spinandgrind": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 2,
+      "events": 1
     },
     "morene__sukha": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 1,
       "events": 0
     },
     "petsoundsmusicpub": {
@@ -92,8 +92,8 @@
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 2
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -120,8 +120,8 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 3,
-      "events": 2
+      "new": 4,
+      "events": 1
     },
     "bandbyebyebadman": {
       "status": "ok",
@@ -138,8 +138,8 @@
     "hyundaicard_dive": {
       "status": "ok",
       "posts": 12,
-      "new": 3,
-      "events": 3
+      "new": 2,
+      "events": 0
     },
     "liveclubday": {
       "status": "ok",
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 12,
-  "added": 5,
-  "merged": 4,
+  "posts_checked": 14,
+  "added": 3,
+  "merged": 5,
   "errors": 3
 }

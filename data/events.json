@@ -1,157 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "doors": "19:00",
-    "start": "20:00",
-    "title": "Thursday Music Life",
-    "title_ko": "목요음악생활",
-    "venue": "Channel 1969",
-    "venue_ko": "채널1969",
-    "venue_handle": "channel1969.seoul",
-    "area": "Yeonnam",
-    "city": "Seoul",
-    "lineup": [
-      "Rockin Pepperoni",
-      "Papercoat"
-    ],
-    "lineup_ko": [
-      "락킨페퍼로니",
-      "종이코트"
-    ],
-    "price": "₩10,000",
-    "ticket_url": null,
-    "genres": [],
-    "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "channel1969.seoul",
-        "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
-        "posted": "2026-12-01T12:30:10+09:00"
-      }
-    ],
-    "id": "ef7520cf12ad",
-    "first_seen": "2026-12-02T07:40:01+09:00",
-    "updated": "2026-12-02T07:40:01+09:00"
-  },
-  {
-    "date": "2026-12-10",
-    "doors": "19:30",
-    "start": "20:00",
-    "title": "Thirsty Thursday",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Cursor",
-      "Bulnabangdeul",
-      "Sundown Club",
-      "Nomer Noise"
-    ],
-    "lineup_ko": [
-      "커서",
-      "불나방들",
-      "선다운클럽",
-      "노머노이즈"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "rock",
-      "punk",
-      "pop"
-    ],
-    "notes": "Door sales only, no advance tickets. Under-18s must leave by 10pm. Alternative party follows from 10pm.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgrH_BwPLcr/",
-        "posted": "2026-12-08T13:18:57+09:00"
-      }
-    ],
-    "id": "316443d8004d",
-    "first_seen": "2026-12-09T06:54:48+09:00",
-    "updated": "2026-12-09T06:54:48+09:00"
-  },
-  {
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "23:00",
-    "title": "Rock Meets Pop",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "DJ Eddie"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "rock",
-      "pop"
-    ],
-    "notes": "No cover. Half rock, half chart hits (pop, EDM, hip-hop, R&B) all night in Hongdae.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/DgvKmSkyObU/",
-        "posted": "2026-12-10T02:57:33+09:00"
-      }
-    ],
-    "id": "e9cdfeac1b8e",
-    "first_seen": "2026-12-10T07:07:26+09:00",
-    "updated": "2026-12-10T07:07:26+09:00"
-  },
-  {
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "20:00",
-    "title": "Paul Kirby Quartet",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Paul Kirby",
-      "Im Dalgyun",
-      "Sean Pentland",
-      "Kim Minchan"
-    ],
-    "lineup_ko": [
-      "임달균",
-      "김민찬"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dgupw3RvJgX/",
-        "posted": "2026-12-09T22:09:22+09:00"
-      }
-    ],
-    "id": "1f75bf2ebb68",
-    "first_seen": "2026-12-10T07:07:26+09:00",
-    "updated": "2026-12-10T07:07:26+09:00"
-  },
-  {
     "date": "2026-12-11",
     "doors": "19:00",
     "start": "20:00",
@@ -730,6 +578,44 @@
     "updated": "2026-12-12T07:02:28+09:00"
   },
   {
+    "date": "2026-12-12",
+    "doors": null,
+    "start": "18:00",
+    "title": "Jazz Live Show!",
+    "title_ko": null,
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Kyro Trio with Je Young",
+      "Trio 1M",
+      "Hong Minjun Quartet"
+    ],
+    "lineup_ko": [
+      "홍민준 쿼텟"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "world"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/Dg1GbdXk9vK/",
+        "posted": "2026-12-12T10:15:14+09:00"
+      }
+    ],
+    "id": "eacf53ce9634",
+    "first_seen": "2026-12-13T07:04:41+09:00",
+    "updated": "2026-12-13T07:04:41+09:00"
+  },
+  {
     "date": "2026-12-13",
     "doors": "17:30",
     "start": "17:00",
@@ -908,6 +794,45 @@
     "id": "6124ed314258",
     "first_seen": "2026-12-08T06:55:56+09:00",
     "updated": "2026-12-12T07:02:28+09:00"
+  },
+  {
+    "date": "2026-12-13",
+    "doors": null,
+    "start": "20:00",
+    "title": "Oh Eun-hye Trio",
+    "title_ko": "오은혜 Trio",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Oh Eun-hye (piano)",
+      "Jeon Chang-min (bass)",
+      "Song Jun-young (drums)"
+    ],
+    "lineup_ko": [
+      "오은혜",
+      "전창민",
+      "송준영"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people). Set runs 20:00–22:00.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dg3TQtQyrP0/",
+        "posted": "2026-12-13T06:45:54+09:00"
+      }
+    ],
+    "id": "7c7ae1a8a44b",
+    "first_seen": "2026-12-13T07:04:41+09:00",
+    "updated": "2026-12-13T07:04:41+09:00"
   },
   {
     "date": "2026-12-17",

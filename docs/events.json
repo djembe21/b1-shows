@@ -1,347 +1,7 @@
 {
-  "generated": "2026-12-12T07:02:28.654286+09:00",
-  "count": 59,
+  "generated": "2026-12-13T07:04:41.121932+09:00",
+  "count": 52,
   "events": [
-    {
-      "date": "2026-12-12",
-      "doors": null,
-      "start": "17:00",
-      "title": "Oh, Caroline – Maggie's Garden 2nd EP Release Party",
-      "title_ko": null,
-      "venue": "Baby Doll",
-      "venue_ko": "베이비돌",
-      "venue_handle": "babydoll_seoul",
-      "area": "Sinchon",
-      "city": "Seoul",
-      "lineup": [
-        "Maggie's Garden"
-      ],
-      "lineup_ko": [],
-      "price": "Adv ₩30,000 / Door ₩35,000",
-      "ticket_url": null,
-      "genres": [
-        "folk",
-        "singer-songwriter"
-      ],
-      "notes": "Advance tickets via the link in the maggiesgarden_official Instagram profile.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "babydoll_seoul",
-          "url": "https://www.instagram.com/p/DgZJwSlk-fA/",
-          "posted": "2026-12-01T13:45:33+09:00"
-        }
-      ],
-      "id": "66a2e2252db7",
-      "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": "18:30",
-      "start": "18:00",
-      "title": "Chanmin Solo Concert: Breathing Method (呼吸法)",
-      "title_ko": "呼吸法 호흡법",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Chanmin"
-      ],
-      "lineup_ko": [
-        "찬민"
-      ],
-      "price": "₩66,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter"
-      ],
-      "notes": "Reserved seating. Tickets on Melon Ticket only, opening 16 Nov at 19:00.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DfgUP6SiQ9A/",
-          "posted": "2026-11-09T12:00:33+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DgzW4OsjAF-/",
-          "posted": "2026-12-11T18:00:29+09:00"
-        }
-      ],
-      "id": "ab8ee882ed02",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-12T07:02:28+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": null,
-      "start": "19:00",
-      "title": "DJ Soulscape Curated 30 RAKUNELAMA",
-      "title_ko": "DJ Soulscape Curated 30 RAKUNELAMA",
-      "venue": "Hyundai Card Understage",
-      "venue_ko": "현대카드 언더스테이지",
-      "venue_handle": "understage",
-      "area": "Itaewon",
-      "city": "Seoul",
-      "lineup": [
-        "RAKUNELAMA"
-      ],
-      "lineup_ko": [
-        "라쿠네라마",
-        "라쿠넬라마"
-      ],
-      "price": "₩55,000",
-      "ticket_url": null,
-      "genres": [
-        "r&b/soul",
-        "electronic",
-        "rock"
-      ],
-      "notes": "Tickets via Melon Ticket from 23 Nov, 18:00; Hyundai Card holders get 10% off (₩49,500), max 2 tickets.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/Df90j8cIBth/",
-          "posted": "2026-11-20T11:00:40+09:00"
-        },
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
-          "posted": "2026-12-02T16:07:16+09:00"
-        },
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/DgwkUy7oayI/",
-          "posted": "2026-12-10T16:00:01+09:00"
-        }
-      ],
-      "id": "822b1343d84d",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-11T07:15:39+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Marshall Live from 월하정인",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "OYSTERS",
-        "BABO",
-        "Being 可愛い",
-        "SUNUG",
-        "SONG YOUNGNAM",
-        "DJ HALAPINO"
-      ],
-      "lineup_ko": [
-        "오이스터즈",
-        "바보"
-      ],
-      "price": "₩50,000",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "dj"
-      ],
-      "notes": "Live show ticket sales open 23 Nov, 8PM, via link in bio; standing, no door sales. Minors need guardian; ID check; one drink required.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgBy7LOo8en/",
-          "posted": "2026-11-22T12:03:32+09:00"
-        }
-      ],
-      "id": "2b5257bdfefa",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": null,
-      "start": "20:00",
-      "title": "Kim Minchan Quartet",
-      "title_ko": "김민찬 Quartet",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Kim Minchan (drums)",
-        "Im Mijeong (piano)",
-        "OJIIK (saxophone)",
-        "Lee Dongmin (bass)",
-        "Kim Minchan Quartet",
-        "Im Mijeong",
-        "Lee Dongmin"
-      ],
-      "lineup_ko": [
-        "김민찬",
-        "임미정",
-        "OJIIK",
-        "이동민",
-        "김민찬 Quartet"
-      ],
-      "price": "₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/reel/DgxF_sZyhps/",
-          "posted": "2026-12-10T20:55:33+09:00"
-        },
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dgzw7TAyaTk/",
-          "posted": "2026-12-11T21:48:09+09:00"
-        }
-      ],
-      "id": "e715a6228ffc",
-      "first_seen": "2026-12-11T07:15:39+09:00",
-      "updated": "2026-12-12T07:02:28+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": "19:15",
-      "start": "20:15",
-      "title": "Thunderstruck",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Wul",
-        "Vampire Hotel",
-        "Crackberry",
-        "Tequila Old Fashioned"
-      ],
-      "lineup_ko": [],
-      "price": "₩30,000 (door only)",
-      "ticket_url": null,
-      "genres": [
-        "punk",
-        "rock"
-      ],
-      "notes": "Door sales only, no advance tickets; minors must leave by 10pm. DJ party starts at 11pm after the live sets.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgkFn5ptRjW/",
-          "posted": "2026-12-05T19:45:07+09:00"
-        }
-      ],
-      "id": "de05d63f1bd0",
-      "first_seen": "2026-12-06T06:44:22+09:00",
-      "updated": "2026-12-06T06:44:22+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": "21:50",
-      "start": null,
-      "title": "Night Show: Lady Action",
-      "title_ko": "Night Show : Lady Action",
-      "venue": "Channel 1969",
-      "venue_ko": "채널1969",
-      "venue_handle": "channel1969.seoul",
-      "area": "Yeonnam",
-      "city": "Seoul",
-      "lineup": [
-        "Universe Mongae",
-        "jacqui (Band set)",
-        "MADDYXP",
-        "CHARMING HEO",
-        "leejeehyang"
-      ],
-      "lineup_ko": [
-        "우주멍게",
-        "재키",
-        "매디엑스피",
-        "허챠밍",
-        "이지향"
-      ],
-      "price": "Adv ₩20,000 / Door ₩25,000",
-      "ticket_url": null,
-      "genres": [
-        "electronic",
-        "dj"
-      ],
-      "notes": "Advance includes 1 free shot; book via Naver Reservation (채널1969). Live sets plus DJs Charming Heo and leejeehyang.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/p/DgZl5lOlJ3F/",
-          "posted": "2026-12-01T17:51:30+09:00"
-        }
-      ],
-      "id": "10f10af24dab",
-      "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
-    },
-    {
-      "date": "2026-12-12",
-      "doors": null,
-      "start": null,
-      "title": "Very First Last Month Ever",
-      "title_ko": "샤프의 12월",
-      "venue": "Club SHARP",
-      "venue_ko": "클럽 샤프",
-      "venue_handle": "club_sharp",
-      "area": "Mangwon",
-      "city": "Seoul",
-      "lineup": [
-        "Find the Spot",
-        "Sutegoro",
-        "Huqueymsaw",
-        "Dustpan (JPN)",
-        "Tonedeaf (JPN)"
-      ],
-      "lineup_ko": [
-        "흑염소"
-      ],
-      "price": "Adv ₩30k / Door ₩35k",
-      "ticket_url": null,
-      "genres": [
-        "punk",
-        "hardcore"
-      ],
-      "notes": "Advance via the form link on the behindthetongue account. Show time differs; check that day's poster.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "club_sharp",
-          "url": "https://www.instagram.com/p/DfT2uaZP2GM/",
-          "posted": "2026-11-04T15:52:46+09:00"
-        },
-        {
-          "handle": "club_sharp",
-          "url": "https://www.instagram.com/p/De8Xei5sU29/",
-          "posted": "2026-10-26T12:57:06+09:00"
-        }
-      ],
-      "id": "5d16f128ffa8",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
-    },
     {
       "date": "2026-12-13",
       "doors": "17:30",
@@ -478,6 +138,45 @@
       "id": "3e6698a79302",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-12-05T06:49:19+09:00"
+    },
+    {
+      "date": "2026-12-13",
+      "doors": null,
+      "start": "20:00",
+      "title": "Oh Eun-hye Trio",
+      "title_ko": "오은혜 Trio",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Oh Eun-hye (piano)",
+        "Jeon Chang-min (bass)",
+        "Song Jun-young (drums)"
+      ],
+      "lineup_ko": [
+        "오은혜",
+        "전창민",
+        "송준영"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people). Set runs 20:00–22:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dg3TQtQyrP0/",
+          "posted": "2026-12-13T06:45:54+09:00"
+        }
+      ],
+      "id": "7c7ae1a8a44b",
+      "first_seen": "2026-12-13T07:04:41+09:00",
+      "updated": "2026-12-13T07:04:41+09:00"
     },
     {
       "date": "2026-12-13",

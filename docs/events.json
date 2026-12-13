@@ -1,225 +1,79 @@
 {
-  "generated": "2026-12-13T07:04:41.121932+09:00",
+  "generated": "2026-12-14T06:59:31.557415+09:00",
   "count": 52,
   "events": [
     {
-      "date": "2026-12-13",
-      "doors": "17:30",
-      "start": "17:00",
-      "title": "Chanmin Solo Concert: Breathing Method (呼吸法)",
-      "title_ko": "呼吸法 호흡법",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Chanmin"
-      ],
-      "lineup_ko": [
-        "찬민"
-      ],
-      "price": "₩66,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter"
-      ],
-      "notes": "Reserved seating. Tickets on Melon Ticket only, opening 16 Nov at 19:00.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DfgUP6SiQ9A/",
-          "posted": "2026-11-09T12:00:33+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DgzW4OsjAF-/",
-          "posted": "2026-12-11T18:00:29+09:00"
-        }
-      ],
-      "id": "49bc543115cd",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-12T07:02:28+09:00"
-    },
-    {
-      "date": "2026-12-13",
-      "doors": "17:00",
-      "start": "17:30",
-      "title": "Another Strive Presents: moreru Live in Seoul 2026",
-      "title_ko": null,
-      "venue": "Baby Doll",
-      "venue_ko": "베이비돌",
-      "venue_handle": "babydoll_seoul",
-      "area": "Sinchon",
-      "city": "Seoul",
-      "lineup": [
-        "moreru",
-        "RunCamelRun",
-        "CHASM",
-        "Naiite",
-        "palecistus"
-      ],
-      "lineup_ko": [
-        "moreru",
-        "낙타야도망가",
-        "CHASM",
-        "Naiite",
-        "palecistus"
-      ],
-      "price": "Adv ₩40k / Door ₩50k",
-      "ticket_url": null,
-      "genres": [
-        "hardcore",
-        "noise",
-        "experimental"
-      ],
-      "notes": "Teen ticket ₩25,000. Ticket link in @another_strive bio. Moshing and diving may occur.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "babydoll_seoul",
-          "url": "https://www.instagram.com/p/DgZJ5HFz88T/",
-          "posted": "2026-12-01T13:47:13+09:00"
-        }
-      ],
-      "id": "1507d4f9c8d5",
-      "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
-    },
-    {
-      "date": "2026-12-13",
-      "doors": "17:00",
-      "start": "18:00",
-      "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "Sagong",
-        "Cadejo",
-        "Maibai",
-        "Maibai (Shin Seungtae)"
-      ],
-      "lineup_ko": [
-        "사공",
-        "까데호",
-        "마이바이"
-      ],
-      "price": "₩40,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter",
-        "folk",
-        "rock"
-      ],
-      "notes": "Tickets open 23 Nov 8PM via profile linktree; standing, no door sales if sold out. Sagong's free acoustic set is at 16:00. Minors need a guardian; ID check.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgCb_CUo99w/",
-          "posted": "2026-11-22T18:02:19+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DghSHo9T68t/",
-          "posted": "2026-12-04T17:33:47+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DghRb6ozSUY/",
-          "posted": "2026-12-04T17:31:02+09:00"
-        }
-      ],
-      "id": "3e6698a79302",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-05T06:49:19+09:00"
-    },
-    {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "doors": null,
       "start": "20:00",
-      "title": "Oh Eun-hye Trio",
-      "title_ko": "오은혜 Trio",
+      "title": null,
+      "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
       "venue_handle": "sounddog_jazz",
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Oh Eun-hye (piano)",
-        "Jeon Chang-min (bass)",
-        "Song Jun-young (drums)"
+        "Seorae Pullers"
       ],
       "lineup_ko": [
-        "오은혜",
-        "전창민",
-        "송준영"
+        "서래풀러스"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people). Set runs 20:00–22:00.",
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
       "confidence": 0.9,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dg3TQtQyrP0/",
-          "posted": "2026-12-13T06:45:54+09:00"
+          "url": "https://www.instagram.com/p/Dg46UgSSMtD/",
+          "posted": "2026-12-13T21:46:26+09:00"
         }
       ],
-      "id": "7c7ae1a8a44b",
-      "first_seen": "2026-12-13T07:04:41+09:00",
-      "updated": "2026-12-13T07:04:41+09:00"
+      "id": "ae23db3faac6",
+      "first_seen": "2026-12-14T06:59:31+09:00",
+      "updated": "2026-12-14T06:59:31+09:00"
     },
     {
-      "date": "2026-12-13",
-      "doors": "20:30",
-      "start": "21:00",
-      "title": "Tiny AF Show",
+      "date": "2026-12-15",
+      "doors": null,
+      "start": "20:00",
+      "title": "Yuki Futami: Tribute to Cedar Walton",
       "title_ko": null,
-      "venue": "Spin and Grind",
-      "venue_ko": "스핀앤그라인드",
-      "venue_handle": "spinandgrind",
-      "area": "Sinchon",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Things We Say",
-        "Tone Deaf"
+        "Yuki Futami",
+        "Park Jin-gyo",
+        "Lee Seong-gu"
       ],
       "lineup_ko": [
-        "띵스 위 세이",
-        "톤 데프"
+        "박진교",
+        "이성구"
       ],
-      "price": "Free",
+      "price": "₩30,000",
       "ticket_url": null,
       "genres": [
-        "hardcore",
-        "punk"
+        "jazz"
       ],
-      "notes": "Free, but check in via QR code at the door; first-come, first-served. Can check in early during the 4-8pm record market.",
-      "confidence": 0.95,
+      "notes": "Book by text 010-5368-2584 or bank transfer, then text name/date. Outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.93,
       "sources": [
         {
-          "handle": "spinandgrind",
-          "url": "https://www.instagram.com/p/Dgo_AuLkgRq/",
-          "posted": "2026-12-07T17:19:32+09:00"
-        },
-        {
-          "handle": "spinandgrind",
-          "url": "https://www.instagram.com/p/Dgyu8WOSBnR/",
-          "posted": "2026-12-11T12:15:45+09:00"
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dg3tSrtyuCy/",
+          "posted": "2026-12-13T10:33:21+09:00"
         }
       ],
-      "id": "6124ed314258",
-      "first_seen": "2026-12-08T06:55:56+09:00",
-      "updated": "2026-12-12T07:02:28+09:00"
+      "id": "b53615c962c7",
+      "first_seen": "2026-12-14T06:59:31+09:00",
+      "updated": "2026-12-14T06:59:31+09:00"
     },
     {
       "date": "2026-12-17",
@@ -295,6 +149,45 @@
       "id": "b8405b49f6ca",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-18",
+      "doors": null,
+      "start": "20:00",
+      "title": "Dabin Ryu Trio",
+      "title_ko": "류다빈 Trio",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Dabin Ryu",
+        "Jeon Changmin",
+        "Song Junyoung"
+      ],
+      "lineup_ko": [
+        "류다빈",
+        "전창민",
+        "송준영"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dg3tGDtSd04/",
+          "posted": "2026-12-13T10:31:37+09:00"
+        }
+      ],
+      "id": "fad2d1998559",
+      "first_seen": "2026-12-14T06:59:31+09:00",
+      "updated": "2026-12-14T06:59:31+09:00"
     },
     {
       "date": "2026-12-18",
@@ -1124,6 +1017,46 @@
       "date": "2026-12-24",
       "doors": null,
       "start": "20:00",
+      "title": "Richman & Groove Nice Merry Christmas",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Richman",
+        "Baek Jin-hee",
+        "Io"
+      ],
+      "lineup_ko": [
+        "리치맨",
+        "백진희",
+        "아이오"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "funk",
+        "jazz"
+      ],
+      "notes": "Reserve by text or bank deposit; snacks may be brought in (₩5,000 charge per 2 people). Show runs 20:00-22:00.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dg37VaBkjFv/",
+          "posted": "2026-12-13T12:36:00+09:00"
+        }
+      ],
+      "id": "6a8ed206ecad",
+      "first_seen": "2026-12-14T06:59:31+09:00",
+      "updated": "2026-12-14T06:59:31+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "doors": null,
+      "start": "20:00",
       "title": "Christmas Jazz Live! – Jazz Singer Carol Special",
       "title_ko": "크리스마스 재즈싱어 캐롤 특집",
       "venue": "Subriot",
@@ -1354,6 +1287,47 @@
       "id": "13ec849ec0cf",
       "first_seen": "2026-11-25T06:54:24+09:00",
       "updated": "2026-11-25T06:54:24+09:00"
+    },
+    {
+      "date": "2026-12-25",
+      "doors": null,
+      "start": "20:00",
+      "title": "Tuna Kim's Christmas Special",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Tuna Kim",
+        "Lee Yu-geon",
+        "Bae Min-hyeok",
+        "Shin Myeong-jun"
+      ],
+      "lineup_ko": [
+        "튜나 킴",
+        "이유건",
+        "배민혁",
+        "신명준"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text or bank deposit; snacks may be brought in (₩5,000 charge per 2 people). Show runs 20:00-22:00.",
+      "confidence": 0.92,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dg37VaBkjFv/",
+          "posted": "2026-12-13T12:36:00+09:00"
+        }
+      ],
+      "id": "a8068fb454ca",
+      "first_seen": "2026-12-14T06:59:31+09:00",
+      "updated": "2026-12-14T06:59:31+09:00"
     },
     {
       "date": "2026-12-25",

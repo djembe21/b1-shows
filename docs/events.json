@@ -1,42 +1,7 @@
 {
-  "generated": "2026-12-14T06:59:31.557415+09:00",
-  "count": 52,
+  "generated": "2026-12-15T06:58:57.254079+09:00",
+  "count": 55,
   "events": [
-    {
-      "date": "2026-12-14",
-      "doors": null,
-      "start": "20:00",
-      "title": null,
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Seorae Pullers"
-      ],
-      "lineup_ko": [
-        "서래풀러스"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dg46UgSSMtD/",
-          "posted": "2026-12-13T21:46:26+09:00"
-        }
-      ],
-      "id": "ae23db3faac6",
-      "first_seen": "2026-12-14T06:59:31+09:00",
-      "updated": "2026-12-14T06:59:31+09:00"
-    },
     {
       "date": "2026-12-15",
       "doors": null,
@@ -109,6 +74,49 @@
       "id": "a09b52cc3575",
       "first_seen": "2026-12-02T07:40:01+09:00",
       "updated": "2026-12-02T07:40:01+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "doors": "19:30",
+      "start": "20:00",
+      "title": "Thursday Vibes",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "All Systems Green",
+        "AKI",
+        "51",
+        "OORO"
+      ],
+      "lineup_ko": [
+        "올 시스템즈 그린",
+        "아키",
+        "51",
+        "우로"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "punk",
+        "pop"
+      ],
+      "notes": "Cover at door only, no advance booking. Under-18s must leave by 10pm. Alternative party follows at 10pm.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dg7cxMXxntN/",
+          "posted": "2026-12-14T21:45:17+09:00"
+        }
+      ],
+      "id": "c160802e3491",
+      "first_seen": "2026-12-15T06:58:57+09:00",
+      "updated": "2026-12-15T06:58:57+09:00"
     },
     {
       "date": "2026-12-18",
@@ -769,6 +777,54 @@
       "id": "e2b7bf3d6100",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "doors": "17:00",
+      "start": "21:00",
+      "title": "Alternative Party",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "DJ Eddie",
+        "sonyeonseung",
+        "Kurande",
+        "Yeon and Pil",
+        "Sayang"
+      ],
+      "lineup_ko": [
+        "소년승",
+        "쿠란데",
+        "연앤필",
+        "사양"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "rock"
+      ],
+      "notes": "No cover, but you must order first to enter. Arrive before 10pm with a song request comment for a free Indie Cocktail.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dg7D9ZOxyJA/",
+          "posted": "2026-12-14T17:54:34+09:00"
+        },
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dg6zr64xO2Y/",
+          "posted": "2026-12-14T15:30:47+09:00"
+        }
+      ],
+      "id": "769458f335ee",
+      "first_seen": "2026-12-15T06:58:57+09:00",
+      "updated": "2026-12-15T06:58:57+09:00"
     },
     {
       "date": "2026-12-24",
@@ -1777,6 +1833,45 @@
     {
       "date": "2027-01-02",
       "doors": null,
+      "start": "14:00",
+      "title": "School iDol Story Vol.5",
+      "title_ko": "스쿨아이돌스토리 vol.5",
+      "venue": "1nfinity Club",
+      "venue_ko": "인피니티 클럽",
+      "venue_handle": "1nfntclb",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "Mê",
+        "Unmei",
+        "CHUYO",
+        "HARUMiNG",
+        "Nya",
+        "KDM",
+        "HKC"
+      ],
+      "lineup_ko": [],
+      "price": "₩15,000",
+      "ticket_url": null,
+      "genres": [
+        "dj"
+      ],
+      "notes": "Love Live! series DJ event, all ages; bring photo ID (students: student ID). Pre-order via bio link.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "1nfntclb",
+          "url": "https://www.instagram.com/p/Dg7dTFZJ8By/",
+          "posted": "2026-12-14T21:30:34+09:00"
+        }
+      ],
+      "id": "3b0163621775",
+      "first_seen": "2026-12-15T06:58:57+09:00",
+      "updated": "2026-12-15T06:58:57+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
       "start": "17:00",
       "title": "Bad Boy Ballad: SFC.JGR 1st Concert (Rolling 32nd Anniversary)",
       "title_ko": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연",
@@ -2014,6 +2109,41 @@
       "id": "61cd85ff73b8",
       "first_seen": "2026-12-09T06:54:48+09:00",
       "updated": "2026-12-09T06:54:48+09:00"
+    },
+    {
+      "date": "2027-01-22",
+      "doors": "19:30",
+      "start": "20:00",
+      "title": "HANBIN KIM 5th Solo Concert 'Take Five' - Rolling 32nd Anniversary Show",
+      "title_ko": "롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Hanbin Kim"
+      ],
+      "lineup_ko": [
+        "한빈킴"
+      ],
+      "price": "₩66,000",
+      "ticket_url": null,
+      "genres": [
+        "singer-songwriter"
+      ],
+      "notes": "Tickets on Melon Ticket; sales open 21 Dec 2026 at 20:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/Dg6cBIwHGoi/",
+          "posted": "2026-12-14T12:00:06+09:00"
+        }
+      ],
+      "id": "626c0d259d62",
+      "first_seen": "2026-12-15T06:58:57+09:00",
+      "updated": "2026-12-15T06:58:57+09:00"
     },
     {
       "date": "2027-01-29",

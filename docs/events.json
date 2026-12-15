@@ -1,12 +1,52 @@
 {
-  "generated": "2026-12-15T06:58:57.254079+09:00",
-  "count": 55,
+  "generated": "2026-12-16T07:09:21.290131+09:00",
+  "count": 62,
   "events": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "doors": null,
+      "start": "19:00",
+      "title": "Improvisation Session Special Tour",
+      "title_ko": "즉흥세션",
+      "venue": "Mudaeruk",
+      "venue_ko": "무대륙",
+      "venue_handle": null,
+      "area": null,
+      "city": "Seoul",
+      "lineup": [
+        "Mukai Chie",
+        "Miyamoto Takashi",
+        "Nakayama Hajime"
+      ],
+      "lineup_ko": [
+        "무카이 치에",
+        "미야모토 다카시",
+        "나카야마 하지메"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "experimental",
+        "jazz"
+      ],
+      "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+          "posted": "2026-12-15T14:23:30+09:00"
+        }
+      ],
+      "id": "ce5d057bd748",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
+    },
+    {
+      "date": "2026-12-16",
       "doors": null,
       "start": "20:00",
-      "title": "Yuki Futami: Tribute to Cedar Walton",
+      "title": "Kang Jaehoon Trio",
       "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
@@ -14,31 +54,28 @@
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Yuki Futami",
-        "Park Jin-gyo",
-        "Lee Seong-gu"
+        "Kang Jaehoon Trio"
       ],
       "lineup_ko": [
-        "박진교",
-        "이성구"
+        "강재훈 트리오"
       ],
-      "price": "₩30,000",
+      "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Book by text 010-5368-2584 or bank transfer, then text name/date. Outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.93,
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.9,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dg3tSrtyuCy/",
-          "posted": "2026-12-13T10:33:21+09:00"
+          "url": "https://www.instagram.com/p/Dg-F0aLSN3Y/",
+          "posted": "2026-12-15T22:03:07+09:00"
         }
       ],
-      "id": "b53615c962c7",
-      "first_seen": "2026-12-14T06:59:31+09:00",
-      "updated": "2026-12-14T06:59:31+09:00"
+      "id": "5b976134cff7",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
     },
     {
       "date": "2026-12-17",
@@ -117,6 +154,81 @@
       "id": "c160802e3491",
       "first_seen": "2026-12-15T06:58:57+09:00",
       "updated": "2026-12-15T06:58:57+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "doors": null,
+      "start": "23:00",
+      "title": "Goodbye My Seoul! Exchange Student Farewell Party",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Iggoe",
+        "DJ Eddie"
+      ],
+      "lineup_ko": [],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "pop"
+      ],
+      "notes": "Free entry, all night. Iggoe plays at midnight; cocktails 1+1 from 23:00 to 01:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dg-Ji1PR0hE/",
+          "posted": "2026-12-15T22:37:43+09:00"
+        }
+      ],
+      "id": "b5e2bedcfacd",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
+    },
+    {
+      "date": "2026-12-18",
+      "doors": null,
+      "start": "19:00",
+      "title": "Improvisation Session Special Tour",
+      "title_ko": "즉흥세션",
+      "venue": "NABI",
+      "venue_ko": "나비도꽃이었다",
+      "venue_handle": null,
+      "area": null,
+      "city": "Seoul",
+      "lineup": [
+        "Mukai Chie",
+        "Miyamoto Takashi",
+        "Nakayama Hajime"
+      ],
+      "lineup_ko": [
+        "무카이 치에",
+        "미야모토 다카시",
+        "나카야마 하지메"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "experimental",
+        "jazz"
+      ],
+      "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+          "posted": "2026-12-15T14:23:30+09:00"
+        }
+      ],
+      "id": "d81fc0112387",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
     },
     {
       "date": "2026-12-18",
@@ -490,6 +602,46 @@
       "id": "1fec292bafce",
       "first_seen": "2026-12-03T07:47:03+09:00",
       "updated": "2026-12-11T07:15:39+09:00"
+    },
+    {
+      "date": "2026-12-19",
+      "doors": null,
+      "start": "19:00",
+      "title": "Improvisation Session Special Tour",
+      "title_ko": "즉흥세션",
+      "venue": "Yogiga",
+      "venue_ko": "요기가",
+      "venue_handle": "yogigahanjoo",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Mukai Chie",
+        "Miyamoto Takashi",
+        "Nakayama Hajime"
+      ],
+      "lineup_ko": [
+        "무카이 치에",
+        "미야모토 다카시",
+        "나카야마 하지메"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "experimental",
+        "jazz"
+      ],
+      "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+          "posted": "2026-12-15T14:23:30+09:00"
+        }
+      ],
+      "id": "f9815ed48bc5",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
     },
     {
       "date": "2026-12-19",
@@ -2036,6 +2188,46 @@
     },
     {
       "date": "2027-01-10",
+      "doors": "16:45",
+      "start": "17:00",
+      "title": "Delay Relay AI 2027 - Day 3",
+      "title_ko": "딜레이 릴레이 AI",
+      "venue": "Baby Doll",
+      "venue_ko": "베이비돌",
+      "venue_handle": "babydoll_seoul",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "loosendoors",
+        "underflow",
+        "9B2",
+        "asraii",
+        "Confined White"
+      ],
+      "lineup_ko": [
+        "루즌도어즈",
+        "컨파인드 화이트"
+      ],
+      "price": null,
+      "ticket_url": "https://linktr.ee/delayrelay",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Part of the Delay Relay AI festival series; tickets and info via linktr.ee/delayrelay.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/Dg98fSbzcOw/",
+          "posted": "2026-12-15T20:41:47+09:00"
+        }
+      ],
+      "id": "28c7542d57f7",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
+    },
+    {
+      "date": "2027-01-10",
       "doors": null,
       "start": "17:00",
       "title": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' - Rolling Hall 32nd Anniversary",
@@ -2104,11 +2296,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DgrPeEhBmxt/",
           "posted": "2026-12-08T14:21:51+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/Dg9A7hLHJsQ/",
+          "posted": "2026-12-15T12:01:12+09:00"
         }
       ],
       "id": "61cd85ff73b8",
       "first_seen": "2026-12-09T06:54:48+09:00",
-      "updated": "2026-12-09T06:54:48+09:00"
+      "updated": "2026-12-16T07:09:21+09:00"
     },
     {
       "date": "2027-01-22",
@@ -2144,6 +2341,42 @@
       "id": "626c0d259d62",
       "first_seen": "2026-12-15T06:58:57+09:00",
       "updated": "2026-12-15T06:58:57+09:00"
+    },
+    {
+      "date": "2027-01-23",
+      "doors": null,
+      "start": "17:00",
+      "title": "HAPPY NEW DISCO: Rolling 32nd Anniversary Concert",
+      "title_ko": "히미츠 단독 콘서트 'HAPPY NEW DISCO' : 롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "HeMeets"
+      ],
+      "lineup_ko": [
+        "히미츠"
+      ],
+      "price": "₩66,000",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "pop"
+      ],
+      "notes": "Tickets on Melon Ticket; sales open 22 Dec 2026 at 20:00.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/Dg9A0A5CPz8/",
+          "posted": "2026-12-15T12:00:08+09:00"
+        }
+      ],
+      "id": "e5e251c00e01",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
     },
     {
       "date": "2027-01-29",
@@ -2189,6 +2422,47 @@
       "id": "8f8b3b67fd67",
       "first_seen": "2026-11-29T06:41:57+09:00",
       "updated": "2026-11-29T06:41:57+09:00"
+    },
+    {
+      "date": "2027-02-06",
+      "doors": "17:30",
+      "start": "17:45",
+      "title": "Delay Relay AI 2027 - Day 12",
+      "title_ko": "딜레이 릴레이 AI",
+      "venue": "Baby Doll",
+      "venue_ko": "베이비돌",
+      "venue_handle": "babydoll_seoul",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "RATIOFF",
+        "Bojeong",
+        "FauloCity",
+        "Taepyeongsigan",
+        "Mods Dive"
+      ],
+      "lineup_ko": [
+        "비공정",
+        "태평시간",
+        "모즈다이브"
+      ],
+      "price": null,
+      "ticket_url": "https://linktr.ee/delayrelay",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Part of the Delay Relay AI festival series; tickets and info via linktr.ee/delayrelay.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "babydoll_seoul",
+          "url": "https://www.instagram.com/p/Dg98fSbzcOw/",
+          "posted": "2026-12-15T20:41:47+09:00"
+        }
+      ],
+      "id": "fffab8c062dc",
+      "first_seen": "2026-12-16T07:09:21+09:00",
+      "updated": "2026-12-16T07:09:21+09:00"
     }
   ]
 }

@@ -1,261 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "doors": "17:30",
-    "start": "17:00",
-    "title": "Chanmin Solo Concert: Breathing Method (呼吸法)",
-    "title_ko": "呼吸法 호흡법",
-    "venue": "KT&G Sangsangmadang Live Hall",
-    "venue_ko": "KT&G 상상마당 라이브홀",
-    "venue_handle": "ssmadang_live",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Chanmin"
-    ],
-    "lineup_ko": [
-      "찬민"
-    ],
-    "price": "₩66,000",
-    "ticket_url": null,
-    "genres": [
-      "singer-songwriter"
-    ],
-    "notes": "Reserved seating. Tickets on Melon Ticket only, opening 16 Nov at 19:00.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "ssmadang_live",
-        "url": "https://www.instagram.com/p/DfgUP6SiQ9A/",
-        "posted": "2026-11-09T12:00:33+09:00"
-      },
-      {
-        "handle": "ssmadang_live",
-        "url": "https://www.instagram.com/p/DgzW4OsjAF-/",
-        "posted": "2026-12-11T18:00:29+09:00"
-      }
-    ],
-    "id": "49bc543115cd",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-12T07:02:28+09:00"
-  },
-  {
-    "date": "2026-12-13",
-    "doors": "17:00",
-    "start": "18:00",
-    "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-    "title_ko": "월하정인",
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "Sagong",
-      "Cadejo",
-      "Maibai",
-      "Maibai (Shin Seungtae)"
-    ],
-    "lineup_ko": [
-      "사공",
-      "까데호",
-      "마이바이"
-    ],
-    "price": "₩40,000",
-    "ticket_url": null,
-    "genres": [
-      "singer-songwriter",
-      "folk",
-      "rock"
-    ],
-    "notes": "Tickets open 23 Nov 8PM via profile linktree; standing, no door sales if sold out. Sagong's free acoustic set is at 16:00. Minors need a guardian; ID check.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/DgCb_CUo99w/",
-        "posted": "2026-11-22T18:02:19+09:00"
-      },
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/reel/DghSHo9T68t/",
-        "posted": "2026-12-04T17:33:47+09:00"
-      },
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/reel/DghRb6ozSUY/",
-        "posted": "2026-12-04T17:31:02+09:00"
-      }
-    ],
-    "id": "3e6698a79302",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-05T06:49:19+09:00"
-  },
-  {
-    "date": "2026-12-13",
-    "doors": "17:00",
-    "start": "17:30",
-    "title": "Another Strive Presents: moreru Live in Seoul 2026",
-    "title_ko": null,
-    "venue": "Baby Doll",
-    "venue_ko": "베이비돌",
-    "venue_handle": "babydoll_seoul",
-    "area": "Sinchon",
-    "city": "Seoul",
-    "lineup": [
-      "moreru",
-      "RunCamelRun",
-      "CHASM",
-      "Naiite",
-      "palecistus"
-    ],
-    "lineup_ko": [
-      "moreru",
-      "낙타야도망가",
-      "CHASM",
-      "Naiite",
-      "palecistus"
-    ],
-    "price": "Adv ₩40k / Door ₩50k",
-    "ticket_url": null,
-    "genres": [
-      "hardcore",
-      "noise",
-      "experimental"
-    ],
-    "notes": "Teen ticket ₩25,000. Ticket link in @another_strive bio. Moshing and diving may occur.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "babydoll_seoul",
-        "url": "https://www.instagram.com/p/DgZJ5HFz88T/",
-        "posted": "2026-12-01T13:47:13+09:00"
-      }
-    ],
-    "id": "1507d4f9c8d5",
-    "first_seen": "2026-12-02T07:40:01+09:00",
-    "updated": "2026-12-02T07:40:01+09:00"
-  },
-  {
-    "date": "2026-12-13",
-    "doors": "20:30",
-    "start": "21:00",
-    "title": "Tiny AF Show",
-    "title_ko": null,
-    "venue": "Spin and Grind",
-    "venue_ko": "스핀앤그라인드",
-    "venue_handle": "spinandgrind",
-    "area": "Sinchon",
-    "city": "Seoul",
-    "lineup": [
-      "Things We Say",
-      "Tone Deaf"
-    ],
-    "lineup_ko": [
-      "띵스 위 세이",
-      "톤 데프"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "hardcore",
-      "punk"
-    ],
-    "notes": "Free, but check in via QR code at the door; first-come, first-served. Can check in early during the 4-8pm record market.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "spinandgrind",
-        "url": "https://www.instagram.com/p/Dgo_AuLkgRq/",
-        "posted": "2026-12-07T17:19:32+09:00"
-      },
-      {
-        "handle": "spinandgrind",
-        "url": "https://www.instagram.com/p/Dgyu8WOSBnR/",
-        "posted": "2026-12-11T12:15:45+09:00"
-      }
-    ],
-    "id": "6124ed314258",
-    "first_seen": "2026-12-08T06:55:56+09:00",
-    "updated": "2026-12-12T07:02:28+09:00"
-  },
-  {
-    "date": "2026-12-13",
-    "doors": null,
-    "start": "20:00",
-    "title": "Oh Eun-hye Trio",
-    "title_ko": "오은혜 Trio",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Oh Eun-hye (piano)",
-      "Jeon Chang-min (bass)",
-      "Song Jun-young (drums)"
-    ],
-    "lineup_ko": [
-      "오은혜",
-      "전창민",
-      "송준영"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people). Set runs 20:00–22:00.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dg3TQtQyrP0/",
-        "posted": "2026-12-13T06:45:54+09:00"
-      }
-    ],
-    "id": "7c7ae1a8a44b",
-    "first_seen": "2026-12-13T07:04:41+09:00",
-    "updated": "2026-12-13T07:04:41+09:00"
-  },
-  {
-    "date": "2026-12-13",
-    "doors": null,
-    "start": "19:00",
-    "title": "Jazz Live Show",
-    "title_ko": null,
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Jo Woojin & The Jazz Messengers",
-      "JHM's Herbie Hancock Tribute"
-    ],
-    "lineup_ko": [
-      "조우진과 재즈메신저스"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "funk"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/Dg3qR5gk67o/",
-        "posted": "2026-12-13T10:06:59+09:00"
-      }
-    ],
-    "id": "48b7276ca983",
-    "first_seen": "2026-12-14T06:59:31+09:00",
-    "updated": "2026-12-14T06:59:31+09:00"
-  },
-  {
     "date": "2026-12-14",
     "doors": null,
     "start": "20:00",
@@ -327,6 +71,81 @@
     "id": "b53615c962c7",
     "first_seen": "2026-12-14T06:59:31+09:00",
     "updated": "2026-12-14T06:59:31+09:00"
+  },
+  {
+    "date": "2026-12-16",
+    "doors": null,
+    "start": "19:00",
+    "title": "Improvisation Session Special Tour",
+    "title_ko": "즉흥세션",
+    "venue": "Mudaeruk",
+    "venue_ko": "무대륙",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Mukai Chie",
+      "Miyamoto Takashi",
+      "Nakayama Hajime"
+    ],
+    "lineup_ko": [
+      "무카이 치에",
+      "미야모토 다카시",
+      "나카야마 하지메"
+    ],
+    "price": "₩30,000",
+    "ticket_url": null,
+    "genres": [
+      "experimental",
+      "jazz"
+    ],
+    "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+        "posted": "2026-12-15T14:23:30+09:00"
+      }
+    ],
+    "id": "ce5d057bd748",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
+    "date": "2026-12-16",
+    "doors": null,
+    "start": "20:00",
+    "title": "Kang Jaehoon Trio",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kang Jaehoon Trio"
+    ],
+    "lineup_ko": [
+      "강재훈 트리오"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/Dg-F0aLSN3Y/",
+        "posted": "2026-12-15T22:03:07+09:00"
+      }
+    ],
+    "id": "5b976134cff7",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2026-12-17",
@@ -405,6 +224,41 @@
     "id": "c160802e3491",
     "first_seen": "2026-12-15T06:58:57+09:00",
     "updated": "2026-12-15T06:58:57+09:00"
+  },
+  {
+    "date": "2026-12-17",
+    "doors": null,
+    "start": "23:00",
+    "title": "Goodbye My Seoul! Exchange Student Farewell Party",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Iggoe",
+      "DJ Eddie"
+    ],
+    "lineup_ko": [],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "pop"
+    ],
+    "notes": "Free entry, all night. Iggoe plays at midnight; cocktails 1+1 from 23:00 to 01:00.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/Dg-Ji1PR0hE/",
+        "posted": "2026-12-15T22:37:43+09:00"
+      }
+    ],
+    "id": "b5e2bedcfacd",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2026-12-18",
@@ -582,6 +436,46 @@
     "id": "fad2d1998559",
     "first_seen": "2026-12-14T06:59:31+09:00",
     "updated": "2026-12-14T06:59:31+09:00"
+  },
+  {
+    "date": "2026-12-18",
+    "doors": null,
+    "start": "19:00",
+    "title": "Improvisation Session Special Tour",
+    "title_ko": "즉흥세션",
+    "venue": "NABI",
+    "venue_ko": "나비도꽃이었다",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Mukai Chie",
+      "Miyamoto Takashi",
+      "Nakayama Hajime"
+    ],
+    "lineup_ko": [
+      "무카이 치에",
+      "미야모토 다카시",
+      "나카야마 하지메"
+    ],
+    "price": "₩30,000",
+    "ticket_url": null,
+    "genres": [
+      "experimental",
+      "jazz"
+    ],
+    "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+        "posted": "2026-12-15T14:23:30+09:00"
+      }
+    ],
+    "id": "d81fc0112387",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2026-12-19",
@@ -942,6 +836,46 @@
     "id": "9989a8f5ebc2",
     "first_seen": "2026-12-11T07:15:39+09:00",
     "updated": "2026-12-11T07:15:39+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "19:00",
+    "title": "Improvisation Session Special Tour",
+    "title_ko": "즉흥세션",
+    "venue": "Yogiga",
+    "venue_ko": "요기가",
+    "venue_handle": "yogigahanjoo",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Mukai Chie",
+      "Miyamoto Takashi",
+      "Nakayama Hajime"
+    ],
+    "lineup_ko": [
+      "무카이 치에",
+      "미야모토 다카시",
+      "나카야마 하지메"
+    ],
+    "price": "₩30,000",
+    "ticket_url": null,
+    "genres": [
+      "experimental",
+      "jazz"
+    ],
+    "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
+        "posted": "2026-12-15T14:23:30+09:00"
+      }
+    ],
+    "id": "f9815ed48bc5",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2026-12-20",
@@ -2364,6 +2298,46 @@
     "updated": "2026-12-11T07:15:39+09:00"
   },
   {
+    "date": "2027-01-10",
+    "doors": "16:45",
+    "start": "17:00",
+    "title": "Delay Relay AI 2027 - Day 3",
+    "title_ko": "딜레이 릴레이 AI",
+    "venue": "Baby Doll",
+    "venue_ko": "베이비돌",
+    "venue_handle": "babydoll_seoul",
+    "area": "Sinchon",
+    "city": "Seoul",
+    "lineup": [
+      "loosendoors",
+      "underflow",
+      "9B2",
+      "asraii",
+      "Confined White"
+    ],
+    "lineup_ko": [
+      "루즌도어즈",
+      "컨파인드 화이트"
+    ],
+    "price": null,
+    "ticket_url": "https://linktr.ee/delayrelay",
+    "genres": [
+      "rock"
+    ],
+    "notes": "Part of the Delay Relay AI festival series; tickets and info via linktr.ee/delayrelay.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "babydoll_seoul",
+        "url": "https://www.instagram.com/p/Dg98fSbzcOw/",
+        "posted": "2026-12-15T20:41:47+09:00"
+      }
+    ],
+    "id": "28c7542d57f7",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
     "date": "2027-01-15",
     "doors": null,
     "start": "20:00",
@@ -2392,11 +2366,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DgrPeEhBmxt/",
         "posted": "2026-12-08T14:21:51+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/reel/Dg9A7hLHJsQ/",
+        "posted": "2026-12-15T12:01:12+09:00"
       }
     ],
     "id": "61cd85ff73b8",
     "first_seen": "2026-12-09T06:54:48+09:00",
-    "updated": "2026-12-09T06:54:48+09:00"
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2027-01-22",
@@ -2432,6 +2411,42 @@
     "id": "626c0d259d62",
     "first_seen": "2026-12-15T06:58:57+09:00",
     "updated": "2026-12-15T06:58:57+09:00"
+  },
+  {
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "17:00",
+    "title": "HAPPY NEW DISCO: Rolling 32nd Anniversary Concert",
+    "title_ko": "히미츠 단독 콘서트 'HAPPY NEW DISCO' : 롤링 32주년 기념공연",
+    "venue": "Rolling Hall",
+    "venue_ko": "롤링홀",
+    "venue_handle": "rollinghall",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "HeMeets"
+    ],
+    "lineup_ko": [
+      "히미츠"
+    ],
+    "price": "₩66,000",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "notes": "Tickets on Melon Ticket; sales open 22 Dec 2026 at 20:00.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/Dg9A0A5CPz8/",
+        "posted": "2026-12-15T12:00:08+09:00"
+      }
+    ],
+    "id": "e5e251c00e01",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   },
   {
     "date": "2027-01-29",
@@ -2477,5 +2492,46 @@
     "id": "8f8b3b67fd67",
     "first_seen": "2026-11-29T06:41:57+09:00",
     "updated": "2026-11-29T06:41:57+09:00"
+  },
+  {
+    "date": "2027-02-06",
+    "doors": "17:30",
+    "start": "17:45",
+    "title": "Delay Relay AI 2027 - Day 12",
+    "title_ko": "딜레이 릴레이 AI",
+    "venue": "Baby Doll",
+    "venue_ko": "베이비돌",
+    "venue_handle": "babydoll_seoul",
+    "area": "Sinchon",
+    "city": "Seoul",
+    "lineup": [
+      "RATIOFF",
+      "Bojeong",
+      "FauloCity",
+      "Taepyeongsigan",
+      "Mods Dive"
+    ],
+    "lineup_ko": [
+      "비공정",
+      "태평시간",
+      "모즈다이브"
+    ],
+    "price": null,
+    "ticket_url": "https://linktr.ee/delayrelay",
+    "genres": [
+      "rock"
+    ],
+    "notes": "Part of the Delay Relay AI festival series; tickets and info via linktr.ee/delayrelay.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "babydoll_seoul",
+        "url": "https://www.instagram.com/p/Dg98fSbzcOw/",
+        "posted": "2026-12-15T20:41:47+09:00"
+      }
+    ],
+    "id": "fffab8c062dc",
+    "first_seen": "2026-12-16T07:09:21+09:00",
+    "updated": "2026-12-16T07:09:21+09:00"
   }
 ]

@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "doors": null,
-    "start": "20:00",
-    "title": null,
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Seorae Pullers"
-    ],
-    "lineup_ko": [
-      "서래풀러스"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dg46UgSSMtD/",
-        "posted": "2026-12-13T21:46:26+09:00"
-      }
-    ],
-    "id": "ae23db3faac6",
-    "first_seen": "2026-12-14T06:59:31+09:00",
-    "updated": "2026-12-14T06:59:31+09:00"
-  },
-  {
     "date": "2026-12-15",
     "doors": null,
     "start": "20:00",
@@ -148,6 +113,42 @@
     "updated": "2026-12-16T07:09:21+09:00"
   },
   {
+    "date": "2026-12-16",
+    "doors": null,
+    "start": "19:00",
+    "title": "Jazz Live Show!",
+    "title_ko": "재즈 라이브 쇼",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Yang Jaewan Quartet",
+      "Roviró / Ormegard / Golob / Zeimetz Project"
+    ],
+    "lineup_ko": [
+      "양재완 QUARTET"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/Dg_qa2MAGuK/",
+        "posted": "2026-12-16T12:42:08+09:00"
+      }
+    ],
+    "id": "c40ab2343393",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
+  },
+  {
     "date": "2026-12-17",
     "doors": "19:00",
     "start": "20:00",
@@ -259,6 +260,47 @@
     "id": "b5e2bedcfacd",
     "first_seen": "2026-12-16T07:09:21+09:00",
     "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
+    "date": "2026-12-17",
+    "doors": null,
+    "start": "20:00",
+    "title": "Troubadore",
+    "title_ko": "트루바토레",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Lee Jiyoung",
+      "Kang Yunmi",
+      "Jeon Changmin",
+      "Kim Jonghyun"
+    ],
+    "lineup_ko": [
+      "이지영",
+      "강윤미",
+      "전창민",
+      "김종현"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and bank deposit. Outside snacks allowed (₩5,000 per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhAl1ylS8Hh/",
+        "posted": "2026-12-16T21:21:24+09:00"
+      }
+    ],
+    "id": "769b60591bbf",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
   },
   {
     "date": "2026-12-18",
@@ -1047,6 +1089,43 @@
     "id": "769458f335ee",
     "first_seen": "2026-12-15T06:58:57+09:00",
     "updated": "2026-12-15T06:58:57+09:00"
+  },
+  {
+    "date": "2026-12-20",
+    "doors": "17:00",
+    "start": "17:30",
+    "title": "The Comic Book World Tour: EP.0 - Seoul",
+    "title_ko": null,
+    "venue": "Channel 1969",
+    "venue_ko": "채널1969",
+    "venue_handle": "channel1969.seoul",
+    "area": "Yeonnam",
+    "city": "Seoul",
+    "lineup": [
+      "Grabber",
+      "eldon"
+    ],
+    "lineup_ko": [
+      "그래버",
+      "엘든"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "pop"
+    ],
+    "notes": "Tickets via Melon Ticket. Grabber plays at 17:30, eldon at 18:00.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "channel1969.seoul",
+        "url": "https://www.instagram.com/p/DhAkfZ-FML5/",
+        "posted": "2026-12-16T21:09:34+09:00"
+      }
+    ],
+    "id": "c34815086c6c",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
   },
   {
     "date": "2026-12-24",
@@ -2053,6 +2132,52 @@
     "updated": "2026-11-26T06:54:47+09:00"
   },
   {
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "18:00",
+    "title": "Goodbye 2026 New Year's Eve Concert",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "The Mows",
+      "HETEETH",
+      "Adios Audio",
+      "Crackshot",
+      "Wiretap In My Ear",
+      "Skipjack"
+    ],
+    "lineup_ko": [
+      "모우들",
+      "해티스",
+      "아디오스오디오",
+      "크랙샷",
+      "내귀에도청장치",
+      "스킵잭"
+    ],
+    "price": "₩40,000 (door only)",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "punk"
+    ],
+    "notes": "Door sales only, no advance booking; tickets start 1 hour before showtime. Minors must leave by 22:00.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/Dg_jWxLRiPH/",
+        "posted": "2026-12-16T11:40:28+09:00"
+      }
+    ],
+    "id": "e5333119830b",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
+  },
+  {
     "date": "2027-01-02",
     "doors": null,
     "start": "17:00",
@@ -2338,6 +2463,38 @@
     "updated": "2026-12-16T07:09:21+09:00"
   },
   {
+    "date": "2027-01-10",
+    "doors": "18:20",
+    "start": "19:00",
+    "title": "Happy Baa Year! ddbb × Crystal Tea",
+    "title_ko": null,
+    "venue": "Senggi Studio",
+    "venue_ko": "생기스튜디오",
+    "venue_handle": "senggistudio",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "ddbb",
+      "Crystal Tea"
+    ],
+    "lineup_ko": [],
+    "price": "Adv ₩40,000 / Door ₩45,000",
+    "ticket_url": null,
+    "genres": [],
+    "notes": "Unreserved seating, first come first served. Mini bar inside; no outside food or drink. No parking. Booking via Linktree.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "senggistudio",
+        "url": "https://www.instagram.com/p/Dg_sSf6v5UA/",
+        "posted": "2026-12-16T12:58:31+09:00"
+      }
+    ],
+    "id": "d2d49faa2b4b",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
+  },
+  {
     "date": "2027-01-15",
     "doors": null,
     "start": "20:00",
@@ -2447,6 +2604,46 @@
     "id": "e5e251c00e01",
     "first_seen": "2026-12-16T07:09:21+09:00",
     "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
+    "date": "2027-01-24",
+    "doors": null,
+    "start": "17:00",
+    "title": "Bite Us! : Rolling 32nd Anniversary Concert",
+    "title_ko": "Bite Us! : 롤링32주년 기념공연",
+    "venue": "Rolling Hall",
+    "venue_ko": "롤링홀",
+    "venue_handle": "rollinghall",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Peace Pizza Piece",
+      "Bulgogi Disco",
+      "Life Radio"
+    ],
+    "lineup_ko": [
+      "피스 피자 피스",
+      "불고기 디스코",
+      "라이프라디오"
+    ],
+    "price": "Adv ₩55,000 / Door ₩66,000",
+    "ticket_url": "https://ticket.melon.com",
+    "genres": [
+      "rock",
+      "punk"
+    ],
+    "notes": "Tickets on Melon Ticket from 23 Dec 20:00; one more act is still to be announced.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/Dg_lm83oHcf/",
+        "posted": "2026-12-16T12:00:08+09:00"
+      }
+    ],
+    "id": "218679e5d157",
+    "first_seen": "2026-12-17T10:44:49+09:00",
+    "updated": "2026-12-17T10:44:49+09:00"
   },
   {
     "date": "2027-01-29",

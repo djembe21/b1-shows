@@ -1,160 +1,47 @@
 {
-  "generated": "2026-12-17T10:44:49.936717+09:00",
-  "count": 65,
+  "generated": "2026-12-18T09:20:45.903746+09:00",
+  "count": 64,
   "events": [
     {
-      "date": "2026-12-17",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Thursday Music Life",
-      "title_ko": "목요음악생활",
-      "venue": "Channel 1969",
-      "venue_ko": "채널1969",
-      "venue_handle": "channel1969.seoul",
-      "area": "Yeonnam",
-      "city": "Seoul",
-      "lineup": [
-        "Oodot",
-        "Glide!"
-      ],
-      "lineup_ko": [
-        "웃옷",
-        "Glide!"
-      ],
-      "price": "₩10,000",
-      "ticket_url": null,
-      "genres": [],
-      "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
-          "posted": "2026-12-01T12:30:10+09:00"
-        }
-      ],
-      "id": "a09b52cc3575",
-      "first_seen": "2026-12-02T07:40:01+09:00",
-      "updated": "2026-12-02T07:40:01+09:00"
-    },
-    {
-      "date": "2026-12-17",
-      "doors": "19:30",
-      "start": "20:00",
-      "title": "Thursday Vibes",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "All Systems Green",
-        "AKI",
-        "51",
-        "OORO"
-      ],
-      "lineup_ko": [
-        "올 시스템즈 그린",
-        "아키",
-        "51",
-        "우로"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "punk",
-        "pop"
-      ],
-      "notes": "Cover at door only, no advance booking. Under-18s must leave by 10pm. Alternative party follows at 10pm.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dg7cxMXxntN/",
-          "posted": "2026-12-14T21:45:17+09:00"
-        }
-      ],
-      "id": "c160802e3491",
-      "first_seen": "2026-12-15T06:58:57+09:00",
-      "updated": "2026-12-15T06:58:57+09:00"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "doors": null,
-      "start": "20:00",
-      "title": "Troubadore",
-      "title_ko": "트루바토레",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
+      "start": "18:00",
+      "title": "Christmas Jazz Singer Special",
+      "title_ko": "크리스마스 재즈싱어 특집",
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
       "city": "Seoul",
       "lineup": [
-        "Lee Jiyoung",
-        "Kang Yunmi",
-        "Jeon Changmin",
-        "Kim Jonghyun"
+        "Emily Quartet with Qhee!",
+        "Byungjo Bang Group",
+        "Choi Myungji Quartet"
       ],
       "lineup_ko": [
-        "이지영",
-        "강윤미",
-        "전창민",
-        "김종현"
+        "에밀리 퀄텟",
+        "방병조 GROUP",
+        "최명지 퀄텟"
       ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and bank deposit. Outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhAl1ylS8Hh/",
-          "posted": "2026-12-16T21:21:24+09:00"
-        }
-      ],
-      "id": "769b60591bbf",
-      "first_seen": "2026-12-17T10:44:49+09:00",
-      "updated": "2026-12-17T10:44:49+09:00"
-    },
-    {
-      "date": "2026-12-17",
-      "doors": null,
-      "start": "23:00",
-      "title": "Goodbye My Seoul! Exchange Student Farewell Party",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Iggoe",
-        "DJ Eddie"
-      ],
-      "lineup_ko": [],
       "price": "Free",
       "ticket_url": null,
       "genres": [
-        "dj",
-        "pop"
+        "jazz",
+        "r&b/soul",
+        "funk"
       ],
-      "notes": "Free entry, all night. Iggoe plays at midnight; cocktails 1+1 from 23:00 to 01:00.",
+      "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
       "confidence": 0.95,
       "sources": [
         {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dg-Ji1PR0hE/",
-          "posted": "2026-12-15T22:37:43+09:00"
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhDbvsIExBU/",
+          "posted": "2026-12-17T23:50:52+09:00"
         }
       ],
-      "id": "b5e2bedcfacd",
-      "first_seen": "2026-12-16T07:09:21+09:00",
-      "updated": "2026-12-16T07:09:21+09:00"
+      "id": "304f980aa442",
+      "first_seen": "2026-12-18T09:20:45+09:00",
+      "updated": "2026-12-18T09:20:45+09:00"
     },
     {
       "date": "2026-12-18",
@@ -250,7 +137,10 @@
       "lineup": [
         "Dabin Ryu",
         "Jeon Changmin",
-        "Song Junyoung"
+        "Song Junyoung",
+        "Dabin Ryu (piano)",
+        "Changmin Jeon (bass)",
+        "Junyoung Song (drums)"
       ],
       "lineup_ko": [
         "류다빈",
@@ -269,11 +159,16 @@
           "handle": "sounddog_jazz",
           "url": "https://www.instagram.com/p/Dg3tGDtSd04/",
           "posted": "2026-12-13T10:31:37+09:00"
+        },
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhEZOn5SS4L/",
+          "posted": "2026-12-18T08:48:10+09:00"
         }
       ],
       "id": "fad2d1998559",
       "first_seen": "2026-12-14T06:59:31+09:00",
-      "updated": "2026-12-14T06:59:31+09:00"
+      "updated": "2026-12-18T09:20:45+09:00"
     },
     {
       "date": "2026-12-18",
@@ -603,11 +498,16 @@
           "handle": "yogigahanjoo",
           "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
           "posted": "2026-12-15T14:23:30+09:00"
+        },
+        {
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/reel/DhC88pvyOlU/",
+          "posted": "2026-12-17T19:40:36+09:00"
         }
       ],
       "id": "f9815ed48bc5",
       "first_seen": "2026-12-16T07:09:21+09:00",
-      "updated": "2026-12-16T07:09:21+09:00"
+      "updated": "2026-12-18T09:20:45+09:00"
     },
     {
       "date": "2026-12-19",
@@ -932,6 +832,42 @@
       "id": "e2b7bf3d6100",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-11-24T08:35:31+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "doors": null,
+      "start": "19:00",
+      "title": "Special Tour Improvisation Session",
+      "title_ko": null,
+      "venue": "Yogiga",
+      "venue_ko": "요기가",
+      "venue_handle": "yogigahanjoo",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Mukai Chie",
+        "Miyamoto Takashi",
+        "Nakayama Hajime"
+      ],
+      "lineup_ko": [],
+      "price": null,
+      "ticket_url": null,
+      "genres": [
+        "experimental",
+        "jazz"
+      ],
+      "notes": "Read from a poster in a recap video; details unconfirmed, so check with the venue.",
+      "confidence": 0.45,
+      "sources": [
+        {
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/reel/DhC88pvyOlU/",
+          "posted": "2026-12-17T19:40:36+09:00"
+        }
+      ],
+      "id": "8183800324ac",
+      "first_seen": "2026-12-18T09:20:45+09:00",
+      "updated": "2026-12-18T09:20:45+09:00"
     },
     {
       "date": "2026-12-20",
@@ -1897,6 +1833,57 @@
       "id": "14398aaf4496",
       "first_seen": "2026-12-03T07:47:03+09:00",
       "updated": "2026-12-03T07:47:03+09:00"
+    },
+    {
+      "date": "2026-12-30",
+      "doors": null,
+      "start": "20:00",
+      "title": "Hello Dooly: Oil Drum Experimental Electronic Dance Party",
+      "title_ko": "헬로우 둘리 드럼통 실험전자 댄스파뤼",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Ringo",
+        "Naun",
+        "SØHJ",
+        "Roxy",
+        "Einox",
+        "Kumba",
+        "Dalparan",
+        "Oviduckt"
+      ],
+      "lineup_ko": [
+        "Ringo",
+        "나언",
+        "SØHJ",
+        "록시",
+        "Einox",
+        "쿰바",
+        "달파란",
+        "Oviduckt"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "electronic",
+        "experimental",
+        "dj"
+      ],
+      "notes": "Tickets at the door only (cash/on-site sale). SØHJ and Einox perform live sets.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DhDEwmcvUgb/",
+          "posted": "2026-12-17T20:32:56+09:00"
+        }
+      ],
+      "id": "f36dd303205c",
+      "first_seen": "2026-12-18T09:20:45+09:00",
+      "updated": "2026-12-18T09:20:45+09:00"
     },
     {
       "date": "2026-12-31",

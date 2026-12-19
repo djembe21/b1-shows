@@ -1,116 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "doors": null,
-    "start": "19:00",
-    "title": "Improvisation Session Special Tour",
-    "title_ko": "즉흥세션",
-    "venue": "Mudaeruk",
-    "venue_ko": "무대륙",
-    "venue_handle": null,
-    "area": null,
-    "city": "Seoul",
-    "lineup": [
-      "Mukai Chie",
-      "Miyamoto Takashi",
-      "Nakayama Hajime"
-    ],
-    "lineup_ko": [
-      "무카이 치에",
-      "미야모토 다카시",
-      "나카야마 하지메"
-    ],
-    "price": "₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "experimental",
-      "jazz"
-    ],
-    "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "yogigahanjoo",
-        "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
-        "posted": "2026-12-15T14:23:30+09:00"
-      }
-    ],
-    "id": "ce5d057bd748",
-    "first_seen": "2026-12-16T07:09:21+09:00",
-    "updated": "2026-12-16T07:09:21+09:00"
-  },
-  {
-    "date": "2026-12-16",
-    "doors": null,
-    "start": "20:00",
-    "title": "Kang Jaehoon Trio",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Kang Jaehoon Trio"
-    ],
-    "lineup_ko": [
-      "강재훈 트리오"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dg-F0aLSN3Y/",
-        "posted": "2026-12-15T22:03:07+09:00"
-      }
-    ],
-    "id": "5b976134cff7",
-    "first_seen": "2026-12-16T07:09:21+09:00",
-    "updated": "2026-12-16T07:09:21+09:00"
-  },
-  {
-    "date": "2026-12-16",
-    "doors": null,
-    "start": "19:00",
-    "title": "Jazz Live Show!",
-    "title_ko": "재즈 라이브 쇼",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Yang Jaewan Quartet",
-      "Roviró / Ormegard / Golob / Zeimetz Project"
-    ],
-    "lineup_ko": [
-      "양재완 QUARTET"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/Dg_qa2MAGuK/",
-        "posted": "2026-12-16T12:42:08+09:00"
-      }
-    ],
-    "id": "c40ab2343393",
-    "first_seen": "2026-12-17T10:44:49+09:00",
-    "updated": "2026-12-17T10:44:49+09:00"
-  },
-  {
     "date": "2026-12-17",
     "doors": "19:00",
     "start": "20:00",
@@ -568,8 +457,48 @@
     "updated": "2026-12-18T09:20:45+09:00"
   },
   {
-    "date": "2026-12-19",
+    "date": "2026-12-18",
     "doors": null,
+    "start": "19:00",
+    "title": "Improvisation Session in Seoul",
+    "title_ko": "오늘은 '나비도 꽃이었다'",
+    "venue": "Nabi",
+    "venue_ko": "나비",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Mukai Chie",
+      "Miyamoto Takashi",
+      "Nakayama Hajime"
+    ],
+    "lineup_ko": [
+      "향정천혜",
+      "미야모토 다카시",
+      "나카야마 하지메"
+    ],
+    "price": "₩30,000",
+    "ticket_url": null,
+    "genres": [
+      "experimental",
+      "jazz"
+    ],
+    "notes": "Includes 1 free drink. Reserve by phone 010-3895-7976 or loadcon@gmail.com. Venue in Seogyo-dong, Mapo-gu.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/reel/DhEtxk7ym6q/",
+        "posted": "2026-12-18T11:49:20+09:00"
+      }
+    ],
+    "id": "20b124100f36",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": "16:20",
     "start": "17:00",
     "title": "Cheon Jinwoo and Gutoyubaljadeul Year-End Solo Show: Christmas, I'm Sorry",
     "title_ko": "천진우와 구토유발자들 연말 단독공연 : 크리스마스야, 미안해",
@@ -588,10 +517,11 @@
     "price": "Adv ₩66,000 / Door ₩77,000",
     "ticket_url": "https://buly.kr/2JrKhVY",
     "genres": [
-      "rock"
+      "rock",
+      "punk"
     ],
     "notes": "Tickets open 20 Nov at 8 PM on Melon Ticket. Standing, ages 7+, about 100 minutes.",
-    "confidence": 0.9,
+    "confidence": 0.93,
     "sources": [
       {
         "handle": "rollinghall",
@@ -602,11 +532,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DfyV36gFuTE/",
         "posted": "2026-11-16T12:01:05+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/DhFmIazs_Th/",
+        "posted": "2026-12-18T20:00:07+09:00"
       }
     ],
     "id": "d121be13def4",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-19T09:13:05+09:00"
   },
   {
     "date": "2026-12-19",
@@ -971,6 +906,90 @@
     "id": "f9815ed48bc5",
     "first_seen": "2026-12-16T07:09:21+09:00",
     "updated": "2026-12-18T09:20:45+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "18:00",
+    "title": "Jazz Live Show: Christmas Jazz Singer Special",
+    "title_ko": "크리스마스 재즈싱어 특집",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Daeun Quintet",
+      "THE NEW",
+      "Band SRG"
+    ],
+    "lineup_ko": [
+      "다은 퀸텟",
+      "더 뉴 재즈밴드",
+      "밴드 SRG"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "r&b/soul",
+      "pop"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DhFU_MLk3Ht/",
+        "posted": "2026-12-18T17:30:18+09:00"
+      }
+    ],
+    "id": "c044e6e9f6bb",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "20:00",
+    "title": "Kim Minjun Album Quintet (1st Album)",
+    "title_ko": "김민준 Album Quintet",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Minjun",
+      "Kim Taeguk",
+      "Park Junseo",
+      "Jeon Hanguk",
+      "Song Hayeon"
+    ],
+    "lineup_ko": [
+      "김민준",
+      "김태국",
+      "박준서",
+      "전한국",
+      "송하연"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; 8-10pm. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhFzy0hydm3/",
+        "posted": "2026-12-18T21:59:32+09:00"
+      }
+    ],
+    "id": "3dab2774681a",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
   },
   {
     "date": "2026-12-20",
@@ -1537,6 +1556,42 @@
     "updated": "2026-12-14T06:59:31+09:00"
   },
   {
+    "date": "2026-12-24",
+    "doors": null,
+    "start": "20:00",
+    "title": "Rock N' Christmas!!",
+    "title_ko": "락 앤 크리스마스",
+    "venue": "Pet Sounds",
+    "venue_ko": "펫사운즈",
+    "venue_handle": "petsoundsmusicpub",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "DJ High"
+    ],
+    "lineup_ko": [
+      "DJ High"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "rock"
+    ],
+    "notes": "Free entry, adults only, 8pm-3am. First 30 guests get a free eggnog shot; Itaewon Gyeongridan-gil, 3F.",
+    "confidence": 0.75,
+    "sources": [
+      {
+        "handle": "petsoundsmusicpub",
+        "url": "https://www.instagram.com/p/DhFWdFnhZAr/",
+        "posted": "2026-12-18T17:46:20+09:00"
+      }
+    ],
+    "id": "12a48e1d7e0d",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
+  },
+  {
     "date": "2026-12-25",
     "doors": null,
     "start": "17:00",
@@ -1742,13 +1797,15 @@
       "FuturePeerClub",
       "DEFAULT",
       "sonlmor",
-      "NATASHA"
+      "NATASHA",
+      "The Shepherd Bois"
     ],
     "lineup_ko": [
       "퓨처피어클럽",
       "디폴트",
       "손을모아",
-      "나타샤"
+      "나타샤",
+      "양치기소년단"
     ],
     "price": "₩40,000",
     "ticket_url": null,
@@ -1757,17 +1814,22 @@
       "pop"
     ],
     "notes": "Door sales only, no advance booking; first 50 guests get a Christmas gift; minors leave by 22:00. One more act TBA.",
-    "confidence": 0.9,
+    "confidence": 0.93,
     "sources": [
       {
         "handle": "hongdaeff",
         "url": "https://www.instagram.com/p/DgwNXGJRQzN/",
         "posted": "2026-12-10T12:39:39+09:00"
+      },
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DhE64p7RQx-/",
+        "posted": "2026-12-18T13:42:16+09:00"
       }
     ],
     "id": "589e526332f5",
     "first_seen": "2026-12-11T07:15:39+09:00",
-    "updated": "2026-12-11T07:15:39+09:00"
+    "updated": "2026-12-19T09:13:05+09:00"
   },
   {
     "date": "2026-12-25",
@@ -1932,6 +1994,43 @@
     "id": "cd256187bf6d",
     "first_seen": "2026-12-03T07:47:03+09:00",
     "updated": "2026-12-03T07:47:03+09:00"
+  },
+  {
+    "date": "2026-12-26",
+    "doors": null,
+    "start": "19:00",
+    "title": "Double Bill Jazz Night",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Yeonsong Jazz Violin Quintet",
+      "La Petite France Quartet"
+    ],
+    "lineup_ko": [
+      "김연송 Jazz Violin Quintet",
+      "La Petite France Quartet"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Kim Yeonsong plays at 7PM, La Petite France Quartet at 9PM. Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhFzkycki4M/",
+        "posted": "2026-12-18T21:57:34+09:00"
+      }
+    ],
+    "id": "035726ce8ee2",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
   },
   {
     "date": "2026-12-27",
@@ -2673,6 +2772,54 @@
     "id": "61cd85ff73b8",
     "first_seen": "2026-12-09T06:54:48+09:00",
     "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
+    "date": "2027-01-16",
+    "doors": null,
+    "start": "14:00",
+    "title": "Hyundai Card Curated 111 New Year's KungKungKung",
+    "title_ko": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
+    "venue": "Hyundai Card Understage",
+    "venue_ko": "현대카드 언더스테이지",
+    "venue_handle": "understage",
+    "area": "Itaewon",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Seungju",
+      "Na Sang Hyun Seeband",
+      "Decadent",
+      "Blue is Not Blue",
+      "can't be blue",
+      "Nyteh",
+      "Peach Truck Hijackers"
+    ],
+    "lineup_ko": [
+      "김승주",
+      "나상현씨밴드",
+      "데카당",
+      "Blue is Not Blue",
+      "can't be blue",
+      "Nyteh",
+      "Peach Truck Hijackers"
+    ],
+    "price": "₩66,000",
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "notes": "Melon Ticket sales open 23 Dec 20:00; Hyundai Card holders get 10% off (₩59,400), max 4 tickets.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hyundaicard_dive",
+        "url": "https://www.instagram.com/p/DhFD2Wsk6NN/",
+        "posted": "2026-12-18T15:00:02+09:00"
+      }
+    ],
+    "id": "01395f12a470",
+    "first_seen": "2026-12-19T09:13:05+09:00",
+    "updated": "2026-12-19T09:13:05+09:00"
   },
   {
     "date": "2027-01-22",

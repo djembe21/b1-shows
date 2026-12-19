@@ -1,196 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
-    "title": "Thursday Music Life",
-    "title_ko": "목요음악생활",
-    "venue": "Channel 1969",
-    "venue_ko": "채널1969",
-    "venue_handle": "channel1969.seoul",
-    "area": "Yeonnam",
-    "city": "Seoul",
-    "lineup": [
-      "Oodot",
-      "Glide!"
-    ],
-    "lineup_ko": [
-      "웃옷",
-      "Glide!"
-    ],
-    "price": "₩10,000",
-    "ticket_url": null,
-    "genres": [],
-    "notes": "Book via Naver Reservation or pay at the door. Sets at 20:00 and 21:00.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "channel1969.seoul",
-        "url": "https://www.instagram.com/p/DgZBFsbvdlP/",
-        "posted": "2026-12-01T12:30:10+09:00"
-      }
-    ],
-    "id": "a09b52cc3575",
-    "first_seen": "2026-12-02T07:40:01+09:00",
-    "updated": "2026-12-02T07:40:01+09:00"
-  },
-  {
-    "date": "2026-12-17",
-    "doors": "19:30",
-    "start": "20:00",
-    "title": "Thursday Vibes",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "All Systems Green",
-      "AKI",
-      "51",
-      "OORO"
-    ],
-    "lineup_ko": [
-      "올 시스템즈 그린",
-      "아키",
-      "51",
-      "우로"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "rock",
-      "punk",
-      "pop"
-    ],
-    "notes": "Cover at door only, no advance booking. Under-18s must leave by 10pm. Alternative party follows at 10pm.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/Dg7cxMXxntN/",
-        "posted": "2026-12-14T21:45:17+09:00"
-      }
-    ],
-    "id": "c160802e3491",
-    "first_seen": "2026-12-15T06:58:57+09:00",
-    "updated": "2026-12-15T06:58:57+09:00"
-  },
-  {
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "23:00",
-    "title": "Goodbye My Seoul! Exchange Student Farewell Party",
-    "title_ko": null,
-    "venue": "Club FF",
-    "venue_ko": "클럽 FF",
-    "venue_handle": "hongdaeff",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Iggoe",
-      "DJ Eddie"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "pop"
-    ],
-    "notes": "Free entry, all night. Iggoe plays at midnight; cocktails 1+1 from 23:00 to 01:00.",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "hongdaeff",
-        "url": "https://www.instagram.com/p/Dg-Ji1PR0hE/",
-        "posted": "2026-12-15T22:37:43+09:00"
-      }
-    ],
-    "id": "b5e2bedcfacd",
-    "first_seen": "2026-12-16T07:09:21+09:00",
-    "updated": "2026-12-16T07:09:21+09:00"
-  },
-  {
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "20:00",
-    "title": "Troubadore",
-    "title_ko": "트루바토레",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Lee Jiyoung",
-      "Kang Yunmi",
-      "Jeon Changmin",
-      "Kim Jonghyun"
-    ],
-    "lineup_ko": [
-      "이지영",
-      "강윤미",
-      "전창민",
-      "김종현"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and bank deposit. Outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhAl1ylS8Hh/",
-        "posted": "2026-12-16T21:21:24+09:00"
-      }
-    ],
-    "id": "769b60591bbf",
-    "first_seen": "2026-12-17T10:44:49+09:00",
-    "updated": "2026-12-17T10:44:49+09:00"
-  },
-  {
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "19:00",
-    "title": "Jazz Live Show",
-    "title_ko": null,
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Lee Jaehong Trio",
-      "Sunnyside Quartet"
-    ],
-    "lineup_ko": [
-      "이재홍트리오",
-      "써니사이드 쿼텟"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay after the show. Bebop and hard bop. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DhCMjbUAAsI/",
-        "posted": "2026-12-17T12:18:53+09:00"
-      }
-    ],
-    "id": "f73da6faf96d",
-    "first_seen": "2026-12-18T09:20:45+09:00",
-    "updated": "2026-12-18T09:20:45+09:00"
-  },
-  {
     "date": "2026-12-18",
     "doors": "19:00",
     "start": "20:00",
@@ -901,11 +710,16 @@
         "handle": "yogigahanjoo",
         "url": "https://www.instagram.com/reel/DhC88pvyOlU/",
         "posted": "2026-12-17T19:40:36+09:00"
+      },
+      {
+        "handle": "yogigahanjoo",
+        "url": "https://www.instagram.com/reel/DhIKRU1SJFJ/",
+        "posted": "2026-12-19T19:56:36+09:00"
       }
     ],
     "id": "f9815ed48bc5",
     "first_seen": "2026-12-16T07:09:21+09:00",
-    "updated": "2026-12-18T09:20:45+09:00"
+    "updated": "2026-12-20T08:48:09+09:00"
   },
   {
     "date": "2026-12-19",
@@ -993,7 +807,7 @@
   },
   {
     "date": "2026-12-20",
-    "doors": null,
+    "doors": "17:30",
     "start": "18:00",
     "title": "Sangsang and the Numbers",
     "title_ko": "상상 and the Numbers",
@@ -1021,11 +835,16 @@
         "handle": "ssmadang_live",
         "url": "https://www.instagram.com/p/DfoClquFC3W/",
         "posted": "2026-11-12T12:00:10+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/DhIPOsKE4Jk/",
+        "posted": "2026-12-19T20:37:42+09:00"
       }
     ],
     "id": "e2b7bf3d6100",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-20T08:48:09+09:00"
   },
   {
     "date": "2026-12-20",
@@ -1234,6 +1053,84 @@
     "id": "8183800324ac",
     "first_seen": "2026-12-18T09:20:45+09:00",
     "updated": "2026-12-18T09:20:45+09:00"
+  },
+  {
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "19:00",
+    "title": "Christmas Jazz Singer Special",
+    "title_ko": "크리스마스 재즈싱어 특집",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Youngjik Quartet x Jungwoo",
+      "Lee Minwoo Quintet"
+    ],
+    "lineup_ko": [
+      "김영직 QUARTET X 정우",
+      "이민우 QUINTET"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Free entry, pay after the show. Standard and vocal jazz plus carols. Reservations: 010 7454 4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DhIp-xzE_Qk/",
+        "posted": "2026-12-20T00:31:28+09:00"
+      }
+    ],
+    "id": "dfd46ec74df7",
+    "first_seen": "2026-12-20T08:48:09+09:00",
+    "updated": "2026-12-20T08:48:09+09:00"
+  },
+  {
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "20:00",
+    "title": "Kim Han-eol Trio 'Strange Island'",
+    "title_ko": "김한얼 Trio '이상한 섬'",
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Kim Han-eol Trio",
+      "Kim Han-eol",
+      "Jeon Jae-gon",
+      "Lee Jong-ho"
+    ],
+    "lineup_ko": [
+      "김한얼 트리오",
+      "김한얼",
+      "전재곤",
+      "이종호"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text or bank deposit (name/date). Outside snacks allowed, ₩5,000 charge per 2 people.",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhIUgm7SZjV/",
+        "posted": "2026-12-19T21:23:53+09:00"
+      }
+    ],
+    "id": "3232f2737fc3",
+    "first_seen": "2026-12-20T08:48:09+09:00",
+    "updated": "2026-12-20T08:48:09+09:00"
   },
   {
     "date": "2026-12-24",

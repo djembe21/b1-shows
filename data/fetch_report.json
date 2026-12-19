@@ -1,11 +1,11 @@
 {
-  "run": "2026-12-19T09:13:05+09:00",
+  "run": "2026-12-20T08:48:09+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "strangefruitseoul": {
       "status": "error",
@@ -14,8 +14,8 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "channel1969.seoul": {
       "status": "ok",
@@ -26,8 +26,8 @@
     "ssmadang_live": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "clubsteelface": {
       "status": "ok",
@@ -44,7 +44,7 @@
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 1,
       "events": 1
     },
     "club_sharp": {
@@ -68,13 +68,13 @@
     "1nfntclb": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
+      "new": 0,
       "events": 0
     },
     "spinandgrind": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 2,
       "events": 0
     },
     "morene__sukha": {
@@ -86,14 +86,14 @@
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
       "new": 1,
-      "events": 3
+      "events": 2
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -121,7 +121,7 @@
       "status": "ok",
       "posts": 12,
       "new": 4,
-      "events": 2
+      "events": 1
     },
     "bandbyebyebadman": {
       "status": "ok",
@@ -138,8 +138,8 @@
     "hyundaicard_dive": {
       "status": "ok",
       "posts": 12,
-      "new": 4,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "liveclubday": {
       "status": "ok",
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 15,
-  "added": 6,
-  "merged": 4,
+  "posts_checked": 9,
+  "added": 2,
+  "merged": 3,
   "errors": 3
 }

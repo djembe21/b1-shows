@@ -1,311 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "doors": "19:00",
-    "start": "20:00",
-    "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-    "title_ko": "월하정인",
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "KimOki",
-      "Mad Clown",
-      "Wonstein"
-    ],
-    "lineup_ko": [
-      "김오키",
-      "매드클라운",
-      "원슈타인"
-    ],
-    "price": "₩65,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "hip-hop"
-    ],
-    "notes": "Tickets open 27 Nov, 8PM, via profile link. Standing, first come. No door sales if sold out. Minors only with guardian; ID check.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/DgEZULgo8gs/",
-        "posted": "2026-11-23T12:17:29+09:00"
-      }
-    ],
-    "id": "b8405b49f6ca",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "21:20",
-    "title": "Disco Surf Party",
-    "title_ko": null,
-    "venue": "Morene Sukha",
-    "venue_ko": "모래내 극락",
-    "venue_handle": "morene__sukha",
-    "area": "West Seoul",
-    "city": "Seoul",
-    "lineup": [
-      "DJ Jinwook",
-      "Chiman"
-    ],
-    "lineup_ko": [],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "dj",
-      "electronic"
-    ],
-    "notes": "Free entry after the live show, part of the Moonlit Lovers year-end series.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "morene__sukha",
-        "url": "https://www.instagram.com/p/DgEZULgo8gs/",
-        "posted": "2026-11-23T12:17:29+09:00"
-      }
-    ],
-    "id": "dde54dbdb3ed",
-    "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "20:00",
-    "title": "Oh, Caroline – Maggie's Garden 2nd EP Release Party",
-    "title_ko": null,
-    "venue": "Vleanderen",
-    "venue_ko": "블렌데렌",
-    "venue_handle": null,
-    "area": null,
-    "city": "Cheonan",
-    "lineup": [
-      "Maggie's Garden"
-    ],
-    "lineup_ko": [],
-    "price": "Adv ₩25,000 / Door ₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "folk",
-      "singer-songwriter"
-    ],
-    "notes": "Advance tickets via the link in the maggiesgarden_official Instagram profile.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "babydoll_seoul",
-        "url": "https://www.instagram.com/p/DgZJwSlk-fA/",
-        "posted": "2026-12-01T13:45:33+09:00"
-      }
-    ],
-    "id": "1915f912455c",
-    "first_seen": "2026-12-02T07:40:01+09:00",
-    "updated": "2026-12-02T07:40:01+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": null,
-    "title": "Year-End Special: Gayo Night (Day 1)",
-    "title_ko": "송년 특집 가요의밤",
-    "venue": "Channel 1969",
-    "venue_ko": "채널1969",
-    "venue_handle": "channel1969.seoul",
-    "area": "Yeonnam",
-    "city": "Seoul",
-    "lineup": [],
-    "lineup_ko": [],
-    "price": null,
-    "ticket_url": null,
-    "genres": [],
-    "notes": "Lineup, times and ticket info to be announced; two-day run on 18 and 19 Dec.",
-    "confidence": 0.55,
-    "sources": [
-      {
-        "handle": "channel1969.seoul",
-        "url": "https://www.instagram.com/reel/DgpL5SDuh7t/",
-        "posted": "2026-12-07T19:16:13+09:00"
-      }
-    ],
-    "id": "98aab82f1f9a",
-    "first_seen": "2026-12-08T06:55:56+09:00",
-    "updated": "2026-12-08T06:55:56+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "20:00",
-    "title": "Dabin Ryu Trio",
-    "title_ko": "류다빈 Trio",
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Dabin Ryu",
-      "Jeon Changmin",
-      "Song Junyoung",
-      "Dabin Ryu (piano)",
-      "Changmin Jeon (bass)",
-      "Junyoung Song (drums)"
-    ],
-    "lineup_ko": [
-      "류다빈",
-      "전창민",
-      "송준영"
-    ],
-    "price": "₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/Dg3tGDtSd04/",
-        "posted": "2026-12-13T10:31:37+09:00"
-      },
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhEZOn5SS4L/",
-        "posted": "2026-12-18T08:48:10+09:00"
-      }
-    ],
-    "id": "fad2d1998559",
-    "first_seen": "2026-12-14T06:59:31+09:00",
-    "updated": "2026-12-18T09:20:45+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "19:00",
-    "title": "Improvisation Session Special Tour",
-    "title_ko": "즉흥세션",
-    "venue": "NABI",
-    "venue_ko": "나비도꽃이었다",
-    "venue_handle": null,
-    "area": null,
-    "city": "Seoul",
-    "lineup": [
-      "Mukai Chie",
-      "Miyamoto Takashi",
-      "Nakayama Hajime"
-    ],
-    "lineup_ko": [
-      "무카이 치에",
-      "미야모토 다카시",
-      "나카야마 하지메"
-    ],
-    "price": "₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "experimental",
-      "jazz"
-    ],
-    "notes": "Includes 1 free drink. Jam session open to anyone with an instrument. Reserve: 010-3895-7976 or loadcon@gmail.com.",
-    "confidence": 0.93,
-    "sources": [
-      {
-        "handle": "yogigahanjoo",
-        "url": "https://www.instagram.com/p/Dg9ROb6DxrX/",
-        "posted": "2026-12-15T14:23:30+09:00"
-      }
-    ],
-    "id": "d81fc0112387",
-    "first_seen": "2026-12-16T07:09:21+09:00",
-    "updated": "2026-12-16T07:09:21+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "18:00",
-    "title": "Christmas Jazz Singer Special",
-    "title_ko": "크리스마스 재즈싱어 특집",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Emily Quartet with Qhee!",
-      "Byungjo Bang Group",
-      "Choi Myungji Quartet"
-    ],
-    "lineup_ko": [
-      "에밀리 퀄텟",
-      "방병조 GROUP",
-      "최명지 퀄텟"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "r&b/soul",
-      "funk"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DhDbvsIExBU/",
-        "posted": "2026-12-17T23:50:52+09:00"
-      }
-    ],
-    "id": "304f980aa442",
-    "first_seen": "2026-12-18T09:20:45+09:00",
-    "updated": "2026-12-18T09:20:45+09:00"
-  },
-  {
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "19:00",
-    "title": "Improvisation Session in Seoul",
-    "title_ko": "오늘은 '나비도 꽃이었다'",
-    "venue": "Nabi",
-    "venue_ko": "나비",
-    "venue_handle": null,
-    "area": null,
-    "city": "Seoul",
-    "lineup": [
-      "Mukai Chie",
-      "Miyamoto Takashi",
-      "Nakayama Hajime"
-    ],
-    "lineup_ko": [
-      "향정천혜",
-      "미야모토 다카시",
-      "나카야마 하지메"
-    ],
-    "price": "₩30,000",
-    "ticket_url": null,
-    "genres": [
-      "experimental",
-      "jazz"
-    ],
-    "notes": "Includes 1 free drink. Reserve by phone 010-3895-7976 or loadcon@gmail.com. Venue in Seogyo-dong, Mapo-gu.",
-    "confidence": 0.6,
-    "sources": [
-      {
-        "handle": "yogigahanjoo",
-        "url": "https://www.instagram.com/reel/DhEtxk7ym6q/",
-        "posted": "2026-12-18T11:49:20+09:00"
-      }
-    ],
-    "id": "20b124100f36",
-    "first_seen": "2026-12-19T09:13:05+09:00",
-    "updated": "2026-12-19T09:13:05+09:00"
-  },
-  {
     "date": "2026-12-19",
     "doors": "16:20",
     "start": "17:00",
@@ -1133,6 +827,47 @@
     "updated": "2026-12-20T08:48:09+09:00"
   },
   {
+    "date": "2026-12-21",
+    "doors": null,
+    "start": "20:00",
+    "title": "Son Youngseo With Her Trio",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Son Youngseo",
+      "Kim Daekyung",
+      "Shin Myeongjun",
+      "Lee Seonggu"
+    ],
+    "lineup_ko": [
+      "손영서",
+      "김대경",
+      "신명준",
+      "이성구"
+    ],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhLAuwuyKKy/",
+        "posted": "2026-12-20T22:28:47+09:00"
+      }
+    ],
+    "id": "50defef4e0d7",
+    "first_seen": "2026-12-21T09:18:30+09:00",
+    "updated": "2026-12-21T09:18:30+09:00"
+  },
+  {
     "date": "2026-12-24",
     "doors": null,
     "start": "20:00",
@@ -1930,6 +1665,42 @@
     "updated": "2026-12-19T09:13:05+09:00"
   },
   {
+    "date": "2026-12-26",
+    "doors": null,
+    "start": "21:00",
+    "title": "Rock Party",
+    "title_ko": "락파티",
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Jay",
+      "Felix",
+      "Eddie"
+    ],
+    "lineup_ko": [],
+    "price": "₩5,000 cover",
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "rock"
+    ],
+    "notes": "100% rock DJ sets. Wear a rock band T-shirt for one free Rock N Roll cocktail.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/reel/DhKuih8RVLF/",
+        "posted": "2026-12-20T19:53:11+09:00"
+      }
+    ],
+    "id": "8c7145e46041",
+    "first_seen": "2026-12-21T09:18:30+09:00",
+    "updated": "2026-12-21T09:18:30+09:00"
+  },
+  {
     "date": "2026-12-27",
     "doors": null,
     "start": "17:00",
@@ -2516,6 +2287,47 @@
     "id": "1531bba96f83",
     "first_seen": "2026-12-12T07:02:28+09:00",
     "updated": "2026-12-12T07:02:28+09:00"
+  },
+  {
+    "date": "2027-01-09",
+    "doors": "18:30",
+    "start": "19:00",
+    "title": "A Sustainable Music Life Vol.2",
+    "title_ko": "지속가능한 음악 생활 Vol.2",
+    "venue": "Channel 1969",
+    "venue_ko": "채널1969",
+    "venue_handle": "channel1969.seoul",
+    "area": "Yeonnam",
+    "city": "Seoul",
+    "lineup": [
+      "Mclim",
+      "Mombrimz",
+      "Welcome to Chocholand",
+      "Electriceels"
+    ],
+    "lineup_ko": [
+      "맥림",
+      "맘브림즈",
+      "웰컴투초초랜드",
+      "전기뱀장어"
+    ],
+    "price": "Adv ₩30k / Door ₩35k",
+    "ticket_url": null,
+    "genres": [
+      "rock"
+    ],
+    "notes": "Advance tickets via Naver Reservation (search 채널1969).",
+    "confidence": 0.93,
+    "sources": [
+      {
+        "handle": "channel1969.seoul",
+        "url": "https://www.instagram.com/p/DhKnvkcAKeH/",
+        "posted": "2026-12-20T18:52:18+09:00"
+      }
+    ],
+    "id": "356acb216b1f",
+    "first_seen": "2026-12-21T09:18:30+09:00",
+    "updated": "2026-12-21T09:18:30+09:00"
   },
   {
     "date": "2027-01-10",

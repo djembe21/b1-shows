@@ -1,333 +1,47 @@
 {
-  "generated": "2026-12-20T08:48:09.168922+09:00",
-  "count": 52,
+  "generated": "2026-12-21T09:18:30.253786+09:00",
+  "count": 47,
   "events": [
     {
-      "date": "2026-12-20",
-      "doors": "15:00",
-      "start": "16:00",
-      "title": "Marshall Live from 월하정인 (Zen Alone BADHANDS Party)",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "Zen Alone",
-        "Loopland",
-        "Lo-g",
-        "Slosolo",
-        "Busynessmane",
-        "ATTITUDE SEOUL",
-        "LUCAS",
-        "Haewon",
-        "ovalike"
-      ],
-      "lineup_ko": [
-        "젠얼론"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "acoustic",
-        "electronic",
-        "dj"
-      ],
-      "notes": "Zen Alone acoustic set 16:00, beat live 18:00, DJs 20:00. One drink per person required; minors only with guardian, ID check.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgKC0fzmDms/",
-          "posted": "2026-11-25T16:56:21+09:00"
-        }
-      ],
-      "id": "3ebeaac7a0d7",
-      "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-11-26T06:54:47+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": null,
-      "start": "17:00",
-      "title": "Hyundai Card Curated 110 ADOY",
-      "title_ko": "현대카드 Curated 110 ADOY",
-      "venue": "Hyundai Card Understage",
-      "venue_ko": "현대카드 언더스테이지",
-      "venue_handle": "understage",
-      "area": "Itaewon",
-      "city": "Seoul",
-      "lineup": [
-        "ADOY"
-      ],
-      "lineup_ko": [
-        "아도이"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "shoegaze",
-        "pop",
-        "rock"
-      ],
-      "notes": "Second day of two-day run. Tickets via Melon Ticket.",
-      "confidence": 0.88,
-      "sources": [
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
-          "posted": "2026-12-02T16:07:16+09:00"
-        },
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/DgwkUy7oayI/",
-          "posted": "2026-12-10T16:00:01+09:00"
-        }
-      ],
-      "id": "287389f6ecd5",
-      "first_seen": "2026-12-03T07:47:03+09:00",
-      "updated": "2026-12-11T07:15:39+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": "17:00",
-      "start": "17:30",
-      "title": "The Comic Book World Tour: EP.0 - Seoul",
-      "title_ko": null,
-      "venue": "Channel 1969",
-      "venue_ko": "채널1969",
-      "venue_handle": "channel1969.seoul",
-      "area": "Yeonnam",
-      "city": "Seoul",
-      "lineup": [
-        "Grabber",
-        "eldon"
-      ],
-      "lineup_ko": [
-        "그래버",
-        "엘든"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "pop"
-      ],
-      "notes": "Tickets via Melon Ticket. Grabber plays at 17:30, eldon at 18:00.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/p/DhAkfZ-FML5/",
-          "posted": "2026-12-16T21:09:34+09:00"
-        }
-      ],
-      "id": "c34815086c6c",
-      "first_seen": "2026-12-17T10:44:49+09:00",
-      "updated": "2026-12-17T10:44:49+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": "17:30",
-      "start": "18:00",
-      "title": "Sangsang and the Numbers",
-      "title_ko": "상상 and the Numbers",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "9 and the Numbers"
-      ],
-      "lineup_ko": [
-        "9와 숫자들"
-      ],
-      "price": "₩69,000",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "pop"
-      ],
-      "notes": "Tickets on Melon Ticket from 17 Nov 7PM; reserved seating. Student ₩55,000, door ₩77,000.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DfoClquFC3W/",
-          "posted": "2026-11-12T12:00:10+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DhIPOsKE4Jk/",
-          "posted": "2026-12-19T20:37:42+09:00"
-        }
-      ],
-      "id": "e2b7bf3d6100",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-20T08:48:09+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": null,
-      "start": "19:00",
-      "title": "Christmas Jazz Singer Special",
-      "title_ko": "크리스마스 재즈싱어 특집",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇 HBC",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "Kim Youngjik Quartet x Jungwoo",
-        "Lee Minwoo Quintet"
-      ],
-      "lineup_ko": [
-        "김영직 QUARTET X 정우",
-        "이민우 QUINTET"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Free entry, pay after the show. Standard and vocal jazz plus carols. Reservations: 010 7454 4005 (English).",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DhIp-xzE_Qk/",
-          "posted": "2026-12-20T00:31:28+09:00"
-        }
-      ],
-      "id": "dfd46ec74df7",
-      "first_seen": "2026-12-20T08:48:09+09:00",
-      "updated": "2026-12-20T08:48:09+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": null,
-      "start": "19:00",
-      "title": "Special Tour Improvisation Session",
-      "title_ko": null,
-      "venue": "Yogiga",
-      "venue_ko": "요기가",
-      "venue_handle": "yogigahanjoo",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Mukai Chie",
-        "Miyamoto Takashi",
-        "Nakayama Hajime"
-      ],
-      "lineup_ko": [],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "experimental",
-        "jazz"
-      ],
-      "notes": "Read from a poster in a recap video; details unconfirmed, so check with the venue.",
-      "confidence": 0.45,
-      "sources": [
-        {
-          "handle": "yogigahanjoo",
-          "url": "https://www.instagram.com/reel/DhC88pvyOlU/",
-          "posted": "2026-12-17T19:40:36+09:00"
-        }
-      ],
-      "id": "8183800324ac",
-      "first_seen": "2026-12-18T09:20:45+09:00",
-      "updated": "2026-12-18T09:20:45+09:00"
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "doors": null,
       "start": "20:00",
-      "title": "Kim Han-eol Trio 'Strange Island'",
-      "title_ko": "김한얼 Trio '이상한 섬'",
+      "title": "Son Youngseo With Her Trio",
+      "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
       "venue_handle": "sounddog_jazz",
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Kim Han-eol Trio",
-        "Kim Han-eol",
-        "Jeon Jae-gon",
-        "Lee Jong-ho"
+        "Son Youngseo",
+        "Kim Daekyung",
+        "Shin Myeongjun",
+        "Lee Seonggu"
       ],
       "lineup_ko": [
-        "김한얼 트리오",
-        "김한얼",
-        "전재곤",
-        "이종호"
+        "손영서",
+        "김대경",
+        "신명준",
+        "이성구"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Reserve by text or bank deposit (name/date). Outside snacks allowed, ₩5,000 charge per 2 people.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhIUgm7SZjV/",
-          "posted": "2026-12-19T21:23:53+09:00"
-        }
-      ],
-      "id": "3232f2737fc3",
-      "first_seen": "2026-12-20T08:48:09+09:00",
-      "updated": "2026-12-20T08:48:09+09:00"
-    },
-    {
-      "date": "2026-12-20",
-      "doors": "17:00",
-      "start": "21:00",
-      "title": "Alternative Party",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "DJ Eddie",
-        "sonyeonseung",
-        "Kurande",
-        "Yeon and Pil",
-        "Sayang"
-      ],
-      "lineup_ko": [
-        "소년승",
-        "쿠란데",
-        "연앤필",
-        "사양"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "rock"
-      ],
-      "notes": "No cover, but you must order first to enter. Arrive before 10pm with a song request comment for a free Indie Cocktail.",
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
       "confidence": 0.9,
       "sources": [
         {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dg7D9ZOxyJA/",
-          "posted": "2026-12-14T17:54:34+09:00"
-        },
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dg6zr64xO2Y/",
-          "posted": "2026-12-14T15:30:47+09:00"
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhLAuwuyKKy/",
+          "posted": "2026-12-20T22:28:47+09:00"
         }
       ],
-      "id": "769458f335ee",
-      "first_seen": "2026-12-15T06:58:57+09:00",
-      "updated": "2026-12-15T06:58:57+09:00"
+      "id": "50defef4e0d7",
+      "first_seen": "2026-12-21T09:18:30+09:00",
+      "updated": "2026-12-21T09:18:30+09:00"
     },
     {
       "date": "2026-12-24",
@@ -1127,6 +841,42 @@
       "updated": "2026-12-19T09:13:05+09:00"
     },
     {
+      "date": "2026-12-26",
+      "doors": null,
+      "start": "21:00",
+      "title": "Rock Party",
+      "title_ko": "락파티",
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Jay",
+        "Felix",
+        "Eddie"
+      ],
+      "lineup_ko": [],
+      "price": "₩5,000 cover",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "rock"
+      ],
+      "notes": "100% rock DJ sets. Wear a rock band T-shirt for one free Rock N Roll cocktail.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/reel/DhKuih8RVLF/",
+          "posted": "2026-12-20T19:53:11+09:00"
+        }
+      ],
+      "id": "8c7145e46041",
+      "first_seen": "2026-12-21T09:18:30+09:00",
+      "updated": "2026-12-21T09:18:30+09:00"
+    },
+    {
       "date": "2026-12-27",
       "doors": null,
       "start": "17:00",
@@ -1713,6 +1463,47 @@
       "id": "4d30020c01ea",
       "first_seen": "2026-12-02T07:40:01+09:00",
       "updated": "2026-12-09T06:54:48+09:00"
+    },
+    {
+      "date": "2027-01-09",
+      "doors": "18:30",
+      "start": "19:00",
+      "title": "A Sustainable Music Life Vol.2",
+      "title_ko": "지속가능한 음악 생활 Vol.2",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "Mclim",
+        "Mombrimz",
+        "Welcome to Chocholand",
+        "Electriceels"
+      ],
+      "lineup_ko": [
+        "맥림",
+        "맘브림즈",
+        "웰컴투초초랜드",
+        "전기뱀장어"
+      ],
+      "price": "Adv ₩30k / Door ₩35k",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "Advance tickets via Naver Reservation (search 채널1969).",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/p/DhKnvkcAKeH/",
+          "posted": "2026-12-20T18:52:18+09:00"
+        }
+      ],
+      "id": "356acb216b1f",
+      "first_seen": "2026-12-21T09:18:30+09:00",
+      "updated": "2026-12-21T09:18:30+09:00"
     },
     {
       "date": "2027-01-10",

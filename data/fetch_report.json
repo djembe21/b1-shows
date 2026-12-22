@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-21T09:18:30+09:00",
+  "run": "2026-12-22T11:36:39+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
@@ -14,20 +14,20 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "channel1969.seoul": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "ssmadang_live": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 2,
+      "events": 2
     },
     "clubsteelface": {
       "status": "ok",
@@ -44,8 +44,8 @@
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 3,
+      "events": 1
     },
     "club_sharp": {
       "status": "ok",
@@ -74,26 +74,26 @@
     "spinandgrind": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "morene__sukha": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 4,
+      "events": 2
     },
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 0,
       "events": 0
     },
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 2
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -120,8 +120,8 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
-      "events": 1
+      "new": 5,
+      "events": 3
     },
     "bandbyebyebadman": {
       "status": "ok",
@@ -132,13 +132,13 @@
     "ourr_official": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 0,
       "events": 0
     },
     "hyundaicard_dive": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 3,
       "events": 0
     },
     "liveclubday": {
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 8,
-  "added": 3,
-  "merged": 0,
+  "posts_checked": 21,
+  "added": 10,
+  "merged": 3,
   "errors": 3
 }

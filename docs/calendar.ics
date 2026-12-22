@@ -16,24 +16,38 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:50defef4e0d7@b1.shows
-DTSTAMP:20261221T001830Z
-DTSTART;TZID=Asia/Seoul:20261221T200000
-DTEND;TZID=Asia/Seoul:20261221T230000
-SUMMARY:Son Youngseo With Her Trio (Son Youngseo\, Kim Daekyung\, Shin Mye
- ongjun\, Lee Seonggu) @ SoundDog Jazz
+UID:27041ea29544@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261222T190000
+DTEND;TZID=Asia/Seoul:20261222T220000
+SUMMARY:Christmas Jazz Singer Special (Hanjuyoung Collective\, Rachel Mond
+ e) @ Subriot
+LOCATION:Subriot (서브라이엇 HBC)
+DESCRIPTION:Lineup: Hanjuyoung Collective\, Rachel Monde\n라인업: 한
+ 주영 COLLECTIVE\nPrice: Free\nFree entry\, pay after the show. Reservat
+ ions: 010 7454 4005 (English).\nSource: https://www.instagram.com/p/DhNfj
+ jGk_uq/\nListed by b1.shows. Always check the original post before you go
+ .
+URL:https://www.instagram.com/p/DhNfjjGk_uq/
+END:VEVENT
+BEGIN:VEVENT
+UID:3aaceacbee13@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261222T193000
+DTEND;TZID=Asia/Seoul:20261222T223000
+SUMMARY:Jazz Jam Day (Paul Kirby\, Ji Jae-il\, Kim Geon-yeong) @ SoundDog 
+ Jazz
 LOCATION:SoundDog Jazz (사운드독)
-DESCRIPTION:Lineup: Son Youngseo\, Kim Daekyung\, Shin Myeongjun\, Lee Seo
- nggu\n라인업: 손영서\, 김대경\, 신명준\, 이성구\nPrice: 
- ₩20\,000\nReserve by text 010-5368-2584 and pay by bank transfer. Outsi
- de snacks allowed (₩5\,000 charge per 2 people).\nSource: https://www.i
- nstagram.com/p/DhLAuwuyKKy/\nListed by b1.shows. Always check the origina
- l post before you go.
-URL:https://www.instagram.com/p/DhLAuwuyKKy/
+DESCRIPTION:Lineup: Paul Kirby\, Ji Jae-il\, Kim Geon-yeong\n라인업: 
+ 지재일\, 김건영\nPrice: ₩20\,000\nJam session until 22:00. Reserv
+ e by text and bank deposit\; outside snacks allowed (₩5\,000 per 2 peop
+ le).\nSource: https://www.instagram.com/p/DhNdIs-ySoW/\nListed by b1.show
+ s. Always check the original post before you go.
+URL:https://www.instagram.com/p/DhNdIs-ySoW/
 END:VEVENT
 BEGIN:VEVENT
 UID:332bfc994315@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T180000
 DTEND;TZID=Asia/Seoul:20261224T210000
 SUMMARY:Christmas Jazz Singer Special (Yang Hye-jeong Jazz Band) @ Subriot
@@ -47,7 +61,7 @@ URL:https://www.instagram.com/p/DgH0LoWzqZV/
 END:VEVENT
 BEGIN:VEVENT
 UID:e72cd71ab340@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T183000
 DTEND;TZID=Asia/Seoul:20261224T213000
 SUMMARY:Christmas Tribute Party (Welcome to Chocholand (Green Day tribute)
@@ -66,7 +80,7 @@ URL:https://www.instagram.com/p/Dgr_k3GROVm/
 END:VEVENT
 BEGIN:VEVENT
 UID:142589d467c1@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:Thursday Music Life (Gneuldance\, Fream\, kwacamolee) @ Channel 19
@@ -81,7 +95,7 @@ URL:https://www.instagram.com/p/DgZBFsbvdlP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ccb11588a2@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:DADADA Christmas Party (DADADA) @ KT&G Sangsangmadang Live Hall
@@ -94,7 +108,7 @@ URL:https://www.instagram.com/p/Dgbiev4iZcd/
 END:VEVENT
 BEGIN:VEVENT
 UID:91a0ba1360e7@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:Marshall Live from Moonlit Lovers (月下情人) (Northfacegawd\, 
@@ -111,7 +125,7 @@ URL:https://www.instagram.com/p/DgHmKlno8mJ/
 END:VEVENT
 BEGIN:VEVENT
 UID:12a48e1d7e0d@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:Rock N' Christmas!! (DJ High) @ Pet Sounds
@@ -124,7 +138,7 @@ URL:https://www.instagram.com/p/DhFWdFnhZAr/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fc40fa6f359@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:2026 JINHO <JIN-GLE PARTY> (Jinho (PENTAGON)\, Jinho) @ Rolling Ha
@@ -139,7 +153,7 @@ URL:https://www.instagram.com/reel/DfQ3b7CjP4L/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8ed206ecad@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:Richman & Groove Nice Merry Christmas (Richman\, Baek Jin-hee\, Io
@@ -154,7 +168,7 @@ URL:https://www.instagram.com/p/Dg37VaBkjFv/
 END:VEVENT
 BEGIN:VEVENT
 UID:422f8ec2982c@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T230000
 SUMMARY:Christmas Jazz Live! – Jazz Singer Carol Special (BB Collective\
@@ -167,8 +181,23 @@ DESCRIPTION:Lineup: BB Collective\, Ashian Quartet\n라인업: 애쉬안 Q
 URL:https://www.instagram.com/p/DgOthVDEzGg/
 END:VEVENT
 BEGIN:VEVENT
+UID:3e477d0e4784@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261224T223000
+DTEND;TZID=Asia/Seoul:20261225T013000
+SUMMARY:All I Want for Christmas Is You: Christmas Eve Dance Party (DJ Edd
+ ie\, DJ Sodef) @ Club FF
+LOCATION:Club FF (클럽 FF)
+DESCRIPTION:Lineup: DJ Eddie\, DJ Sodef\nPrice: ₩10\,000\nCover ₩10\,0
+ 00. A Christmas tribute live show runs 18:00–22:30 before the dance par
+ ty\; the party runs all night.\nSource: https://www.instagram.com/p/DhN4O
+ zLRox-/\nListed by b1.shows. Always check the original post before you go
+ .
+URL:https://www.instagram.com/p/DhN4OzLRox-/
+END:VEVENT
+BEGIN:VEVENT
 UID:86dc2f2c9f42@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T160000
 DTEND;TZID=Asia/Seoul:20261225T190000
 SUMMARY:Christmas Jazz Singer Special (Betty Quartet) @ Subriot
@@ -182,7 +211,7 @@ URL:https://www.instagram.com/p/DgH0LoWzqZV/
 END:VEVENT
 BEGIN:VEVENT
 UID:167ad0ac4175@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T170000
 DTEND;TZID=Asia/Seoul:20261225T200000
 SUMMARY:2026 JINHO <JIN-GLE PARTY> (Jinho (PENTAGON)\, Jinho) @ Rolling Ha
@@ -197,7 +226,7 @@ URL:https://www.instagram.com/reel/DfQ3b7CjP4L/
 END:VEVENT
 BEGIN:VEVENT
 UID:589e526332f5@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T180000
 DTEND;TZID=Asia/Seoul:20261225T210000
 SUMMARY:Christmas Lights (FuturePeerClub\, DEFAULT\, sonlmor\, NATASHA +mo
@@ -214,7 +243,7 @@ URL:https://www.instagram.com/p/DgwNXGJRQzN/
 END:VEVENT
 BEGIN:VEVENT
 UID:bf6bfb9c9b15@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T180000
 DTEND;TZID=Asia/Seoul:20261225T210000
 SUMMARY:Christmas Jazz Live! – Jazz Singer Carol Special (Im Ji-min Quar
@@ -230,7 +259,7 @@ URL:https://www.instagram.com/p/DgOthVDEzGg/
 END:VEVENT
 BEGIN:VEVENT
 UID:13ec849ec0cf@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T200000
 DTEND;TZID=Asia/Seoul:20261225T230000
 SUMMARY:Marshall Live from 월하정인 (Moonlit Lovers) (Han Young Ae) @ 
@@ -245,7 +274,7 @@ URL:https://www.instagram.com/p/DgG8t4qo-kq/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8068fb454ca@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T200000
 DTEND;TZID=Asia/Seoul:20261225T230000
 SUMMARY:Tuna Kim's Christmas Special (Tuna Kim\, Lee Yu-geon\, Bae Min-hye
@@ -261,7 +290,7 @@ URL:https://www.instagram.com/p/Dg37VaBkjFv/
 END:VEVENT
 BEGIN:VEVENT
 UID:175057149693@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261225T210000
 DTEND;TZID=Asia/Seoul:20261226T000000
 SUMMARY:Sad Ojisan Party (YOUNGMOND\, MIKI KIM\, NAUN) @ Morene Sukha
@@ -274,7 +303,7 @@ URL:https://www.instagram.com/p/DgG8t4qo-kq/
 END:VEVENT
 BEGIN:VEVENT
 UID:cd256187bf6d@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261226T170000
 DTEND;TZID=Asia/Seoul:20261226T200000
 SUMMARY:Kiss & Ride : Give & Groove 2026 (Kiss & Ride) @ Hyundai Card Unde
@@ -288,7 +317,7 @@ URL:https://www.instagram.com/p/Dgb-xEaoWyW/
 END:VEVENT
 BEGIN:VEVENT
 UID:6385ee4c72bb@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261226T180000
 DTEND;TZID=Asia/Seoul:20261226T210000
 SUMMARY:Leegodo 1st Album Release Show <People on the Outskirts> (Leegodo)
@@ -303,7 +332,7 @@ URL:https://www.instagram.com/p/DgJg6hEiZyl/
 END:VEVENT
 BEGIN:VEVENT
 UID:01e81369f4b9@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261226T180000
 DTEND;TZID=Asia/Seoul:20261226T210000
 SUMMARY:Dive Or Die (Green Flame Boys\, Green Flame Boys (Chorok Bulkkot S
@@ -319,7 +348,7 @@ URL:https://www.instagram.com/reel/Dfi5AIfCF2r/
 END:VEVENT
 BEGIN:VEVENT
 UID:035726ce8ee2@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261226T190000
 DTEND;TZID=Asia/Seoul:20261226T220000
 SUMMARY:Double Bill Jazz Night (Kim Yeonsong Jazz Violin Quintet\, La Peti
@@ -335,8 +364,24 @@ DESCRIPTION:Lineup: Kim Yeonsong Jazz Violin Quintet\, La Petite France Qu
 URL:https://www.instagram.com/p/DhFzkycki4M/
 END:VEVENT
 BEGIN:VEVENT
+UID:c0efd3e75527@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261226T200000
+DTEND;TZID=Asia/Seoul:20261226T230000
+SUMMARY:Marshall Live from Moonlit Lovers (월하정인) (3rd Line Butterf
+ ly\, KIMGUNHO\, Notiks) @ Morene Sukha
+LOCATION:Morene Sukha (모래내 극락)
+DESCRIPTION:Lineup: 3rd Line Butterfly\, KIMGUNHO\, Notiks\n라인업: 3
+ 호선 버터플라이\, 김건호\, Notiks\nDoors: 19:00\nPrice: Adv ₩
+ 30\,000\nTickets open 22 Dec 8PM via Linktree\; no door sales if sold out
+ . DJ party (21:20) is free entry. Minors need a guardian\; ID check.\nSou
+ rce: https://www.instagram.com/p/DhMeH5-o15O/\nListed by b1.shows. Always
+  check the original post before you go.
+URL:https://www.instagram.com/p/DhMeH5-o15O/
+END:VEVENT
+BEGIN:VEVENT
 UID:8c7145e46041@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261226T210000
 DTEND;TZID=Asia/Seoul:20261227T000000
 SUMMARY:Rock Party (Jay\, Felix\, Eddie) @ Club FF
@@ -349,7 +394,7 @@ URL:https://www.instagram.com/reel/DhKuih8RVLF/
 END:VEVENT
 BEGIN:VEVENT
 UID:63c77bb06756@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261227T170000
 DTEND;TZID=Asia/Seoul:20261227T200000
 SUMMARY:All You Need Is Love (Baekgyeul\, Nyteh\, KYSB\, Dayangsung +more)
@@ -365,7 +410,7 @@ URL:https://www.instagram.com/p/DgoubQhuEJN/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec4fd4db620a@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261227T170000
 DTEND;TZID=Asia/Seoul:20261227T200000
 SUMMARY:Lee Byung-chan Year-End Solo Concert: Rollinghall Stage (Lee Byung
@@ -380,7 +425,7 @@ URL:https://www.instagram.com/p/DgEXU4SBtps/
 END:VEVENT
 BEGIN:VEVENT
 UID:a26e8e75b7a1@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261227T180000
 DTEND;TZID=Asia/Seoul:20261227T210000
 SUMMARY:Very First Last Month Ever (Burning Hepburn\, Row Brothers\, Kilba
@@ -396,7 +441,7 @@ URL:https://www.instagram.com/p/DfT2uaZP2GM/
 END:VEVENT
 BEGIN:VEVENT
 UID:07b0c66afb89@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261227T180000
 DTEND;TZID=Asia/Seoul:20261227T210000
 SUMMARY:Oh Ji-eun Year-End Concert: Winter Light (Oh Ji-eun) @ KT&G Sangsa
@@ -409,8 +454,26 @@ DESCRIPTION:Lineup: Oh Ji-eun\n라인업: 오지은\nPrice: ₩77\,000\nRe
 URL:https://www.instagram.com/p/DgEXUzuD_ww/
 END:VEVENT
 BEGIN:VEVENT
+UID:9512da068226@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261227T180000
+DTEND;TZID=Asia/Seoul:20261227T210000
+SUMMARY:Marshall Live from Moonlit Lovers (월하정인) (Naksitdae wa Gom
+ bangdae with Kim Na-eon\, Wetter\, Kang Byeong-yeok (DJ)\, Choi Won-bin (
+ DJ)) @ Morene Sukha
+LOCATION:Morene Sukha (모래내 극락)
+DESCRIPTION:Lineup: Naksitdae wa Gombangdae with Kim Na-eon\, Wetter\, Kan
+ g Byeong-yeok (DJ)\, Choi Won-bin (DJ)\n라인업: 낚싯대와 곰방대
+  with 김나언\, 웨터\, 강병역\, 최원빈\nDoors: 17:00\nPrice: 
+ ₩44\,000\nTickets open 22 Dec 8PM\, standing\, no door sales if sold ou
+ t. Free acoustic set at 16:00. 1 drink required\; minors with guardian.\n
+ Source: https://www.instagram.com/p/DhMe5w4I409/\nListed by b1.shows. Alw
+ ays check the original post before you go.
+URL:https://www.instagram.com/p/DhMe5w4I409/
+END:VEVENT
+BEGIN:VEVENT
 UID:14398aaf4496@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261227T190000
 DTEND;TZID=Asia/Seoul:20261227T220000
 SUMMARY:YVES TOUR 2026 THE HOMECOMING (YVES) @ Hyundai Card Understage
@@ -421,8 +484,37 @@ DESCRIPTION:Lineup: YVES\n라인업: 이브\nTour finale. Tickets via Melo
 URL:https://www.instagram.com/p/Dgb-xEaoWyW/
 END:VEVENT
 BEGIN:VEVENT
+UID:386cb88f52b0@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261229T190000
+DTEND;TZID=Asia/Seoul:20261229T220000
+SUMMARY:Again\, Once More (세화 歲華) (Sehwa) @ KT&G Sangsangmadang Li
+ ve Hall
+LOCATION:KT&G Sangsangmadang Live Hall (KT&G 상상마당 라이브홀)
+DESCRIPTION:Lineup: Sehwa\n라인업: 세화\nPrice: Adv ₩12\,000 / Door
+  ₩14\,000\nRental show. Book advance tickets via Google Form\; door tic
+ kets are available on the day.\nTickets: https://forms.gle/zvHmSCt6hH1nuA
+ c58\nSource: https://www.instagram.com/p/DhMdmJ_nO-N/\nListed by b1.shows
+ . Always check the original post before you go.
+URL:https://www.instagram.com/p/DhMdmJ_nO-N/
+END:VEVENT
+BEGIN:VEVENT
+UID:a78a41479334@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261230T190000
+DTEND;TZID=Asia/Seoul:20261230T220000
+SUMMARY:Detective MUA (13th Year-End Concert) (MUA) @ KT&G Sangsangmadang 
+ Live Hall
+LOCATION:KT&G Sangsangmadang Live Hall (KT&G 상상마당 라이브홀)
+DESCRIPTION:Lineup: MUA\n라인업: 무아\nPrice: ₩12\,000\nYonsei Univ
+ ersity busking club's year-end show. Book via the link in the busking_mua
+  Instagram profile.\nSource: https://www.instagram.com/p/DhMrUWvjbK2/\nLi
+ sted by b1.shows. Always check the original post before you go.
+URL:https://www.instagram.com/p/DhMrUWvjbK2/
+END:VEVENT
+BEGIN:VEVENT
 UID:f36dd303205c@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261230T200000
 DTEND;TZID=Asia/Seoul:20261230T230000
 SUMMARY:Hello Dooly: Oil Drum Experimental Electronic Dance Party (Ringo\,
@@ -438,7 +530,7 @@ URL:https://www.instagram.com/p/DhDEwmcvUgb/
 END:VEVENT
 BEGIN:VEVENT
 UID:e5333119830b@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T210000
 SUMMARY:Goodbye 2026 New Year's Eve Concert (The Mows\, HETEETH\, Adios Au
@@ -455,7 +547,7 @@ URL:https://www.instagram.com/p/Dg_jWxLRiPH/
 END:VEVENT
 BEGIN:VEVENT
 UID:f47d485a5bdd@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261231T200000
 DTEND;TZID=Asia/Seoul:20261231T230000
 SUMMARY:Nilo Year End Solo Concert 'Our Season : Stay' (Nilo) @ Rolling Ha
@@ -470,8 +562,26 @@ DESCRIPTION:Lineup: Nilo\n라인업: 닐로\nPrice: ₩60\,000\nTickets vi
 URL:https://www.instagram.com/reel/DfyV0nyjQcz/
 END:VEVENT
 BEGIN:VEVENT
+UID:e8d4227408e9@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T230000
+SUMMARY:New Year's Eve Jazz Party: Goodbye 2026\, Hello 2027! (Yoon Hyejin
+  & Brothers\, Yoon Hyejin\, Baek Hyoeun\, Paul JB Lee +more) @ SoundDog J
+ azz
+LOCATION:SoundDog Jazz (사운드독)
+DESCRIPTION:Lineup: Yoon Hyejin & Brothers\, Yoon Hyejin\, Baek Hyoeun\, P
+ aul JB Lee\, Jeong Sugin\, Park Hyeonjae\, Choi Muhyeon\n라인업: 윤
+ 혜진과 브라더스\, 윤혜진\, 백효은\, Paul JB Lee\, 정숙인\
+ , 박현재\, 최무현\nPrice: ₩20\,000\nReserve by text 010-5368-2584
+  and bank deposit\; outside snacks allowed (₩5\,000 charge per 2 people
+ ). Ends 22:00.\nSource: https://www.instagram.com/p/DhNZMMryZhl/\nListed 
+ by b1.shows. Always check the original post before you go.
+URL:https://www.instagram.com/p/DhNZMMryZhl/
+END:VEVENT
+BEGIN:VEVENT
 UID:99d24e87d1ab@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20261231T210000
 DTEND;TZID=Asia/Seoul:20270101T000000
 SUMMARY:Marshall Live from 월하정인 (Moonlit Lovers) (DJ Jino\, CHS\, 
@@ -487,7 +597,7 @@ URL:https://www.instagram.com/p/DgKYZthGEnp/
 END:VEVENT
 BEGIN:VEVENT
 UID:3b0163621775@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270102T140000
 DTEND;TZID=Asia/Seoul:20270102T170000
 SUMMARY:School iDol Story Vol.5 (Mê\, Unmei\, CHUYO\, HARUMiNG +more) @ 1
@@ -502,7 +612,7 @@ URL:https://www.instagram.com/p/Dg7dTFZJ8By/
 END:VEVENT
 BEGIN:VEVENT
 UID:184c36f08f9d@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270102T170000
 DTEND;TZID=Asia/Seoul:20270102T200000
 SUMMARY:Bad Boy Ballad: SFC.JGR 1st Concert (Rolling 32nd Anniversary) (SF
@@ -518,7 +628,7 @@ URL:https://www.instagram.com/p/DgMFt4uMRhF/
 END:VEVENT
 BEGIN:VEVENT
 UID:3868493d687b@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270102T180000
 DTEND;TZID=Asia/Seoul:20270102T210000
 SUMMARY:ONE LOUD NEW YEAR (ChRocktikal\, Rolling Quartz) @ KT&G Sangsangma
@@ -533,7 +643,7 @@ URL:https://www.instagram.com/p/DgytpHjidxL/
 END:VEVENT
 BEGIN:VEVENT
 UID:1531bba96f83@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270108T183000
 DTEND;TZID=Asia/Seoul:20270108T213000
 SUMMARY:SPECIALZ (BWL\, THE SSYNDROME\, HANGRONAN\, SHIN SOOHYUN +more) @ 
@@ -549,7 +659,7 @@ URL:https://www.instagram.com/p/DgzkJVVx4es/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d30020c01ea@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270108T200000
 DTEND;TZID=Asia/Seoul:20270108T230000
 SUMMARY:Natasha Solo Concert 'New Year's Party' - Rolling Hall 32nd Annive
@@ -564,7 +674,7 @@ URL:https://www.instagram.com/p/DgY9sEOvhjf/
 END:VEVENT
 BEGIN:VEVENT
 UID:356acb216b1f@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270109T190000
 DTEND;TZID=Asia/Seoul:20270109T220000
 SUMMARY:A Sustainable Music Life Vol.2 (Mclim\, Mombrimz\, Welcome to Choc
@@ -580,7 +690,7 @@ URL:https://www.instagram.com/p/DhKnvkcAKeH/
 END:VEVENT
 BEGIN:VEVENT
 UID:28c7542d57f7@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270110T170000
 DTEND;TZID=Asia/Seoul:20270110T200000
 SUMMARY:Delay Relay AI 2027 - Day 3 (loosendoors\, underflow\, 9B2\, asrai
@@ -596,7 +706,7 @@ URL:https://www.instagram.com/p/Dg98fSbzcOw/
 END:VEVENT
 BEGIN:VEVENT
 UID:7687fcbb0d4e@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270110T170000
 DTEND;TZID=Asia/Seoul:20270110T200000
 SUMMARY:Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' - Rolling Hall 32nd Annive
@@ -611,7 +721,7 @@ URL:https://www.instagram.com/p/DgeHR30sWRf/
 END:VEVENT
 BEGIN:VEVENT
 UID:d2d49faa2b4b@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270110T190000
 DTEND;TZID=Asia/Seoul:20270110T220000
 SUMMARY:Happy Baa Year! ddbb × Crystal Tea (ddbb\, Crystal Tea) @ Senggi 
@@ -626,7 +736,7 @@ URL:https://www.instagram.com/p/Dg_sSf6v5UA/
 END:VEVENT
 BEGIN:VEVENT
 UID:61cd85ff73b8@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270115T200000
 DTEND;TZID=Asia/Seoul:20270115T230000
 SUMMARY:as we are: Rolling 32nd Anniversary Concert (Whiteusedsocks) @ Rol
@@ -641,7 +751,7 @@ URL:https://www.instagram.com/p/DgrPeEhBmxt/
 END:VEVENT
 BEGIN:VEVENT
 UID:01395f12a470@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270116T140000
 DTEND;TZID=Asia/Seoul:20270116T170000
 SUMMARY:Hyundai Card Curated 111 New Year's KungKungKung (Kim Seungju\, Na
@@ -658,22 +768,37 @@ DESCRIPTION:Lineup: Kim Seungju\, Na Sang Hyun Seeband\, Decadent\, Blue i
 URL:https://www.instagram.com/p/DhFD2Wsk6NN/
 END:VEVENT
 BEGIN:VEVENT
+UID:d4ff16ae42ba@b1.shows
+DTSTAMP:20261222T023639Z
+DTSTART;TZID=Asia/Seoul:20270116T200000
+DTEND;TZID=Asia/Seoul:20270116T230000
+SUMMARY:Tiny AF Show (Hollow Jan\, Run Camel Run) @ Spin and Grind
+LOCATION:Spin and Grind (스핀앤그라인드)
+DESCRIPTION:Lineup: Hollow Jan\, Run Camel Run\n라인업: 할로우 잰\,
+  낙타야 도망가\nDoors: 19:30\nPrice: ₩30\,000\nSOLD OUT. Advance 
+ ticket only\; reservations closed 14 Jan at midnight\, non-refundable aft
+ er deadline.\nSource: https://www.instagram.com/p/DhMuWoNh3B6/\nListed by
+  b1.shows. Always check the original post before you go.
+URL:https://www.instagram.com/p/DhMuWoNh3B6/
+END:VEVENT
+BEGIN:VEVENT
 UID:626c0d259d62@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270122T200000
 DTEND;TZID=Asia/Seoul:20270122T230000
 SUMMARY:HANBIN KIM 5th Solo Concert 'Take Five' - Rolling 32nd Anniversary
   Show (Hanbin Kim) @ Rolling Hall
 LOCATION:Rolling Hall (롤링홀)
-DESCRIPTION:Lineup: Hanbin Kim\n라인업: 한빈킴\nDoors: 19:30\nPrice:
-  ₩66\,000\nTickets on Melon Ticket\; sales open 21 Dec 2026 at 20:00.\n
- Source: https://www.instagram.com/p/Dg6cBIwHGoi/\nListed by b1.shows. Alw
- ays check the original post before you go.
+DESCRIPTION:Lineup: Hanbin Kim\n라인업: 한빈킴\, 김한빈\nDoors: 1
+ 9:30\nPrice: ₩66\,000\nTickets on Melon Ticket\; sales open 21 Dec 2026
+  at 20:00.\nTickets: https://buly.kr/uXS2ZW\nSource: https://www.instagra
+ m.com/p/Dg6cBIwHGoi/\nSource: https://www.instagram.com/reel/DhMdl8uGpAh/
+ \nListed by b1.shows. Always check the original post before you go.
 URL:https://www.instagram.com/p/Dg6cBIwHGoi/
 END:VEVENT
 BEGIN:VEVENT
 UID:e5e251c00e01@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270123T170000
 DTEND;TZID=Asia/Seoul:20270123T200000
 SUMMARY:HAPPY NEW DISCO: Rolling 32nd Anniversary Concert (HeMeets) @ Roll
@@ -687,7 +812,7 @@ URL:https://www.instagram.com/p/Dg9A0A5CPz8/
 END:VEVENT
 BEGIN:VEVENT
 UID:218679e5d157@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270124T170000
 DTEND;TZID=Asia/Seoul:20270124T200000
 SUMMARY:Bite Us! : Rolling 32nd Anniversary Concert (Peace Pizza Piece\, B
@@ -703,7 +828,7 @@ URL:https://www.instagram.com/p/Dg_lm83oHcf/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f8b3b67fd67@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270129T191000
 DTEND;TZID=Asia/Seoul:20270129T221000
 SUMMARY:Delay Relay AI 2027 – Day 9 (syntapunk\, Dear DeMON\, Cheongnan\
@@ -719,7 +844,7 @@ URL:https://www.instagram.com/p/DgRS8AHpdaK/
 END:VEVENT
 BEGIN:VEVENT
 UID:fffab8c062dc@b1.shows
-DTSTAMP:20261221T001830Z
+DTSTAMP:20261222T023639Z
 DTSTART;TZID=Asia/Seoul:20270206T174500
 DTEND;TZID=Asia/Seoul:20270206T204500
 SUMMARY:Delay Relay AI 2027 - Day 12 (RATIOFF\, Bojeong\, FauloCity\, Taep

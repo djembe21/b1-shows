@@ -1,12 +1,48 @@
 {
-  "generated": "2026-12-21T09:18:30.253786+09:00",
-  "count": 47,
+  "generated": "2026-12-22T11:36:39.151633+09:00",
+  "count": 55,
   "events": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "doors": null,
-      "start": "20:00",
-      "title": "Son Youngseo With Her Trio",
+      "start": "19:00",
+      "title": "Christmas Jazz Singer Special",
+      "title_ko": "크리스마스 재즈싱어 특집",
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Hanjuyoung Collective",
+        "Rachel Monde"
+      ],
+      "lineup_ko": [
+        "한주영 COLLECTIVE"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhNfjjGk_uq/",
+          "posted": "2026-12-21T21:36:34+09:00"
+        }
+      ],
+      "id": "27041ea29544",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "doors": null,
+      "start": "19:30",
+      "title": "Jazz Jam Day",
       "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
@@ -14,34 +50,31 @@
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Son Youngseo",
-        "Kim Daekyung",
-        "Shin Myeongjun",
-        "Lee Seonggu"
+        "Paul Kirby",
+        "Ji Jae-il",
+        "Kim Geon-yeong"
       ],
       "lineup_ko": [
-        "손영서",
-        "김대경",
-        "신명준",
-        "이성구"
+        "지재일",
+        "김건영"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.9,
+      "notes": "Jam session until 22:00. Reserve by text and bank deposit; outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.85,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhLAuwuyKKy/",
-          "posted": "2026-12-20T22:28:47+09:00"
+          "url": "https://www.instagram.com/p/DhNdIs-ySoW/",
+          "posted": "2026-12-21T21:15:28+09:00"
         }
       ],
-      "id": "50defef4e0d7",
-      "first_seen": "2026-12-21T09:18:30+09:00",
-      "updated": "2026-12-21T09:18:30+09:00"
+      "id": "3aaceacbee13",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
     },
     {
       "date": "2026-12-24",
@@ -398,6 +431,42 @@
       "id": "422f8ec2982c",
       "first_seen": "2026-11-28T06:52:49+09:00",
       "updated": "2026-11-28T06:52:49+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "doors": null,
+      "start": "22:30",
+      "title": "All I Want for Christmas Is You: Christmas Eve Dance Party",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "DJ Eddie",
+        "DJ Sodef"
+      ],
+      "lineup_ko": [],
+      "price": "₩10,000",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "pop",
+        "rock"
+      ],
+      "notes": "Cover ₩10,000. A Christmas tribute live show runs 18:00–22:30 before the dance party; the party runs all night.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhN4OzLRox-/",
+          "posted": "2026-12-22T01:16:59+09:00"
+        }
+      ],
+      "id": "3e477d0e4784",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
     },
     {
       "date": "2026-12-25",
@@ -842,6 +911,47 @@
     },
     {
       "date": "2026-12-26",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "Marshall Live from Moonlit Lovers (월하정인)",
+      "title_ko": "월하정인",
+      "venue": "Morene Sukha",
+      "venue_ko": "모래내 극락",
+      "venue_handle": "morene__sukha",
+      "area": "West Seoul",
+      "city": "Seoul",
+      "lineup": [
+        "3rd Line Butterfly",
+        "KIMGUNHO",
+        "Notiks"
+      ],
+      "lineup_ko": [
+        "3호선 버터플라이",
+        "김건호",
+        "Notiks"
+      ],
+      "price": "Adv ₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "psych",
+        "rock",
+        "dj"
+      ],
+      "notes": "Tickets open 22 Dec 8PM via Linktree; no door sales if sold out. DJ party (21:20) is free entry. Minors need a guardian; ID check.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhMeH5-o15O/",
+          "posted": "2026-12-21T12:04:49+09:00"
+        }
+      ],
+      "id": "c0efd3e75527",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2026-12-26",
       "doors": null,
       "start": "21:00",
       "title": "Rock Party",
@@ -1042,6 +1152,48 @@
     },
     {
       "date": "2026-12-27",
+      "doors": "17:00",
+      "start": "18:00",
+      "title": "Marshall Live from Moonlit Lovers (월하정인)",
+      "title_ko": "월하정인",
+      "venue": "Morene Sukha",
+      "venue_ko": "모래내 극락",
+      "venue_handle": "morene__sukha",
+      "area": "West Seoul",
+      "city": "Seoul",
+      "lineup": [
+        "Naksitdae wa Gombangdae with Kim Na-eon",
+        "Wetter",
+        "Kang Byeong-yeok (DJ)",
+        "Choi Won-bin (DJ)"
+      ],
+      "lineup_ko": [
+        "낚싯대와 곰방대 with 김나언",
+        "웨터",
+        "강병역",
+        "최원빈"
+      ],
+      "price": "₩44,000",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "dj"
+      ],
+      "notes": "Tickets open 22 Dec 8PM, standing, no door sales if sold out. Free acoustic set at 16:00. 1 drink required; minors with guardian.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhMe5w4I409/",
+          "posted": "2026-12-21T12:11:37+09:00"
+        }
+      ],
+      "id": "9512da068226",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2026-12-27",
       "doors": null,
       "start": "19:00",
       "title": "YVES TOUR 2026 THE HOMECOMING",
@@ -1075,6 +1227,75 @@
       "id": "14398aaf4496",
       "first_seen": "2026-12-03T07:47:03+09:00",
       "updated": "2026-12-03T07:47:03+09:00"
+    },
+    {
+      "date": "2026-12-29",
+      "doors": null,
+      "start": "19:00",
+      "title": "Again, Once More (세화 歲華)",
+      "title_ko": "세화 그리고, 다시",
+      "venue": "KT&G Sangsangmadang Live Hall",
+      "venue_ko": "KT&G 상상마당 라이브홀",
+      "venue_handle": "ssmadang_live",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Sehwa"
+      ],
+      "lineup_ko": [
+        "세화"
+      ],
+      "price": "Adv ₩12,000 / Door ₩14,000",
+      "ticket_url": "https://forms.gle/zvHmSCt6hH1nuAc58",
+      "genres": [],
+      "notes": "Rental show. Book advance tickets via Google Form; door tickets are available on the day.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DhMdmJ_nO-N/",
+          "posted": "2026-12-21T12:00:13+09:00"
+        }
+      ],
+      "id": "386cb88f52b0",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2026-12-30",
+      "doors": null,
+      "start": "19:00",
+      "title": "Detective MUA (13th Year-End Concert)",
+      "title_ko": "명탐정 무아",
+      "venue": "KT&G Sangsangmadang Live Hall",
+      "venue_ko": "KT&G 상상마당 라이브홀",
+      "venue_handle": "ssmadang_live",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "MUA"
+      ],
+      "lineup_ko": [
+        "무아"
+      ],
+      "price": "₩12,000",
+      "ticket_url": null,
+      "genres": [
+        "acoustic",
+        "pop"
+      ],
+      "notes": "Yonsei University busking club's year-end show. Book via the link in the busking_mua Instagram profile.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DhMrUWvjbK2/",
+          "posted": "2026-12-21T14:00:07+09:00"
+        }
+      ],
+      "id": "a78a41479334",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
     },
     {
       "date": "2026-12-30",
@@ -1218,6 +1439,53 @@
       "id": "f47d485a5bdd",
       "first_seen": "2026-11-24T08:35:31+09:00",
       "updated": "2026-12-05T06:49:19+09:00"
+    },
+    {
+      "date": "2026-12-31",
+      "doors": null,
+      "start": "20:00",
+      "title": "New Year's Eve Jazz Party: Goodbye 2026, Hello 2027!",
+      "title_ko": "윤혜진과 브라더스",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Yoon Hyejin & Brothers",
+        "Yoon Hyejin",
+        "Baek Hyoeun",
+        "Paul JB Lee",
+        "Jeong Sugin",
+        "Park Hyeonjae",
+        "Choi Muhyeon"
+      ],
+      "lineup_ko": [
+        "윤혜진과 브라더스",
+        "윤혜진",
+        "백효은",
+        "Paul JB Lee",
+        "정숙인",
+        "박현재",
+        "최무현"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 charge per 2 people). Ends 22:00.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhNZMMryZhl/",
+          "posted": "2026-12-21T20:40:59+09:00"
+        }
+      ],
+      "id": "e8d4227408e9",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
     },
     {
       "date": "2026-12-31",
@@ -1707,6 +1975,43 @@
       "updated": "2026-12-19T09:13:05+09:00"
     },
     {
+      "date": "2027-01-16",
+      "doors": "19:30",
+      "start": "20:00",
+      "title": "Tiny AF Show",
+      "title_ko": null,
+      "venue": "Spin and Grind",
+      "venue_ko": "스핀앤그라인드",
+      "venue_handle": "spinandgrind",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "Hollow Jan",
+        "Run Camel Run"
+      ],
+      "lineup_ko": [
+        "할로우 잰",
+        "낙타야 도망가"
+      ],
+      "price": "₩30,000",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "SOLD OUT. Advance ticket only; reservations closed 14 Jan at midnight, non-refundable after deadline.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "spinandgrind",
+          "url": "https://www.instagram.com/p/DhMuWoNh3B6/",
+          "posted": "2026-12-21T14:30:14+09:00"
+        }
+      ],
+      "id": "d4ff16ae42ba",
+      "first_seen": "2026-12-22T11:36:39+09:00",
+      "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
       "date": "2027-01-22",
       "doors": "19:30",
       "start": "20:00",
@@ -1721,10 +2026,11 @@
         "Hanbin Kim"
       ],
       "lineup_ko": [
-        "한빈킴"
+        "한빈킴",
+        "김한빈"
       ],
       "price": "₩66,000",
-      "ticket_url": null,
+      "ticket_url": "https://buly.kr/uXS2ZW",
       "genres": [
         "singer-songwriter"
       ],
@@ -1735,11 +2041,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/Dg6cBIwHGoi/",
           "posted": "2026-12-14T12:00:06+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/DhMdl8uGpAh/",
+          "posted": "2026-12-21T12:00:28+09:00"
         }
       ],
       "id": "626c0d259d62",
       "first_seen": "2026-12-15T06:58:57+09:00",
-      "updated": "2026-12-15T06:58:57+09:00"
+      "updated": "2026-12-22T11:36:39+09:00"
     },
     {
       "date": "2027-01-23",

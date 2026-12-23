@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22T11:36:39.151633+09:00",
-  "count": 55,
+  "generated": "2026-12-23T10:10:28.532463+09:00",
+  "count": 56,
   "events": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "doors": null,
       "start": "19:00",
       "title": "Christmas Jazz Singer Special",
@@ -14,35 +14,37 @@
       "area": "Haebangchon",
       "city": "Seoul",
       "lineup": [
-        "Hanjuyoung Collective",
-        "Rachel Monde"
+        "ROMANTICO'온재",
+        "CERULEAN BLUE"
       ],
       "lineup_ko": [
-        "한주영 COLLECTIVE"
+        "ROMANTICO'온재"
       ],
       "price": "Free",
       "ticket_url": null,
       "genres": [
-        "jazz"
+        "jazz",
+        "pop",
+        "world"
       ],
       "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
       "confidence": 0.95,
       "sources": [
         {
           "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DhNfjjGk_uq/",
-          "posted": "2026-12-21T21:36:34+09:00"
+          "url": "https://www.instagram.com/p/DhRTz9GE-NY/",
+          "posted": "2026-12-23T09:10:55+09:00"
         }
       ],
-      "id": "27041ea29544",
-      "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-22T11:36:39+09:00"
+      "id": "9f56257ebcf8",
+      "first_seen": "2026-12-23T10:10:28+09:00",
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "doors": null,
-      "start": "19:30",
-      "title": "Jazz Jam Day",
+      "start": "20:00",
+      "title": "Damon Brown – Jean Sebastian Simonoviev Quintet",
       "title_ko": null,
       "venue": "SoundDog Jazz",
       "venue_ko": "사운드독",
@@ -50,31 +52,41 @@
       "area": "Huam-dong",
       "city": "Seoul",
       "lineup": [
-        "Paul Kirby",
-        "Ji Jae-il",
-        "Kim Geon-yeong"
+        "Damon Brown",
+        "Jean Sebastian Simonoviev",
+        "Im Dalkyun",
+        "Choi Seyul",
+        "Kim Minchan"
       ],
       "lineup_ko": [
-        "지재일",
-        "김건영"
+        "데이먼 브라운",
+        "장 세바스티안 시모노비에프",
+        "임달균",
+        "최세율",
+        "김민찬"
       ],
       "price": "₩20,000",
       "ticket_url": null,
       "genres": [
         "jazz"
       ],
-      "notes": "Jam session until 22:00. Reserve by text and bank deposit; outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.85,
+      "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 per 2 people). Ends 22:00.",
+      "confidence": 0.9,
       "sources": [
         {
           "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhNdIs-ySoW/",
-          "posted": "2026-12-21T21:15:28+09:00"
+          "url": "https://www.instagram.com/p/DhQHDSNymw5/",
+          "posted": "2026-12-22T22:00:12+09:00"
+        },
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhQG6HzyFSm/",
+          "posted": "2026-12-22T21:58:58+09:00"
         }
       ],
-      "id": "3aaceacbee13",
-      "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-22T11:36:39+09:00"
+      "id": "8a6162981d05",
+      "first_seen": "2026-12-23T10:10:28+09:00",
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-24",
@@ -218,7 +230,8 @@
       "price": "₩55,000",
       "ticket_url": null,
       "genres": [
-        "pop"
+        "pop",
+        "experimental"
       ],
       "notes": "All standing. Tickets open 4 Dec 8PM exclusively on Melon Ticket. Inquiries: 02-2014-2022.",
       "confidence": 0.9,
@@ -227,11 +240,16 @@
           "handle": "ssmadang_live",
           "url": "https://www.instagram.com/p/Dgbiev4iZcd/",
           "posted": "2026-12-02T12:00:06+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DhPrlmWlqcY/",
+          "posted": "2026-12-22T18:00:11+09:00"
         }
       ],
       "id": "a9ccb11588a2",
       "first_seen": "2026-12-03T07:47:03+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-24",
@@ -249,7 +267,9 @@
         "GOLDBUUDA",
         "J TONG",
         "OUIDAEHAN",
-        "Quandol"
+        "Quandol",
+        "Northfacegawd & Lil Cherry",
+        "GOLDBUUDA & J TONG"
       ],
       "lineup_ko": [
         "노스페이스갓",
@@ -271,11 +291,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DgHmKlno8mJ/",
           "posted": "2026-11-24T18:07:29+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
+          "posted": "2026-12-22T19:35:27+09:00"
         }
       ],
       "id": "91a0ba1360e7",
       "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-11-25T06:54:24+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-24",
@@ -648,7 +673,8 @@
       "area": "West Seoul",
       "city": "Seoul",
       "lineup": [
-        "Han Young Ae"
+        "Han Young Ae",
+        "Sad Ojisan Party"
       ],
       "lineup_ko": [
         "한영애"
@@ -667,11 +693,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DgG8t4qo-kq/",
           "posted": "2026-11-24T12:05:39+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
+          "posted": "2026-12-22T19:35:27+09:00"
         }
       ],
       "id": "13ec849ec0cf",
       "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-11-25T06:54:24+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-25",
@@ -923,12 +954,15 @@
       "lineup": [
         "3rd Line Butterfly",
         "KIMGUNHO",
-        "Notiks"
+        "Notiks",
+        "Line 3 Butterfly",
+        "Geungnak Gayo"
       ],
       "lineup_ko": [
         "3호선 버터플라이",
         "김건호",
-        "Notiks"
+        "Notiks",
+        "극락가요"
       ],
       "price": "Adv ₩30,000",
       "ticket_url": null,
@@ -944,11 +978,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhMeH5-o15O/",
           "posted": "2026-12-21T12:04:49+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
+          "posted": "2026-12-22T19:35:27+09:00"
         }
       ],
       "id": "c0efd3e75527",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-22T11:36:39+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-26",
@@ -964,7 +1003,8 @@
       "lineup": [
         "Jay",
         "Felix",
-        "Eddie"
+        "Eddie",
+        "DJ Eddie"
       ],
       "lineup_ko": [],
       "price": "₩5,000 cover",
@@ -980,11 +1020,16 @@
           "handle": "hongdaeff",
           "url": "https://www.instagram.com/reel/DhKuih8RVLF/",
           "posted": "2026-12-20T19:53:11+09:00"
+        },
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhPWZr6kSd0/",
+          "posted": "2026-12-22T14:55:03+09:00"
         }
       ],
       "id": "8c7145e46041",
       "first_seen": "2026-12-21T09:18:30+09:00",
-      "updated": "2026-12-21T09:18:30+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-27",
@@ -1165,13 +1210,15 @@
         "Naksitdae wa Gombangdae with Kim Na-eon",
         "Wetter",
         "Kang Byeong-yeok (DJ)",
-        "Choi Won-bin (DJ)"
+        "Choi Won-bin (DJ)",
+        "Natsidae and Gombangdae"
       ],
       "lineup_ko": [
         "낚싯대와 곰방대 with 김나언",
         "웨터",
         "강병역",
-        "최원빈"
+        "최원빈",
+        "낚싯대와 곰방대"
       ],
       "price": "₩44,000",
       "ticket_url": null,
@@ -1186,11 +1233,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhMe5w4I409/",
           "posted": "2026-12-21T12:11:37+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
+          "posted": "2026-12-22T19:35:27+09:00"
         }
       ],
       "id": "9512da068226",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-22T11:36:39+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2026-12-27",
@@ -1522,11 +1574,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DgKYZthGEnp/",
           "posted": "2026-11-25T20:04:56+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
+          "posted": "2026-12-22T19:35:27+09:00"
         }
       ],
       "id": "99d24e87d1ab",
       "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-11-26T06:54:47+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2027-01-02",
@@ -2070,7 +2127,7 @@
         "히미츠"
       ],
       "price": "₩66,000",
-      "ticket_url": null,
+      "ticket_url": "https://buly.kr/5qAfVV8",
       "genres": [
         "rock",
         "pop"
@@ -2082,11 +2139,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/Dg9A0A5CPz8/",
           "posted": "2026-12-15T12:00:08+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/DhPCf6riAlx/",
+          "posted": "2026-12-22T12:01:30+09:00"
         }
       ],
       "id": "e5e251c00e01",
       "first_seen": "2026-12-16T07:09:21+09:00",
-      "updated": "2026-12-16T07:09:21+09:00"
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2027-01-24",
@@ -2172,6 +2234,41 @@
       "id": "8f8b3b67fd67",
       "first_seen": "2026-11-29T06:41:57+09:00",
       "updated": "2026-11-29T06:41:57+09:00"
+    },
+    {
+      "date": "2027-01-30",
+      "doors": null,
+      "start": "17:00",
+      "title": "Decadent Concert 'M/M/R/S': Rolling 32nd Anniversary Show",
+      "title_ko": "데카당 단독 콘서트 'M/M/R/S' : 롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Decadent"
+      ],
+      "lineup_ko": [
+        "데카당"
+      ],
+      "price": "₩66,000",
+      "ticket_url": "ticket.melon.com",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Book via Melon Ticket; sales open 29 Dec 2026 at 20:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhPCYdZlDPN/",
+          "posted": "2026-12-22T12:00:08+09:00"
+        }
+      ],
+      "id": "4d0f55ae903b",
+      "first_seen": "2026-12-23T10:10:28+09:00",
+      "updated": "2026-12-23T10:10:28+09:00"
     },
     {
       "date": "2027-02-06",

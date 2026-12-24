@@ -1,93 +1,7 @@
 {
-  "generated": "2026-12-23T10:10:28.532463+09:00",
-  "count": 56,
+  "generated": "2026-12-24T10:16:12.073517+09:00",
+  "count": 62,
   "events": [
-    {
-      "date": "2026-12-23",
-      "doors": null,
-      "start": "19:00",
-      "title": "Christmas Jazz Singer Special",
-      "title_ko": "크리스마스 재즈싱어 특집",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇 HBC",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "ROMANTICO'온재",
-        "CERULEAN BLUE"
-      ],
-      "lineup_ko": [
-        "ROMANTICO'온재"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "jazz",
-        "pop",
-        "world"
-      ],
-      "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DhRTz9GE-NY/",
-          "posted": "2026-12-23T09:10:55+09:00"
-        }
-      ],
-      "id": "9f56257ebcf8",
-      "first_seen": "2026-12-23T10:10:28+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
-    },
-    {
-      "date": "2026-12-23",
-      "doors": null,
-      "start": "20:00",
-      "title": "Damon Brown – Jean Sebastian Simonoviev Quintet",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Damon Brown",
-        "Jean Sebastian Simonoviev",
-        "Im Dalkyun",
-        "Choi Seyul",
-        "Kim Minchan"
-      ],
-      "lineup_ko": [
-        "데이먼 브라운",
-        "장 세바스티안 시모노비에프",
-        "임달균",
-        "최세율",
-        "김민찬"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 per 2 people). Ends 22:00.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhQHDSNymw5/",
-          "posted": "2026-12-22T22:00:12+09:00"
-        },
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhQG6HzyFSm/",
-          "posted": "2026-12-22T21:58:58+09:00"
-        }
-      ],
-      "id": "8a6162981d05",
-      "first_seen": "2026-12-23T10:10:28+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
-    },
     {
       "date": "2026-12-24",
       "doors": null,
@@ -100,18 +14,24 @@
       "area": "Haebangchon",
       "city": "Seoul",
       "lineup": [
-        "Yang Hye-jeong Jazz Band"
+        "Yang Hye-jeong Jazz Band",
+        "BB Collective with Lee Gayeon",
+        "Ash Ahn Quartet"
       ],
       "lineup_ko": [
-        "양혜정 재즈밴드"
+        "양혜정 재즈밴드",
+        "BB COLLECTIVE WITH 이가연",
+        "애쉬안 퀄텟"
       ],
-      "price": null,
+      "price": "Free",
       "ticket_url": null,
       "genres": [
-        "jazz"
+        "jazz",
+        "pop",
+        "r&b/soul"
       ],
       "notes": "Reservations open 27 Nov 14:00, by text only to 010-8018-5546 for the 'Christmas Special Set'; no Naver booking.",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "sources": [
         {
           "handle": "subriot_hbc",
@@ -122,11 +42,16 @@
           "handle": "subriot_hbc",
           "url": "https://www.instagram.com/p/DgOthVDEzGg/",
           "posted": "2026-11-27T12:26:26+09:00"
+        },
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhT6RQPExaO/",
+          "posted": "2026-12-24T09:25:26+09:00"
         }
       ],
       "id": "332bfc994315",
       "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-11-28T06:52:49+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-24",
@@ -296,11 +221,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
           "posted": "2026-12-22T19:35:27+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
+          "posted": "2026-12-23T13:58:11+09:00"
         }
       ],
       "id": "91a0ba1360e7",
       "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-24",
@@ -340,7 +270,7 @@
     },
     {
       "date": "2026-12-24",
-      "doors": null,
+      "doors": "19:00",
       "start": "20:00",
       "title": "2026 JINHO <JIN-GLE PARTY>",
       "title_ko": "2026 진호 <JIN-GLE PARTY>",
@@ -363,7 +293,7 @@
         "pop"
       ],
       "notes": "Tickets on Melon Ticket; poster says VIP access only.",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "sources": [
         {
           "handle": "rollinghall",
@@ -374,11 +304,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DfD_kMSjx1X/",
           "posted": "2026-10-29T12:01:06+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhSeHyyNCWf/",
+          "posted": "2026-12-23T20:00:16+09:00"
         }
       ],
       "id": "7fc40fa6f359",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-24",
@@ -567,11 +502,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DfD_kMSjx1X/",
           "posted": "2026-10-29T12:01:06+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhSeHyyNCWf/",
+          "posted": "2026-12-23T20:00:16+09:00"
         }
       ],
       "id": "167ad0ac4175",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-25",
@@ -663,6 +603,39 @@
     },
     {
       "date": "2026-12-25",
+      "doors": null,
+      "start": "19:00",
+      "title": "Pet Sounds Indie Live (Christmas Special)",
+      "title_ko": "펫사운즈 인디 라이브",
+      "venue": "Pet Sounds",
+      "venue_ko": "펫사운즈",
+      "venue_handle": "petsoundsmusicpub",
+      "area": "Itaewon",
+      "city": "Seoul",
+      "lineup": [
+        "ISAAC & THE GLEANERS"
+      ],
+      "lineup_ko": [
+        "이삭과 줍는이들"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Free entry; artists are paid on a deferred basis. Located on 3F in Itaewon.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "petsoundsmusicpub",
+          "url": "https://www.instagram.com/p/DhS-IriJ_7N/",
+          "posted": "2026-12-24T00:40:02+09:00"
+        }
+      ],
+      "id": "8a1bd32cf669",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
+    },
+    {
+      "date": "2026-12-25",
       "doors": "19:00",
       "start": "20:00",
       "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
@@ -698,11 +671,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
           "posted": "2026-12-22T19:35:27+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
+          "posted": "2026-12-23T13:58:11+09:00"
         }
       ],
       "id": "13ec849ec0cf",
       "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-25",
@@ -779,6 +757,42 @@
       "id": "175057149693",
       "first_seen": "2026-11-25T06:54:24+09:00",
       "updated": "2026-11-25T06:54:24+09:00"
+    },
+    {
+      "date": "2026-12-26",
+      "doors": null,
+      "start": "17:00",
+      "title": "HERE TO STAY VOL.3",
+      "title_ko": "로큰롤라디오 단독 콘서트 'HERE TO STAY' vol.3",
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Rock'n'Roll Radio"
+      ],
+      "lineup_ko": [
+        "로큰롤라디오"
+      ],
+      "price": "Adv ₩40k / Door ₩45k",
+      "ticket_url": null,
+      "genres": [
+        "rock",
+        "punk"
+      ],
+      "notes": "Book via Google form link in @rnrr_official bio and pay by bank transfer; presale ends midnight 25 Dec. Door pay cash/transfer.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhSE3exxqoD/",
+          "posted": "2026-12-23T16:23:32+09:00"
+        }
+      ],
+      "id": "bb29e4cd5348",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-26",
@@ -983,11 +997,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
           "posted": "2026-12-22T19:35:27+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
+          "posted": "2026-12-23T13:58:11+09:00"
         }
       ],
       "id": "c0efd3e75527",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-26",
@@ -1211,7 +1230,9 @@
         "Wetter",
         "Kang Byeong-yeok (DJ)",
         "Choi Won-bin (DJ)",
-        "Natsidae and Gombangdae"
+        "Natsidae and Gombangdae",
+        "Natsitdae wa Gombangdae",
+        "Weoteo"
       ],
       "lineup_ko": [
         "낚싯대와 곰방대 with 김나언",
@@ -1238,11 +1259,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
           "posted": "2026-12-22T19:35:27+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
+          "posted": "2026-12-23T13:58:11+09:00"
         }
       ],
       "id": "9512da068226",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-27",
@@ -1279,6 +1305,40 @@
       "id": "14398aaf4496",
       "first_seen": "2026-12-03T07:47:03+09:00",
       "updated": "2026-12-03T07:47:03+09:00"
+    },
+    {
+      "date": "2026-12-27",
+      "doors": null,
+      "start": "22:00",
+      "title": "Retro Guilty Pleasures",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "DJ Eddie"
+      ],
+      "lineup_ko": [],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "pop"
+      ],
+      "notes": "No cover. DJ Eddie plays all night: 80s/90s hits, Y2K pop and 2000s-2010s throwbacks.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhR-P-4R7al/",
+          "posted": "2026-12-23T15:23:28+09:00"
+        }
+      ],
+      "id": "a4701c97aadc",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2026-12-29",
@@ -1579,11 +1639,51 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
           "posted": "2026-12-22T19:35:27+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
+          "posted": "2026-12-23T13:58:11+09:00"
         }
       ],
       "id": "99d24e87d1ab",
       "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
+    },
+    {
+      "date": "2026-12-31",
+      "doors": null,
+      "start": null,
+      "title": "1969 Countdown Party",
+      "title_ko": "1969 카운트다운 파티",
+      "venue": "Channel 1969",
+      "venue_ko": "채널1969",
+      "venue_handle": "channel1969.seoul",
+      "area": "Yeonnam",
+      "city": "Seoul",
+      "lineup": [
+        "1969 ALL STARS"
+      ],
+      "lineup_ko": [
+        "1969 올스타즈"
+      ],
+      "price": null,
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "New Year's Eve countdown party; full details not yet posted.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/reel/DhSaophPTq5/",
+          "posted": "2026-12-23T20:01:45+09:00"
+        }
+      ],
+      "id": "ccfca0b7199c",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2027-01-02",
@@ -1705,6 +1805,43 @@
       "id": "3868493d687b",
       "first_seen": "2026-12-12T07:02:28+09:00",
       "updated": "2026-12-12T07:02:28+09:00"
+    },
+    {
+      "date": "2027-01-06",
+      "doors": null,
+      "start": "20:00",
+      "title": "Randy Ingram Trio",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Randy Ingram",
+        "Sean Pentland",
+        "JK Kim"
+      ],
+      "lineup_ko": [
+        "김종국"
+      ],
+      "price": "₩35,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text or WhatsApp and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhShwe7Sb_A/",
+          "posted": "2026-12-23T20:32:04+09:00"
+        }
+      ],
+      "id": "d6e075541e6a",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2027-01-08",
@@ -1831,6 +1968,41 @@
       "updated": "2026-12-21T09:18:30+09:00"
     },
     {
+      "date": "2027-01-09",
+      "doors": "19:00",
+      "start": "20:00",
+      "title": "MRN Groove | Jacqui & CIFIKA LIVE",
+      "title_ko": null,
+      "venue": "Morene Sukha",
+      "venue_ko": "모래내 극락",
+      "venue_handle": "morene__sukha",
+      "area": "West Seoul",
+      "city": "Seoul",
+      "lineup": [
+        "Jacqui",
+        "CIFIKA"
+      ],
+      "lineup_ko": [
+        "재키",
+        "시피카"
+      ],
+      "price": "Adv ₩30,000 / Door ₩35,000",
+      "ticket_url": null,
+      "genres": [],
+      "notes": "Tickets open 28 Dec 8PM via Linktree in profile. Standing, first come. No door sales if sold out. 1 drink required.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhS8wanI46Q/",
+          "posted": "2026-12-24T00:27:56+09:00"
+        }
+      ],
+      "id": "f07be8b9a367",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
+    },
+    {
       "date": "2027-01-10",
       "doors": "16:45",
       "start": "17:00",
@@ -1910,6 +2082,43 @@
       "id": "7687fcbb0d4e",
       "first_seen": "2026-12-04T07:39:33+09:00",
       "updated": "2026-12-11T07:15:39+09:00"
+    },
+    {
+      "date": "2027-01-10",
+      "doors": "17:00",
+      "start": "18:00",
+      "title": "MRN Groove",
+      "title_ko": "MRN Groove | 스웰시티 & 고고학 LIVE",
+      "venue": "Morene Sukha",
+      "venue_ko": "모래내 극락",
+      "venue_handle": "morene__sukha",
+      "area": "West Seoul",
+      "city": "Seoul",
+      "lineup": [
+        "Swell City",
+        "Gogohak"
+      ],
+      "lineup_ko": [
+        "스웰시티",
+        "고고학"
+      ],
+      "price": "₩44,000",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "Tickets open 28 Dec 8PM via Linktree on profile. Standing, first come. No door sales if sold out. One drink required.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhS8l3Ro8gl/",
+          "posted": "2026-12-24T00:26:29+09:00"
+        }
+      ],
+      "id": "3cfcedc22bc5",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2027-01-10",
@@ -2184,11 +2393,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/Dg_lm83oHcf/",
           "posted": "2026-12-16T12:00:08+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/DhRnSrHiqqG/",
+          "posted": "2026-12-23T12:01:29+09:00"
         }
       ],
       "id": "218679e5d157",
       "first_seen": "2026-12-17T10:44:49+09:00",
-      "updated": "2026-12-17T10:44:49+09:00"
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2027-01-29",
@@ -2269,6 +2483,41 @@
       "id": "4d0f55ae903b",
       "first_seen": "2026-12-23T10:10:28+09:00",
       "updated": "2026-12-23T10:10:28+09:00"
+    },
+    {
+      "date": "2027-01-31",
+      "doors": null,
+      "start": "18:00",
+      "title": "ANARKI: Rolling 32nd Anniversary Concert",
+      "title_ko": "아나키 컬쳐 단독 콘서트 'ANARKI' : 롤링 32주년 기념공연",
+      "venue": "Rolling Hall",
+      "venue_ko": "롤링홀",
+      "venue_handle": "rollinghall",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Anarki Culture"
+      ],
+      "lineup_ko": [
+        "아나키 컬쳐"
+      ],
+      "price": "₩55,000",
+      "ticket_url": "ticket.melon.com",
+      "genres": [
+        "rock"
+      ],
+      "notes": "Book via Melon Ticket; sales open 30 Dec 2026 at 20:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhRnK4ioEIT/",
+          "posted": "2026-12-23T12:00:06+09:00"
+        }
+      ],
+      "id": "7bf46190a148",
+      "first_seen": "2026-12-24T10:16:12+09:00",
+      "updated": "2026-12-24T10:16:12+09:00"
     },
     {
       "date": "2027-02-06",

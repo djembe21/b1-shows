@@ -1,79 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "19:00",
-    "title": "Christmas Jazz Singer Special",
-    "title_ko": "크리스마스 재즈싱어 특집",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Hanjuyoung Collective",
-      "Rachel Monde"
-    ],
-    "lineup_ko": [
-      "한주영 COLLECTIVE"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DhNfjjGk_uq/",
-        "posted": "2026-12-21T21:36:34+09:00"
-      }
-    ],
-    "id": "27041ea29544",
-    "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-22T11:36:39+09:00"
-  },
-  {
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "19:30",
-    "title": "Jazz Jam Day",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Paul Kirby",
-      "Ji Jae-il",
-      "Kim Geon-yeong"
-    ],
-    "lineup_ko": [
-      "지재일",
-      "김건영"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Jam session until 22:00. Reserve by text and bank deposit; outside snacks allowed (₩5,000 per 2 people).",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhNdIs-ySoW/",
-        "posted": "2026-12-21T21:15:28+09:00"
-      }
-    ],
-    "id": "3aaceacbee13",
-    "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-22T11:36:39+09:00"
-  },
-  {
     "date": "2026-12-23",
     "doors": null,
     "start": "19:00",
@@ -200,11 +126,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DhSeHyyNCWf/",
         "posted": "2026-12-23T20:00:16+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/DhVC5ZhPNSj/",
+        "posted": "2026-12-24T20:00:05+09:00"
       }
     ],
     "id": "7fc40fa6f359",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2026-12-24",
@@ -586,8 +517,49 @@
     "updated": "2026-12-22T11:36:39+09:00"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-24",
     "doors": null,
+    "start": null,
+    "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
+    "title_ko": "모래내 극락",
+    "venue": "Wolhajeongin",
+    "venue_ko": "월하정인",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Northfacegawd & Lil Cherry",
+      "GOLDBUUDA & J TONG",
+      "OUIDAEHAN",
+      "Quandol"
+    ],
+    "lineup_ko": [
+      "Northfacegawd & Lil Cherry",
+      "GOLDBUUDA & J TONG",
+      "OUIDAEHAN",
+      "Quandol"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "hip-hop"
+    ],
+    "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
+        "posted": "2026-12-24T14:37:05+09:00"
+      }
+    ],
+    "id": "0b5e0ccc3034",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
+  },
+  {
+    "date": "2026-12-25",
+    "doors": "16:00",
     "start": "17:00",
     "title": "2026 JINHO <JIN-GLE PARTY>",
     "title_ko": "2026 진호 <JIN-GLE PARTY>",
@@ -610,7 +582,7 @@
       "pop"
     ],
     "notes": "Tickets on Melon Ticket; poster says VIP access only.",
-    "confidence": 0.93,
+    "confidence": 0.95,
     "sources": [
       {
         "handle": "rollinghall",
@@ -626,11 +598,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DhSeHyyNCWf/",
         "posted": "2026-12-23T20:00:16+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/DhVC5ZhPNSj/",
+        "posted": "2026-12-24T20:00:05+09:00"
       }
     ],
     "id": "167ad0ac4175",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2026-12-25",
@@ -916,6 +893,45 @@
     "updated": "2026-12-24T10:16:12+09:00"
   },
   {
+    "date": "2026-12-25",
+    "doors": null,
+    "start": null,
+    "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
+    "title_ko": "모래내 극락",
+    "venue": "Wolhajeongin",
+    "venue_ko": "월하정인",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Han Young-ae",
+      "Sad Ojisan Party"
+    ],
+    "lineup_ko": [
+      "한영애",
+      "Sad Ojisan Party"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "blues",
+      "r&b/soul",
+      "dj"
+    ],
+    "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
+        "posted": "2026-12-24T14:37:05+09:00"
+      }
+    ],
+    "id": "b439b13646ca",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
+  },
+  {
     "date": "2026-12-26",
     "doors": null,
     "start": "18:00",
@@ -958,7 +974,7 @@
   },
   {
     "date": "2026-12-26",
-    "doors": null,
+    "doors": "17:30",
     "start": "18:00",
     "title": "Leegodo 1st Album Release Show <People on the Outskirts>",
     "title_ko": "이고도 정규 1집 발매 기념 단독 공연 <외곽의 사람>",
@@ -968,7 +984,8 @@
     "area": "Hongdae",
     "city": "Seoul",
     "lineup": [
-      "Leegodo"
+      "Leegodo",
+      "Ego.do"
     ],
     "lineup_ko": [
       "이고도"
@@ -997,11 +1014,16 @@
         "handle": "ssmadang_live",
         "url": "https://www.instagram.com/reel/DgrNBAGJkCt/",
         "posted": "2026-12-08T14:00:38+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/DhUhtsZEQiZ/",
+        "posted": "2026-12-24T15:10:07+09:00"
       }
     ],
     "id": "6385ee4c72bb",
     "first_seen": "2026-11-26T06:54:47+09:00",
-    "updated": "2026-12-09T06:54:48+09:00"
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2026-12-26",
@@ -1208,6 +1230,44 @@
     "updated": "2026-12-24T10:16:12+09:00"
   },
   {
+    "date": "2026-12-26",
+    "doors": null,
+    "start": null,
+    "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
+    "title_ko": "모래내 극락",
+    "venue": "Wolhajeongin",
+    "venue_ko": "월하정인",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Line 3 Butterfly",
+      "Geungnak Gayo"
+    ],
+    "lineup_ko": [
+      "3호선 버터플라이",
+      "극락가요"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "dj"
+    ],
+    "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
+        "posted": "2026-12-24T14:37:05+09:00"
+      }
+    ],
+    "id": "5064ad24dbac",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
+  },
+  {
     "date": "2026-12-27",
     "doors": null,
     "start": "17:00",
@@ -1249,7 +1309,7 @@
   },
   {
     "date": "2026-12-27",
-    "doors": null,
+    "doors": "17:30",
     "start": "18:00",
     "title": "Oh Ji-eun Year-End Concert: Winter Light",
     "title_ko": "2026 오지은 연말 콘서트 <겨울의 빛>",
@@ -1277,11 +1337,16 @@
         "handle": "ssmadang_live",
         "url": "https://www.instagram.com/p/DgEXUzuD_ww/",
         "posted": "2026-11-23T12:00:06+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/DhU1MPfCGXH/",
+        "posted": "2026-12-24T18:00:18+09:00"
       }
     ],
     "id": "07b0c66afb89",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2026-12-27",
@@ -1496,6 +1561,44 @@
     "id": "a4701c97aadc",
     "first_seen": "2026-12-24T10:16:12+09:00",
     "updated": "2026-12-24T10:16:12+09:00"
+  },
+  {
+    "date": "2026-12-27",
+    "doors": null,
+    "start": null,
+    "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
+    "title_ko": "모래내 극락",
+    "venue": "Wolhajeongin",
+    "venue_ko": "월하정인",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "Natsidae and Gombangdae",
+      "Weter"
+    ],
+    "lineup_ko": [
+      "낚싯대와 곰방대",
+      "웨터"
+    ],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "rock",
+      "folk"
+    ],
+    "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
+        "posted": "2026-12-24T14:37:05+09:00"
+      }
+    ],
+    "id": "307685b8ab51",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2026-12-29",
@@ -1843,6 +1946,42 @@
     "updated": "2026-12-24T10:16:12+09:00"
   },
   {
+    "date": "2026-12-31",
+    "doors": null,
+    "start": null,
+    "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
+    "title_ko": "모래내 극락",
+    "venue": "Wolhajeongin",
+    "venue_ko": "월하정인",
+    "venue_handle": null,
+    "area": null,
+    "city": "Seoul",
+    "lineup": [
+      "CHS",
+      "DJ Jino",
+      "From Midnight Tokyo"
+    ],
+    "lineup_ko": [],
+    "price": null,
+    "ticket_url": null,
+    "genres": [
+      "dj",
+      "electronic"
+    ],
+    "notes": "New Year's Eve finale of the Morae-nae Geungnak series; check the venue's Instagram for tickets.",
+    "confidence": 0.6,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
+        "posted": "2026-12-24T14:37:05+09:00"
+      }
+    ],
+    "id": "8cc0d4941b91",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
+  },
+  {
     "date": "2027-01-02",
     "doors": null,
     "start": "17:00",
@@ -2082,6 +2221,43 @@
     "id": "1531bba96f83",
     "first_seen": "2026-12-12T07:02:28+09:00",
     "updated": "2026-12-12T07:02:28+09:00"
+  },
+  {
+    "date": "2027-01-08",
+    "doors": "19:00",
+    "start": "20:00",
+    "title": "MRN Groove",
+    "title_ko": null,
+    "venue": "Morene Sukha",
+    "venue_ko": "모래내 극락",
+    "venue_handle": "morene__sukha",
+    "area": "West Seoul",
+    "city": "Seoul",
+    "lineup": [
+      "Eddie and the Bricks",
+      "FuturePeerClub"
+    ],
+    "lineup_ko": [
+      "에디 앤 더 브릭스",
+      "퓨처피어클럽"
+    ],
+    "price": "₩33,000",
+    "ticket_url": null,
+    "genres": [
+      "rock"
+    ],
+    "notes": "Tickets open 29 Dec 8PM via Linktree in profile. Standing, first-come entry; no door sales if sold out; 1 drink required.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhU7_R0Ix5y/",
+        "posted": "2026-12-24T18:59:42+09:00"
+      }
+    ],
+    "id": "5cd597449020",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2027-01-09",
@@ -2348,6 +2524,44 @@
     "id": "61cd85ff73b8",
     "first_seen": "2026-12-09T06:54:48+09:00",
     "updated": "2026-12-16T07:09:21+09:00"
+  },
+  {
+    "date": "2027-01-15",
+    "doors": "19:00",
+    "start": "20:00",
+    "title": "MRN Groove | Maggie's Garden & gila LIVE",
+    "title_ko": "MRN Groove",
+    "venue": "Morene Sukha",
+    "venue_ko": "모래내 극락",
+    "venue_handle": "morene__sukha",
+    "area": "West Seoul",
+    "city": "Seoul",
+    "lineup": [
+      "gila",
+      "Maggie's Garden"
+    ],
+    "lineup_ko": [
+      "길라",
+      "매기스 가든"
+    ],
+    "price": "₩40,000",
+    "ticket_url": null,
+    "genres": [
+      "singer-songwriter",
+      "pop"
+    ],
+    "notes": "Standing, first-come entry. Tickets open 29 Dec 8PM via Linktree in profile; no door sales if sold out. One drink required.",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhU8OA6IyBk/",
+        "posted": "2026-12-24T19:01:43+09:00"
+      }
+    ],
+    "id": "1d53285ccb8a",
+    "first_seen": "2026-12-25T10:11:11+09:00",
+    "updated": "2026-12-25T10:11:11+09:00"
   },
   {
     "date": "2027-01-16",

@@ -1,381 +1,7 @@
 {
-  "generated": "2026-12-25T10:11:11.539736+09:00",
-  "count": 58,
+  "generated": "2026-12-26T10:00:06.935586+09:00",
+  "count": 50,
   "events": [
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": "16:00",
-      "title": "Christmas Jazz Singer Special",
-      "title_ko": "크리스마스 재즈싱어 스페셜",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇 HBC",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "Betty Quartet"
-      ],
-      "lineup_ko": [],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reservations open 27 Nov 14:00, by text only to 010-8018-5546 for the 'Christmas Special Set'; no Naver booking.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DgH0LoWzqZV/",
-          "posted": "2026-11-24T20:10:00+09:00"
-        },
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DgOthVDEzGg/",
-          "posted": "2026-11-27T12:26:26+09:00"
-        }
-      ],
-      "id": "86dc2f2c9f42",
-      "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-11-28T06:52:49+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": "16:00",
-      "start": "17:00",
-      "title": "2026 JINHO <JIN-GLE PARTY>",
-      "title_ko": "2026 진호 <JIN-GLE PARTY>",
-      "venue": "Rolling Hall",
-      "venue_ko": "롤링홀",
-      "venue_handle": "rollinghall",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Jinho (PENTAGON)",
-        "Jinho"
-      ],
-      "lineup_ko": [
-        "진호 (펜타곤)",
-        "진호"
-      ],
-      "price": "₩99,000",
-      "ticket_url": "https://url.kr/ayyp1y",
-      "genres": [
-        "pop"
-      ],
-      "notes": "Tickets on Melon Ticket; poster says VIP access only.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/reel/DfQ3b7CjP4L/",
-          "posted": "2026-11-03T12:00:27+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DfD_kMSjx1X/",
-          "posted": "2026-10-29T12:01:06+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DhSeHyyNCWf/",
-          "posted": "2026-12-23T20:00:16+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DhVC5ZhPNSj/",
-          "posted": "2026-12-24T20:00:05+09:00"
-        }
-      ],
-      "id": "167ad0ac4175",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-25T10:11:11+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": "17:00",
-      "start": "18:00",
-      "title": "Christmas Lights",
-      "title_ko": "크리스마스 라이트",
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "FuturePeerClub",
-        "DEFAULT",
-        "sonlmor",
-        "NATASHA",
-        "The Shepherd Bois"
-      ],
-      "lineup_ko": [
-        "퓨처피어클럽",
-        "디폴트",
-        "손을모아",
-        "나타샤",
-        "양치기소년단"
-      ],
-      "price": "₩40,000",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "pop"
-      ],
-      "notes": "Door sales only, no advance booking; first 50 guests get a Christmas gift; minors leave by 22:00. One more act TBA.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DgwNXGJRQzN/",
-          "posted": "2026-12-10T12:39:39+09:00"
-        },
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DhE64p7RQx-/",
-          "posted": "2026-12-18T13:42:16+09:00"
-        }
-      ],
-      "id": "589e526332f5",
-      "first_seen": "2026-12-11T07:15:39+09:00",
-      "updated": "2026-12-19T09:13:05+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": "18:00",
-      "title": "Christmas Jazz Live! – Jazz Singer Carol Special",
-      "title_ko": "크리스마스 재즈싱어 캐롤 특집",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇 HBC",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "Im Ji-min Quartet",
-        "Rose Kim Quartet",
-        "Kim So-gon with Kim Young-jik Quartet"
-      ],
-      "lineup_ko": [
-        "임지민 QUARTET",
-        "김소곤 WITH 김영직 QUARTET"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "jazz",
-        "funk"
-      ],
-      "notes": "Reservation only via Christmas Special Set; text 010-8018-5546. Booking opens 27 Nov 2pm.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DgOthVDEzGg/",
-          "posted": "2026-11-27T12:26:26+09:00"
-        }
-      ],
-      "id": "bf6bfb9c9b15",
-      "first_seen": "2026-11-28T06:52:49+09:00",
-      "updated": "2026-11-28T06:52:49+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": "19:00",
-      "title": "Pet Sounds Indie Live (Christmas Special)",
-      "title_ko": "펫사운즈 인디 라이브",
-      "venue": "Pet Sounds",
-      "venue_ko": "펫사운즈",
-      "venue_handle": "petsoundsmusicpub",
-      "area": "Itaewon",
-      "city": "Seoul",
-      "lineup": [
-        "ISAAC & THE GLEANERS"
-      ],
-      "lineup_ko": [
-        "이삭과 줍는이들"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [],
-      "notes": "Free entry; artists are paid on a deferred basis. Located on 3F in Itaewon.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "petsoundsmusicpub",
-          "url": "https://www.instagram.com/p/DhS-IriJ_7N/",
-          "posted": "2026-12-24T00:40:02+09:00"
-        }
-      ],
-      "id": "8a1bd32cf669",
-      "first_seen": "2026-12-24T10:16:12+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "Han Young Ae",
-        "Sad Ojisan Party"
-      ],
-      "lineup_ko": [
-        "한영애"
-      ],
-      "price": "₩50,000",
-      "ticket_url": null,
-      "genres": [
-        "blues",
-        "r&b/soul",
-        "rock"
-      ],
-      "notes": "Tickets open 27 Nov 8PM via profile Linktree. Unreserved standing, no door sales if sold out. Minors only with guardian; ID check; 1 drink minimum.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgG8t4qo-kq/",
-          "posted": "2026-11-24T12:05:39+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
-          "posted": "2026-12-22T19:35:27+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
-          "posted": "2026-12-23T13:58:11+09:00"
-        }
-      ],
-      "id": "13ec849ec0cf",
-      "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": "20:00",
-      "title": "Tuna Kim's Christmas Special",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Tuna Kim",
-        "Lee Yu-geon",
-        "Bae Min-hyeok",
-        "Shin Myeong-jun"
-      ],
-      "lineup_ko": [
-        "튜나 킴",
-        "이유건",
-        "배민혁",
-        "신명준"
-      ],
-      "price": "₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text or bank deposit; snacks may be brought in (₩5,000 charge per 2 people). Show runs 20:00-22:00.",
-      "confidence": 0.92,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dg37VaBkjFv/",
-          "posted": "2026-12-13T12:36:00+09:00"
-        }
-      ],
-      "id": "a8068fb454ca",
-      "first_seen": "2026-12-14T06:59:31+09:00",
-      "updated": "2026-12-14T06:59:31+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": "21:00",
-      "title": "Sad Ojisan Party",
-      "title_ko": "Sad Ojisan Party",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "YOUNGMOND",
-        "MIKI KIM",
-        "NAUN"
-      ],
-      "lineup_ko": [],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "dj"
-      ],
-      "notes": "Free entry DJ party, part of the Marshall Live from 월하정인 year-end event.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgG8t4qo-kq/",
-          "posted": "2026-11-24T12:05:39+09:00"
-        }
-      ],
-      "id": "175057149693",
-      "first_seen": "2026-11-25T06:54:24+09:00",
-      "updated": "2026-11-25T06:54:24+09:00"
-    },
-    {
-      "date": "2026-12-25",
-      "doors": null,
-      "start": null,
-      "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
-      "title_ko": "모래내 극락",
-      "venue": "Wolhajeongin",
-      "venue_ko": "월하정인",
-      "venue_handle": null,
-      "area": null,
-      "city": "Seoul",
-      "lineup": [
-        "Han Young-ae",
-        "Sad Ojisan Party"
-      ],
-      "lineup_ko": [
-        "한영애",
-        "Sad Ojisan Party"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "blues",
-        "r&b/soul",
-        "dj"
-      ],
-      "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
-      "confidence": 0.6,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
-          "posted": "2026-12-24T14:37:05+09:00"
-        }
-      ],
-      "id": "b439b13646ca",
-      "first_seen": "2026-12-25T10:11:11+09:00",
-      "updated": "2026-12-25T10:11:11+09:00"
-    },
     {
       "date": "2026-12-26",
       "doors": null,
@@ -502,7 +128,7 @@
     },
     {
       "date": "2026-12-26",
-      "doors": null,
+      "doors": "17:20",
       "start": "18:00",
       "title": "Dive Or Die",
       "title_ko": "초록불꽃소년단 연말 단독 콘서트 : Dive Or Die",
@@ -524,7 +150,7 @@
         "rock"
       ],
       "notes": "Tickets open 10 Nov at 8 PM on Melon Ticket.",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "sources": [
         {
           "handle": "rollinghall",
@@ -535,11 +161,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DfQ3icpDRLj/",
           "posted": "2026-11-03T12:01:04+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhXnutyKCfj/",
+          "posted": "2026-12-25T20:00:27+09:00"
         }
       ],
       "id": "01e81369f4b9",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-24T08:35:31+09:00"
+      "updated": "2026-12-26T10:00:06+09:00"
     },
     {
       "date": "2026-12-26",
@@ -626,11 +257,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
           "posted": "2026-12-23T13:58:11+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+          "posted": "2026-12-25T14:50:26+09:00"
         }
       ],
       "id": "c0efd3e75527",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
+      "updated": "2026-12-26T10:00:06+09:00"
     },
     {
       "date": "2026-12-26",
@@ -899,7 +535,8 @@
         "Choi Won-bin (DJ)",
         "Natsidae and Gombangdae",
         "Natsitdae wa Gombangdae",
-        "Weoteo"
+        "Weoteo",
+        "Nakssidae wa Gombangdae"
       ],
       "lineup_ko": [
         "낚싯대와 곰방대 with 김나언",
@@ -931,11 +568,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
           "posted": "2026-12-23T13:58:11+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+          "posted": "2026-12-25T14:50:26+09:00"
         }
       ],
       "id": "9512da068226",
       "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
+      "updated": "2026-12-26T10:00:06+09:00"
     },
     {
       "date": "2026-12-27",
@@ -1349,11 +991,16 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
           "posted": "2026-12-23T13:58:11+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+          "posted": "2026-12-25T14:50:26+09:00"
         }
       ],
       "id": "99d24e87d1ab",
       "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
+      "updated": "2026-12-26T10:00:06+09:00"
     },
     {
       "date": "2026-12-31",
@@ -1546,6 +1193,41 @@
       "id": "3868493d687b",
       "first_seen": "2026-12-12T07:02:28+09:00",
       "updated": "2026-12-12T07:02:28+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
+      "start": "18:00",
+      "title": "Special Jazz Live",
+      "title_ko": "해방촌 서브라이엇 스페셜 재즈 라이브",
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Jeon Jaegon Quartet feat. Kim Oki, Tak Kyungju, Park Sanghyun"
+      ],
+      "lineup_ko": [
+        "전재곤 퀄텟 (FEAT. 김오키, 탁경주, 박상현)"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reservations: 010-7454-4005 (English).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhXs5-kiZAU/",
+          "posted": "2026-12-25T20:45:43+09:00"
+        }
+      ],
+      "id": "2349eab62c8b",
+      "first_seen": "2026-12-26T10:00:06+09:00",
+      "updated": "2026-12-26T10:00:06+09:00"
     },
     {
       "date": "2027-01-06",

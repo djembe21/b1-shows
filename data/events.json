@@ -1,91 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "doors": null,
-    "start": "19:00",
-    "title": "Christmas Jazz Singer Special",
-    "title_ko": "크리스마스 재즈싱어 특집",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "ROMANTICO'온재",
-      "CERULEAN BLUE"
-    ],
-    "lineup_ko": [
-      "ROMANTICO'온재"
-    ],
-    "price": "Free",
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "pop",
-      "world"
-    ],
-    "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
-    "confidence": 0.95,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DhRTz9GE-NY/",
-        "posted": "2026-12-23T09:10:55+09:00"
-      }
-    ],
-    "id": "9f56257ebcf8",
-    "first_seen": "2026-12-23T10:10:28+09:00",
-    "updated": "2026-12-23T10:10:28+09:00"
-  },
-  {
-    "date": "2026-12-23",
-    "doors": null,
-    "start": "20:00",
-    "title": "Damon Brown – Jean Sebastian Simonoviev Quintet",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Damon Brown",
-      "Jean Sebastian Simonoviev",
-      "Im Dalkyun",
-      "Choi Seyul",
-      "Kim Minchan"
-    ],
-    "lineup_ko": [
-      "데이먼 브라운",
-      "장 세바스티안 시모노비에프",
-      "임달균",
-      "최세율",
-      "김민찬"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 per 2 people). Ends 22:00.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhQHDSNymw5/",
-        "posted": "2026-12-22T22:00:12+09:00"
-      },
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhQG6HzyFSm/",
-        "posted": "2026-12-22T21:58:58+09:00"
-      }
-    ],
-    "id": "8a6162981d05",
-    "first_seen": "2026-12-23T10:10:28+09:00",
-    "updated": "2026-12-23T10:10:28+09:00"
-  },
-  {
     "date": "2026-12-24",
     "doors": "19:00",
     "start": "20:00",
@@ -651,11 +565,16 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
         "posted": "2026-12-23T13:58:11+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+        "posted": "2026-12-25T14:50:26+09:00"
       }
     ],
     "id": "13ec849ec0cf",
     "first_seen": "2026-11-25T06:54:24+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-25",
@@ -704,16 +623,28 @@
     "area": "Haebangchon",
     "city": "Seoul",
     "lineup": [
-      "Betty Quartet"
+      "Betty Quartet",
+      "Im Jimin Quartet",
+      "Rose Kim Quartet",
+      "Kim Youngjik Quartet x Yu Haeun",
+      "Kim So-gon with Kim Young-jik Quartet"
     ],
-    "lineup_ko": [],
-    "price": null,
+    "lineup_ko": [
+      "베티 쿼텟",
+      "임지민 쿼텟",
+      "로즈킴 쿼텟",
+      "김영직 쿼텟 x 유하은",
+      "임지민 QUARTET",
+      "김소곤 WITH 김영직 QUARTET"
+    ],
+    "price": "Free",
     "ticket_url": null,
     "genres": [
-      "jazz"
+      "jazz",
+      "funk"
     ],
     "notes": "Reservations open 27 Nov 14:00, by text only to 010-8018-5546 for the 'Christmas Special Set'; no Naver booking.",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "sources": [
       {
         "handle": "subriot_hbc",
@@ -724,50 +655,16 @@
         "handle": "subriot_hbc",
         "url": "https://www.instagram.com/p/DgOthVDEzGg/",
         "posted": "2026-11-27T12:26:26+09:00"
+      },
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DhXttRKI03K/",
+        "posted": "2026-12-25T20:52:38+09:00"
       }
     ],
     "id": "86dc2f2c9f42",
     "first_seen": "2026-11-25T06:54:24+09:00",
-    "updated": "2026-11-28T06:52:49+09:00"
-  },
-  {
-    "date": "2026-12-25",
-    "doors": null,
-    "start": "18:00",
-    "title": "Christmas Jazz Live! – Jazz Singer Carol Special",
-    "title_ko": "크리스마스 재즈싱어 캐롤 특집",
-    "venue": "Subriot",
-    "venue_ko": "서브라이엇 HBC",
-    "venue_handle": "subriot_hbc",
-    "area": "Haebangchon",
-    "city": "Seoul",
-    "lineup": [
-      "Im Ji-min Quartet",
-      "Rose Kim Quartet",
-      "Kim So-gon with Kim Young-jik Quartet"
-    ],
-    "lineup_ko": [
-      "임지민 QUARTET",
-      "김소곤 WITH 김영직 QUARTET"
-    ],
-    "price": null,
-    "ticket_url": null,
-    "genres": [
-      "jazz",
-      "funk"
-    ],
-    "notes": "Reservation only via Christmas Special Set; text 010-8018-5546. Booking opens 27 Nov 2pm.",
-    "confidence": 0.9,
-    "sources": [
-      {
-        "handle": "subriot_hbc",
-        "url": "https://www.instagram.com/p/DgOthVDEzGg/",
-        "posted": "2026-11-27T12:26:26+09:00"
-      }
-    ],
-    "id": "bf6bfb9c9b15",
-    "first_seen": "2026-11-28T06:52:49+09:00",
-    "updated": "2026-11-28T06:52:49+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-25",
@@ -933,7 +830,7 @@
   },
   {
     "date": "2026-12-26",
-    "doors": null,
+    "doors": "17:20",
     "start": "18:00",
     "title": "Dive Or Die",
     "title_ko": "초록불꽃소년단 연말 단독 콘서트 : Dive Or Die",
@@ -955,7 +852,7 @@
       "rock"
     ],
     "notes": "Tickets open 10 Nov at 8 PM on Melon Ticket.",
-    "confidence": 0.93,
+    "confidence": 0.95,
     "sources": [
       {
         "handle": "rollinghall",
@@ -966,11 +863,16 @@
         "handle": "rollinghall",
         "url": "https://www.instagram.com/p/DfQ3icpDRLj/",
         "posted": "2026-11-03T12:01:04+09:00"
+      },
+      {
+        "handle": "rollinghall",
+        "url": "https://www.instagram.com/p/DhXnutyKCfj/",
+        "posted": "2026-12-25T20:00:27+09:00"
       }
     ],
     "id": "01e81369f4b9",
     "first_seen": "2026-11-24T08:35:31+09:00",
-    "updated": "2026-11-24T08:35:31+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-26",
@@ -1187,11 +1089,16 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
         "posted": "2026-12-23T13:58:11+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+        "posted": "2026-12-25T14:50:26+09:00"
       }
     ],
     "id": "c0efd3e75527",
     "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-26",
@@ -1490,7 +1397,8 @@
       "Choi Won-bin (DJ)",
       "Natsidae and Gombangdae",
       "Natsitdae wa Gombangdae",
-      "Weoteo"
+      "Weoteo",
+      "Nakssidae wa Gombangdae"
     ],
     "lineup_ko": [
       "낚싯대와 곰방대 with 김나언",
@@ -1522,11 +1430,16 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
         "posted": "2026-12-23T13:58:11+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+        "posted": "2026-12-25T14:50:26+09:00"
       }
     ],
     "id": "9512da068226",
     "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-27",
@@ -1811,11 +1724,16 @@
         "handle": "morene__sukha",
         "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
         "posted": "2026-12-23T13:58:11+09:00"
+      },
+      {
+        "handle": "morene__sukha",
+        "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
+        "posted": "2026-12-25T14:50:26+09:00"
       }
     ],
     "id": "99d24e87d1ab",
     "first_seen": "2026-11-26T06:54:47+09:00",
-    "updated": "2026-12-24T10:16:12+09:00"
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2026-12-31",
@@ -2101,6 +2019,41 @@
     "id": "3b0163621775",
     "first_seen": "2026-12-15T06:58:57+09:00",
     "updated": "2026-12-15T06:58:57+09:00"
+  },
+  {
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "18:00",
+    "title": "Special Jazz Live",
+    "title_ko": "해방촌 서브라이엇 스페셜 재즈 라이브",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Jeon Jaegon Quartet feat. Kim Oki, Tak Kyungju, Park Sanghyun"
+    ],
+    "lineup_ko": [
+      "전재곤 퀄텟 (FEAT. 김오키, 탁경주, 박상현)"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Free entry, pay after the show. Reservations: 010-7454-4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DhXs5-kiZAU/",
+        "posted": "2026-12-25T20:45:43+09:00"
+      }
+    ],
+    "id": "2349eab62c8b",
+    "first_seen": "2026-12-26T10:00:06+09:00",
+    "updated": "2026-12-26T10:00:06+09:00"
   },
   {
     "date": "2027-01-06",

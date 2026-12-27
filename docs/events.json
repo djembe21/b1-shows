@@ -1,352 +1,42 @@
 {
-  "generated": "2026-12-26T10:00:06.935586+09:00",
-  "count": 50,
+  "generated": "2026-12-27T09:28:39.535783+09:00",
+  "count": 46,
   "events": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "doors": null,
-      "start": "17:00",
-      "title": "HERE TO STAY VOL.3",
-      "title_ko": "로큰롤라디오 단독 콘서트 'HERE TO STAY' vol.3",
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
+      "start": "16:00",
+      "title": "Bulgasari (December)",
+      "title_ko": "12월 불가사리",
+      "venue": "Yogiga",
+      "venue_ko": "요기가",
+      "venue_handle": "yogigahanjoo",
       "area": "Hongdae",
       "city": "Seoul",
       "lineup": [
-        "Rock'n'Roll Radio"
+        "Bulgasari"
       ],
       "lineup_ko": [
-        "로큰롤라디오"
+        "불가사리"
       ],
-      "price": "Adv ₩40k / Door ₩45k",
+      "price": "Free (donation)",
       "ticket_url": null,
       "genres": [
-        "rock",
-        "punk"
+        "experimental",
+        "noise"
       ],
-      "notes": "Book via Google form link in @rnrr_official bio and pay by bank transfer; presale ends midnight 25 Dec. Door pay cash/transfer.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DhSE3exxqoD/",
-          "posted": "2026-12-23T16:23:32+09:00"
-        }
-      ],
-      "id": "bb29e4cd5348",
-      "first_seen": "2026-12-24T10:16:12+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": null,
-      "start": "17:00",
-      "title": "Kiss & Ride : Give & Groove 2026",
-      "title_ko": "키스앤라이드 : Give & Groove 2026",
-      "venue": "Hyundai Card Understage",
-      "venue_ko": "현대카드 언더스테이지",
-      "venue_handle": "understage",
-      "area": "Itaewon",
-      "city": "Seoul",
-      "lineup": [
-        "Kiss & Ride"
-      ],
-      "lineup_ko": [
-        "키스앤라이드"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "r&b/soul"
-      ],
-      "notes": "Year-end charity party featuring the Korean R&B scene. Tickets via NOL.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "hyundaicard_dive",
-          "url": "https://www.instagram.com/p/Dgb-xEaoWyW/",
-          "posted": "2026-12-02T16:07:16+09:00"
-        }
-      ],
-      "id": "cd256187bf6d",
-      "first_seen": "2026-12-03T07:47:03+09:00",
-      "updated": "2026-12-03T07:47:03+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": "17:30",
-      "start": "18:00",
-      "title": "Leegodo 1st Album Release Show <People on the Outskirts>",
-      "title_ko": "이고도 정규 1집 발매 기념 단독 공연 <외곽의 사람>",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Leegodo",
-        "Ego.do"
-      ],
-      "lineup_ko": [
-        "이고도"
-      ],
-      "price": "₩55,000",
-      "ticket_url": null,
-      "genres": [
-        "singer-songwriter",
-        "folk",
-        "rock"
-      ],
-      "notes": "Reserved seating. Tickets open 30 Nov 6PM exclusively on Melon Ticket.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DgJg6hEiZyl/",
-          "posted": "2026-11-25T12:00:06+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/reel/DgW9R88vZIC/",
-          "posted": "2026-11-30T17:18:19+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/reel/DgrNBAGJkCt/",
-          "posted": "2026-12-08T14:00:38+09:00"
-        },
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DhUhtsZEQiZ/",
-          "posted": "2026-12-24T15:10:07+09:00"
-        }
-      ],
-      "id": "6385ee4c72bb",
-      "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-25T10:11:11+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": "17:20",
-      "start": "18:00",
-      "title": "Dive Or Die",
-      "title_ko": "초록불꽃소년단 연말 단독 콘서트 : Dive Or Die",
-      "venue": "Rolling Hall",
-      "venue_ko": "롤링홀",
-      "venue_handle": "rollinghall",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Green Flame Boys",
-        "Green Flame Boys (Chorok Bulkkot Sonyeondan)"
-      ],
-      "lineup_ko": [
-        "초록불꽃소년단"
-      ],
-      "price": "Adv ₩55k / Door ₩66k",
-      "ticket_url": "https://buly.kr/7FUTWlW",
-      "genres": [
-        "rock"
-      ],
-      "notes": "Tickets open 10 Nov at 8 PM on Melon Ticket.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/reel/Dfi5AIfCF2r/",
-          "posted": "2026-11-10T12:00:20+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DfQ3icpDRLj/",
-          "posted": "2026-11-03T12:01:04+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DhXnutyKCfj/",
-          "posted": "2026-12-25T20:00:27+09:00"
-        }
-      ],
-      "id": "01e81369f4b9",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-26T10:00:06+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": null,
-      "start": "19:00",
-      "title": "Double Bill Jazz Night",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Kim Yeonsong Jazz Violin Quintet",
-        "La Petite France Quartet"
-      ],
-      "lineup_ko": [
-        "김연송 Jazz Violin Quintet",
-        "La Petite France Quartet"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Kim Yeonsong plays at 7PM, La Petite France Quartet at 9PM. Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhFzkycki4M/",
-          "posted": "2026-12-18T21:57:34+09:00"
-        }
-      ],
-      "id": "035726ce8ee2",
-      "first_seen": "2026-12-19T09:13:05+09:00",
-      "updated": "2026-12-19T09:13:05+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": "19:00",
-      "start": "20:00",
-      "title": "Marshall Live from Moonlit Lovers (월하정인)",
-      "title_ko": "월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "3rd Line Butterfly",
-        "KIMGUNHO",
-        "Notiks",
-        "Line 3 Butterfly",
-        "Geungnak Gayo"
-      ],
-      "lineup_ko": [
-        "3호선 버터플라이",
-        "김건호",
-        "Notiks",
-        "극락가요"
-      ],
-      "price": "Adv ₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "psych",
-        "rock",
-        "dj"
-      ],
-      "notes": "Tickets open 22 Dec 8PM via Linktree; no door sales if sold out. DJ party (21:20) is free entry. Minors need a guardian; ID check.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhMeH5-o15O/",
-          "posted": "2026-12-21T12:04:49+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
-          "posted": "2026-12-22T19:35:27+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
-          "posted": "2026-12-23T13:58:11+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
-          "posted": "2026-12-25T14:50:26+09:00"
-        }
-      ],
-      "id": "c0efd3e75527",
-      "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-26T10:00:06+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": null,
-      "start": "21:00",
-      "title": "Rock Party",
-      "title_ko": "락파티",
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Jay",
-        "Felix",
-        "Eddie",
-        "DJ Eddie"
-      ],
-      "lineup_ko": [],
-      "price": "₩5,000 cover",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "rock"
-      ],
-      "notes": "100% rock DJ sets. Wear a rock band T-shirt for one free Rock N Roll cocktail.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/reel/DhKuih8RVLF/",
-          "posted": "2026-12-20T19:53:11+09:00"
-        },
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DhPWZr6kSd0/",
-          "posted": "2026-12-22T14:55:03+09:00"
-        }
-      ],
-      "id": "8c7145e46041",
-      "first_seen": "2026-12-21T09:18:30+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
-    },
-    {
-      "date": "2026-12-26",
-      "doors": null,
-      "start": null,
-      "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
-      "title_ko": "모래내 극락",
-      "venue": "Wolhajeongin",
-      "venue_ko": "월하정인",
-      "venue_handle": null,
-      "area": null,
-      "city": "Seoul",
-      "lineup": [
-        "Line 3 Butterfly",
-        "Geungnak Gayo"
-      ],
-      "lineup_ko": [
-        "3호선 버터플라이",
-        "극락가요"
-      ],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "dj"
-      ],
-      "notes": "Part of the Morae-nae Geungnak year-end series; check the venue's Instagram for tickets.",
+      "notes": "Monthly open experimental and impromptu sound/art session, every last Sunday. Free entry, voluntary donation; tea and snacks provided.",
       "confidence": 0.6,
       "sources": [
         {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
-          "posted": "2026-12-24T14:37:05+09:00"
+          "handle": "yogigahanjoo",
+          "url": "https://www.instagram.com/p/DhZO5Yij4ky/",
+          "posted": "2026-12-26T11:01:53+09:00"
         }
       ],
-      "id": "5064ad24dbac",
-      "first_seen": "2026-12-25T10:11:11+09:00",
-      "updated": "2026-12-25T10:11:11+09:00"
+      "id": "30cb37a7c9e4",
+      "first_seen": "2026-12-27T09:28:39+09:00",
+      "updated": "2026-12-27T09:28:39+09:00"
     },
     {
       "date": "2026-12-27",
@@ -394,7 +84,7 @@
     },
     {
       "date": "2026-12-27",
-      "doors": null,
+      "doors": "16:30",
       "start": "17:00",
       "title": "Lee Byung-chan Year-End Solo Concert: Rollinghall Stage",
       "title_ko": "이병찬 연말 단독 콘서트 : Rollinghall Stage",
@@ -412,7 +102,8 @@
       "price": "₩110,000",
       "ticket_url": "ticket.melon.com",
       "genres": [
-        "pop"
+        "pop",
+        "singer-songwriter"
       ],
       "notes": "Tickets via Melon Ticket; booking opens 26 Nov at 20:00.",
       "confidence": 0.95,
@@ -426,11 +117,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/reel/DgMGZ21kQ8y/",
           "posted": "2026-11-26T12:06:27+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhaMgw6lMaP/",
+          "posted": "2026-12-26T20:00:18+09:00"
         }
       ],
       "id": "ec4fd4db620a",
       "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-11-27T06:51:34+09:00"
+      "updated": "2026-12-27T09:28:39+09:00"
     },
     {
       "date": "2026-12-27",
@@ -614,6 +310,81 @@
       "id": "14398aaf4496",
       "first_seen": "2026-12-03T07:47:03+09:00",
       "updated": "2026-12-03T07:47:03+09:00"
+    },
+    {
+      "date": "2026-12-27",
+      "doors": null,
+      "start": "19:00",
+      "title": "Jazz Live Show",
+      "title_ko": null,
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Seoraegyulreoseu (Seorae-gyullers)",
+        "Kyro Trio with Ellie Pyo"
+      ],
+      "lineup_ko": [
+        "서래귤러스"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reservations: 010 7454 4005 (English).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhacRyco7V_/",
+          "posted": "2026-12-26T22:18:03+09:00"
+        }
+      ],
+      "id": "be1c32f22deb",
+      "first_seen": "2026-12-27T09:28:39+09:00",
+      "updated": "2026-12-27T09:28:39+09:00"
+    },
+    {
+      "date": "2026-12-27",
+      "doors": null,
+      "start": "20:00",
+      "title": "Jeong Sukin Trio",
+      "title_ko": "정숙인 Trio",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Jeong Sukin (piano)",
+        "Lee Jaehyeon (bass)",
+        "Choi Muhyeon (drums)"
+      ],
+      "lineup_ko": [
+        "정숙인",
+        "이재헌",
+        "최무헌"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 per 2 people).",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhaZNLRSQfU/",
+          "posted": "2026-12-26T21:51:15+09:00"
+        }
+      ],
+      "id": "3148bc625915",
+      "first_seen": "2026-12-27T09:28:39+09:00",
+      "updated": "2026-12-27T09:28:39+09:00"
     },
     {
       "date": "2026-12-27",
@@ -1774,6 +1545,45 @@
       "id": "d4ff16ae42ba",
       "first_seen": "2026-12-22T11:36:39+09:00",
       "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2027-01-17",
+      "doors": "18:20",
+      "start": "19:00",
+      "title": "Three-Person Joint Birthday Party",
+      "title_ko": "삼인합동생일회",
+      "venue": "Senggi Studio",
+      "venue_ko": "생기스튜디오",
+      "venue_handle": "senggistudio",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Kikuhashi",
+        "Kim Su",
+        "Damdamgugu"
+      ],
+      "lineup_ko": [
+        "기쿠하시",
+        "김수",
+        "담담구구"
+      ],
+      "price": "Adv ₩35k / Door ₩40k",
+      "ticket_url": null,
+      "genres": [
+        "singer-songwriter"
+      ],
+      "notes": "Dress code white. Free white mulled wine with ticket. Unreserved seating, no parking. Booking link on Linktree.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "handle": "senggistudio",
+          "url": "https://www.instagram.com/p/DhZ-OuJjzAE/",
+          "posted": "2026-12-26T17:55:29+09:00"
+        }
+      ],
+      "id": "4dec6ab36d7d",
+      "first_seen": "2026-12-27T09:28:39+09:00",
+      "updated": "2026-12-27T09:28:39+09:00"
     },
     {
       "date": "2027-01-22",

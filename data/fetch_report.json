@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-26T10:00:06+09:00",
+  "run": "2026-12-27T09:28:39+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
@@ -32,20 +32,20 @@
     "clubsteelface": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
+      "new": 0,
       "events": 0
     },
     "senggistudio": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "club_sharp": {
       "status": "ok",
@@ -74,19 +74,19 @@
     "spinandgrind": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 1,
       "events": 0
     },
     "morene__sukha": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 4
+      "new": 0,
+      "events": 0
     },
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 2,
       "events": 0
     },
     "subriot_hbc": {
@@ -120,8 +120,8 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 4,
+      "events": 2
     },
     "bandbyebyebadman": {
       "status": "ok",
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 7,
-  "added": 1,
-  "merged": 9,
+  "posts_checked": 12,
+  "added": 7,
+  "merged": 3,
   "errors": 3
 }

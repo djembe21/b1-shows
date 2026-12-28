@@ -1,11 +1,11 @@
 {
-  "run": "2026-12-27T09:28:39+09:00",
+  "run": "2026-12-28T09:49:51+09:00",
   "accounts": {
     "hongdaeff": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 3,
+      "events": 2
     },
     "strangefruitseoul": {
       "status": "error",
@@ -14,14 +14,14 @@
     "rollinghall": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "channel1969.seoul": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
-      "events": 0
+      "new": 1,
+      "events": 1
     },
     "ssmadang_live": {
       "status": "ok",
@@ -38,14 +38,14 @@
     "senggistudio": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "yogigahanjoo": {
       "status": "ok",
       "posts": 12,
-      "new": 1,
-      "events": 1
+      "new": 0,
+      "events": 0
     },
     "club_sharp": {
       "status": "ok",
@@ -68,7 +68,7 @@
     "1nfntclb": {
       "status": "ok",
       "posts": 12,
-      "new": 0,
+      "new": 1,
       "events": 0
     },
     "spinandgrind": {
@@ -86,14 +86,14 @@
     "petsoundsmusicpub": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
+      "new": 0,
       "events": 0
     },
     "subriot_hbc": {
       "status": "ok",
       "posts": 12,
-      "new": 2,
-      "events": 5
+      "new": 0,
+      "events": 0
     },
     "skunk_itaewon": {
       "status": "ok",
@@ -120,7 +120,7 @@
     "sounddog_jazz": {
       "status": "ok",
       "posts": 12,
-      "new": 4,
+      "new": 3,
       "events": 2
     },
     "bandbyebyebadman": {
@@ -152,8 +152,8 @@
       "error": "110/2207013: Invalid user id"
     }
   },
-  "posts_checked": 12,
-  "added": 7,
-  "merged": 3,
+  "posts_checked": 9,
+  "added": 4,
+  "merged": 1,
   "errors": 3
 }

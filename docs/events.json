@@ -1,48 +1,7 @@
 {
-  "generated": "2026-12-28T09:49:51.145521+09:00",
-  "count": 39,
+  "generated": "2026-12-29T12:32:42.871402+09:00",
+  "count": 44,
   "events": [
-    {
-      "date": "2026-12-28",
-      "doors": null,
-      "start": "20:00",
-      "title": "Yan Kim Quartet",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Yan Kim",
-        "Yoo Jaehun",
-        "Daniel Song",
-        "Song Hayeon"
-      ],
-      "lineup_ko": [
-        "얀킴",
-        "유재훈",
-        "송다니엘",
-        "송하연"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer; outside snacks allowed (₩5,000 per 2 people).",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/Dhc6SBLyRpr/",
-          "posted": "2026-12-27T21:18:46+09:00"
-        }
-      ],
-      "id": "efb0292b5ae3",
-      "first_seen": "2026-12-28T09:49:51+09:00",
-      "updated": "2026-12-28T09:49:51+09:00"
-    },
     {
       "date": "2026-12-29",
       "doors": null,
@@ -75,6 +34,45 @@
       "id": "386cb88f52b0",
       "first_seen": "2026-12-22T11:36:39+09:00",
       "updated": "2026-12-22T11:36:39+09:00"
+    },
+    {
+      "date": "2026-12-29",
+      "doors": null,
+      "start": "19:30",
+      "title": "Jazz Jam Day",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Paul Kirby",
+        "Lee Dong-min",
+        "Lee Seong-gu"
+      ],
+      "lineup_ko": [
+        "Paul Kirby",
+        "이동민",
+        "이성구"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhfsORCSA45/",
+          "posted": "2026-12-28T23:13:38+09:00"
+        }
+      ],
+      "id": "13b24eee6c27",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
     },
     {
       "date": "2026-12-30",
@@ -453,6 +451,42 @@
       "date": "2026-12-31",
       "doors": null,
       "start": null,
+      "title": "Marshall Live from Wolhajeongin – New Year's Eve finale",
+      "title_ko": "Marshall Live from 월하정인",
+      "venue": "Moraenae Geungnak",
+      "venue_ko": "모래내 극락",
+      "venue_handle": null,
+      "area": null,
+      "city": "Seoul",
+      "lineup": [
+        "CHS",
+        "DJ Jino",
+        "From Midnight Tokyo"
+      ],
+      "lineup_ko": [],
+      "price": null,
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "electronic"
+      ],
+      "notes": "Final night of the Dec 4–31 winter series; runs past midnight into 2027. Check the venue's Instagram for tickets and times.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/reel/DhfL4sbTHC5/",
+          "posted": "2026-12-28T18:31:46+09:00"
+        }
+      ],
+      "id": "ff0414823b66",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
+    },
+    {
+      "date": "2026-12-31",
+      "doors": null,
+      "start": null,
       "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
       "title_ko": "모래내 극락",
       "venue": "Wolhajeongin",
@@ -566,6 +600,41 @@
       "id": "3b0163621775",
       "first_seen": "2026-12-15T06:58:57+09:00",
       "updated": "2026-12-15T06:58:57+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
+      "start": "17:00",
+      "title": "Departure",
+      "title_ko": "Departure",
+      "venue": "Kumsarock",
+      "venue_ko": null,
+      "venue_handle": null,
+      "area": null,
+      "city": "Busan",
+      "lineup": [
+        "Hathaway"
+      ],
+      "lineup_ko": [
+        "해서웨이"
+      ],
+      "price": null,
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "Busan date shown on the poster; the caption covers only the Seoul show, so check the booking details.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/Dhes4txAa73/",
+          "posted": "2026-12-28T14:00:09+09:00"
+        }
+      ],
+      "id": "3807c2bd6ac2",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
     },
     {
       "date": "2027-01-02",
@@ -731,6 +800,50 @@
       "updated": "2026-12-26T10:00:06+09:00"
     },
     {
+      "date": "2027-01-03",
+      "doors": null,
+      "start": "16:00",
+      "title": "SIDE BY SIDE Vol.2 DJ B2B RACE",
+      "title_ko": null,
+      "venue": "1nfinity Club",
+      "venue_ko": null,
+      "venue_handle": "1nfntclb",
+      "area": "Sinchon",
+      "city": "Seoul",
+      "lineup": [
+        "Yain x DJ EMERL",
+        "RNHN x kuromori",
+        "Geist x Hackam",
+        "Shima x Dung2",
+        "A000 x MYONG",
+        "Robloxz_boii x Saya-Minus",
+        "Virtual Gorani x onedirtyape",
+        "GyuHwani x Uncle Tomo",
+        "mitoring x αΩ from 나비춤 (navitɕʰuːm)",
+        "Juyo x M3SUKI",
+        "DECO*74 x gonau"
+      ],
+      "lineup_ko": [],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "dj",
+        "electronic"
+      ],
+      "notes": "Free entry; DJ B2B sets run 16:30-22:00, one pair every 30 minutes.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "1nfntclb",
+          "url": "https://www.instagram.com/p/DhfXRIOpxQa/",
+          "posted": "2026-12-28T20:10:31+09:00"
+        }
+      ],
+      "id": "a82d0223b1fd",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
+    },
+    {
       "date": "2027-01-06",
       "doors": null,
       "start": "20:00",
@@ -809,6 +922,41 @@
       "id": "1531bba96f83",
       "first_seen": "2026-12-12T07:02:28+09:00",
       "updated": "2026-12-12T07:02:28+09:00"
+    },
+    {
+      "date": "2027-01-08",
+      "doors": null,
+      "start": "20:00",
+      "title": "Departure",
+      "title_ko": "Departure",
+      "venue": "KT&G Sangsangmadang Live Hall",
+      "venue_ko": "KT&G 상상마당 라이브홀",
+      "venue_handle": "ssmadang_live",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Hathaway"
+      ],
+      "lineup_ko": [
+        "해서웨이"
+      ],
+      "price": "₩55,000",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "Book via Melon Ticket. Caption says 2026 but the poster and weekday show 2027.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/Dhes4txAa73/",
+          "posted": "2026-12-28T14:00:09+09:00"
+        }
+      ],
+      "id": "90052c7a329e",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
     },
     {
       "date": "2027-01-08",
@@ -1112,6 +1260,49 @@
       "id": "d2d49faa2b4b",
       "first_seen": "2026-12-17T10:44:49+09:00",
       "updated": "2026-12-17T10:44:49+09:00"
+    },
+    {
+      "date": "2027-01-15",
+      "doors": null,
+      "start": "18:30",
+      "title": "THIS LOVE",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Tuna Fish Sauce",
+        "UINONE",
+        "VO1D",
+        "Zeokranun",
+        "FuturePeerClub"
+      ],
+      "lineup_ko": [
+        "튜나피시소스",
+        "유인원",
+        "보이드",
+        "적란운",
+        "퓨처피어클럽"
+      ],
+      "price": "₩35,000 (door only)",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "No advance booking; tickets sold at the door only, from 1 hour before start. Minors must leave by 22:00.",
+      "confidence": 0.93,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhfSDSosMOv/",
+          "posted": "2026-12-28T19:24:57+09:00"
+        }
+      ],
+      "id": "52bb60d88f42",
+      "first_seen": "2026-12-29T12:32:42+09:00",
+      "updated": "2026-12-29T12:32:42+09:00"
     },
     {
       "date": "2027-01-15",
@@ -1516,11 +1707,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/p/DhPCYdZlDPN/",
           "posted": "2026-12-22T12:00:08+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/reel/DhhD98MlAuU/",
+          "posted": "2026-12-29T12:00:36+09:00"
         }
       ],
       "id": "4d0f55ae903b",
       "first_seen": "2026-12-23T10:10:28+09:00",
-      "updated": "2026-12-23T10:10:28+09:00"
+      "updated": "2026-12-29T12:32:42+09:00"
     },
     {
       "date": "2027-01-31",

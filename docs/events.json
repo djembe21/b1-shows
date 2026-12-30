@@ -1,79 +1,7 @@
 {
-  "generated": "2026-12-29T12:32:42.871402+09:00",
-  "count": 44,
+  "generated": "2026-12-30T10:49:03.150406+09:00",
+  "count": 43,
   "events": [
-    {
-      "date": "2026-12-29",
-      "doors": null,
-      "start": "19:00",
-      "title": "Again, Once More (세화 歲華)",
-      "title_ko": "세화 그리고, 다시",
-      "venue": "KT&G Sangsangmadang Live Hall",
-      "venue_ko": "KT&G 상상마당 라이브홀",
-      "venue_handle": "ssmadang_live",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Sehwa"
-      ],
-      "lineup_ko": [
-        "세화"
-      ],
-      "price": "Adv ₩12,000 / Door ₩14,000",
-      "ticket_url": "https://forms.gle/zvHmSCt6hH1nuAc58",
-      "genres": [],
-      "notes": "Rental show. Book advance tickets via Google Form; door tickets are available on the day.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "ssmadang_live",
-          "url": "https://www.instagram.com/p/DhMdmJ_nO-N/",
-          "posted": "2026-12-21T12:00:13+09:00"
-        }
-      ],
-      "id": "386cb88f52b0",
-      "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-22T11:36:39+09:00"
-    },
-    {
-      "date": "2026-12-29",
-      "doors": null,
-      "start": "19:30",
-      "title": "Jazz Jam Day",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Paul Kirby",
-        "Lee Dong-min",
-        "Lee Seong-gu"
-      ],
-      "lineup_ko": [
-        "Paul Kirby",
-        "이동민",
-        "이성구"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhfsORCSA45/",
-          "posted": "2026-12-28T23:13:38+09:00"
-        }
-      ],
-      "id": "13b24eee6c27",
-      "first_seen": "2026-12-29T12:32:42+09:00",
-      "updated": "2026-12-29T12:32:42+09:00"
-    },
     {
       "date": "2026-12-30",
       "doors": null,
@@ -113,6 +41,42 @@
     {
       "date": "2026-12-30",
       "doors": null,
+      "start": "19:00",
+      "title": "Jazz Live Show",
+      "title_ko": "재즈 라이브",
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Lee Pyeong Trio",
+        "Damon Brown Band"
+      ],
+      "lineup_ko": [
+        "이평 TRIO"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reservations: 010-7454-4005 (English); seats assigned in booking order.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhiQ_yyI3jo/",
+          "posted": "2026-12-29T23:13:24+09:00"
+        }
+      ],
+      "id": "3e506edfe51d",
+      "first_seen": "2026-12-30T10:49:03+09:00",
+      "updated": "2026-12-30T10:49:03+09:00"
+    },
+    {
+      "date": "2026-12-30",
+      "doors": null,
       "start": "20:00",
       "title": "Hello Dooly: Oil Drum Experimental Electronic Dance Party",
       "title_ko": "헬로우 둘리 드럼통 실험전자 댄스파뤼",
@@ -129,7 +93,9 @@
         "Einox",
         "Kumba",
         "Dalparan",
-        "Oviduckt"
+        "Oviduckt",
+        "Coomba",
+        "Oviduct"
       ],
       "lineup_ko": [
         "Ringo",
@@ -155,11 +121,16 @@
           "handle": "channel1969.seoul",
           "url": "https://www.instagram.com/p/DhDEwmcvUgb/",
           "posted": "2026-12-17T20:32:56+09:00"
+        },
+        {
+          "handle": "channel1969.seoul",
+          "url": "https://www.instagram.com/reel/Dhh506rO5WH/",
+          "posted": "2026-12-29T19:53:36+09:00"
         }
       ],
       "id": "f36dd303205c",
       "first_seen": "2026-12-18T09:20:45+09:00",
-      "updated": "2026-12-18T09:20:45+09:00"
+      "updated": "2026-12-30T10:49:03+09:00"
     },
     {
       "date": "2026-12-30",
@@ -441,11 +412,21 @@
           "handle": "morene__sukha",
           "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
           "posted": "2026-12-25T14:50:26+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhhzL3io530/",
+          "posted": "2026-12-29T18:52:54+09:00"
+        },
+        {
+          "handle": "morene__sukha",
+          "url": "https://www.instagram.com/p/DhhhMfsI1dy/",
+          "posted": "2026-12-29T16:15:42+09:00"
         }
       ],
       "id": "99d24e87d1ab",
       "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-26T10:00:06+09:00"
+      "updated": "2026-12-30T10:49:03+09:00"
     },
     {
       "date": "2026-12-31",

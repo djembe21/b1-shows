@@ -1,77 +1,5 @@
 [
   {
-    "date": "2026-12-29",
-    "doors": null,
-    "start": "19:00",
-    "title": "Again, Once More (세화 歲華)",
-    "title_ko": "세화 그리고, 다시",
-    "venue": "KT&G Sangsangmadang Live Hall",
-    "venue_ko": "KT&G 상상마당 라이브홀",
-    "venue_handle": "ssmadang_live",
-    "area": "Hongdae",
-    "city": "Seoul",
-    "lineup": [
-      "Sehwa"
-    ],
-    "lineup_ko": [
-      "세화"
-    ],
-    "price": "Adv ₩12,000 / Door ₩14,000",
-    "ticket_url": "https://forms.gle/zvHmSCt6hH1nuAc58",
-    "genres": [],
-    "notes": "Rental show. Book advance tickets via Google Form; door tickets are available on the day.",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "ssmadang_live",
-        "url": "https://www.instagram.com/p/DhMdmJ_nO-N/",
-        "posted": "2026-12-21T12:00:13+09:00"
-      }
-    ],
-    "id": "386cb88f52b0",
-    "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-22T11:36:39+09:00"
-  },
-  {
-    "date": "2026-12-29",
-    "doors": null,
-    "start": "19:30",
-    "title": "Jazz Jam Day",
-    "title_ko": null,
-    "venue": "SoundDog Jazz",
-    "venue_ko": "사운드독",
-    "venue_handle": "sounddog_jazz",
-    "area": "Huam-dong",
-    "city": "Seoul",
-    "lineup": [
-      "Paul Kirby",
-      "Lee Dong-min",
-      "Lee Seong-gu"
-    ],
-    "lineup_ko": [
-      "Paul Kirby",
-      "이동민",
-      "이성구"
-    ],
-    "price": "₩20,000",
-    "ticket_url": null,
-    "genres": [
-      "jazz"
-    ],
-    "notes": "Reserve by text to 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-    "confidence": 0.85,
-    "sources": [
-      {
-        "handle": "sounddog_jazz",
-        "url": "https://www.instagram.com/p/DhfsORCSA45/",
-        "posted": "2026-12-28T23:13:38+09:00"
-      }
-    ],
-    "id": "13b24eee6c27",
-    "first_seen": "2026-12-29T12:32:42+09:00",
-    "updated": "2026-12-29T12:32:42+09:00"
-  },
-  {
     "date": "2026-12-30",
     "doors": null,
     "start": "20:00",
@@ -470,11 +398,16 @@
         "handle": "sounddog_jazz",
         "url": "https://www.instagram.com/p/DhloKd-Se7s/",
         "posted": "2026-12-31T06:33:36+09:00"
+      },
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/reel/DhnKNclS40o/",
+        "posted": "2026-12-31T20:51:39+09:00"
       }
     ],
     "id": "e8d4227408e9",
     "first_seen": "2026-12-22T11:36:39+09:00",
-    "updated": "2026-12-31T10:33:48+09:00"
+    "updated": "2027-01-01T10:50:07+09:00"
   },
   {
     "date": "2026-12-31",
@@ -686,6 +619,80 @@
     "updated": "2026-12-28T09:49:51+09:00"
   },
   {
+    "date": "2027-01-01",
+    "doors": null,
+    "start": "18:00",
+    "title": "2027 New Year Jazz Special",
+    "title_ko": "2027 새해 첫 재즈 스페셜 라이브",
+    "venue": "Subriot",
+    "venue_ko": "서브라이엇 HBC",
+    "venue_handle": "subriot_hbc",
+    "area": "Haebangchon",
+    "city": "Seoul",
+    "lineup": [
+      "Beauty and the Beast",
+      "Freeflow",
+      "Jung Seungbin Dixieland Family"
+    ],
+    "lineup_ko": [
+      "뷰티 앤 더 비스트",
+      "프리플로우",
+      "정승빈 DIXIELAND FAMILY"
+    ],
+    "price": "Free",
+    "ticket_url": null,
+    "genres": [
+      "jazz",
+      "r&b/soul",
+      "funk"
+    ],
+    "notes": "Free entry, pay after the show. Reservations recommended: 010-7454-4005 (English).",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "subriot_hbc",
+        "url": "https://www.instagram.com/p/DhmcPLrANqH/",
+        "posted": "2026-12-31T14:08:35+09:00"
+      }
+    ],
+    "id": "ad7657fe01c0",
+    "first_seen": "2027-01-01T10:50:07+09:00",
+    "updated": "2027-01-01T10:50:07+09:00"
+  },
+  {
+    "date": "2027-01-01",
+    "doors": null,
+    "start": "20:00",
+    "title": "Happy New Year: Yan Kim Trio",
+    "title_ko": null,
+    "venue": "SoundDog Jazz",
+    "venue_ko": "사운드독",
+    "venue_handle": "sounddog_jazz",
+    "area": "Huam-dong",
+    "city": "Seoul",
+    "lineup": [
+      "Yan Kim Trio"
+    ],
+    "lineup_ko": [],
+    "price": "₩20,000",
+    "ticket_url": null,
+    "genres": [
+      "jazz"
+    ],
+    "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+    "confidence": 0.9,
+    "sources": [
+      {
+        "handle": "sounddog_jazz",
+        "url": "https://www.instagram.com/p/DhnScKYyGbi/",
+        "posted": "2026-12-31T22:02:15+09:00"
+      }
+    ],
+    "id": "ce9aa77d7de2",
+    "first_seen": "2027-01-01T10:50:07+09:00",
+    "updated": "2027-01-01T10:50:07+09:00"
+  },
+  {
     "date": "2027-01-02",
     "doors": null,
     "start": "17:00",
@@ -766,11 +773,21 @@
         "handle": "ssmadang_live",
         "url": "https://www.instagram.com/reel/DhklIuvx-f6/",
         "posted": "2026-12-30T20:48:28+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/p/DhmpN38gds8/",
+        "posted": "2026-12-31T16:02:00+09:00"
+      },
+      {
+        "handle": "ssmadang_live",
+        "url": "https://www.instagram.com/reel/DhmNp40OdMD/",
+        "posted": "2026-12-31T12:01:27+09:00"
       }
     ],
     "id": "3868493d687b",
     "first_seen": "2026-12-12T07:02:28+09:00",
-    "updated": "2026-12-31T10:33:48+09:00"
+    "updated": "2027-01-01T10:50:07+09:00"
   },
   {
     "date": "2027-01-02",
@@ -1022,13 +1039,15 @@
       "Daedong",
       "LIF",
       "Cactus",
-      "Choi Chunmok Band (BandCMC)"
+      "Choi Chunmok Band (BandCMC)",
+      "Soombee"
     ],
     "lineup_ko": [
       "대동",
       "리프",
       "칵투스",
-      "최춘목 밴드"
+      "최춘목 밴드",
+      "숨비"
     ],
     "price": "₩30,000",
     "ticket_url": null,
@@ -1043,11 +1062,16 @@
         "handle": "hongdaeff",
         "url": "https://www.instagram.com/p/DhjpuQ4xWVl/",
         "posted": "2026-12-30T12:11:50+09:00"
+      },
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/DhmKEy6BreZ/",
+        "posted": "2026-12-31T11:32:56+09:00"
       }
     ],
     "id": "b5502af7c4c2",
     "first_seen": "2026-12-31T10:33:48+09:00",
-    "updated": "2026-12-31T10:33:48+09:00"
+    "updated": "2027-01-01T10:50:07+09:00"
   },
   {
     "date": "2027-01-06",
@@ -1752,6 +1776,49 @@
     "id": "626c0d259d62",
     "first_seen": "2026-12-15T06:58:57+09:00",
     "updated": "2026-12-22T11:36:39+09:00"
+  },
+  {
+    "date": "2027-01-22",
+    "doors": "17:30",
+    "start": "18:30",
+    "title": "Live Forever",
+    "title_ko": null,
+    "venue": "Club FF",
+    "venue_ko": "클럽 FF",
+    "venue_handle": "hongdaeff",
+    "area": "Hongdae",
+    "city": "Seoul",
+    "lineup": [
+      "Welcome to Chocholand",
+      "Dayangsung",
+      "KYSB",
+      "Confined White",
+      "KYUDO"
+    ],
+    "lineup_ko": [
+      "웰컴투 초초랜드",
+      "다양성",
+      "김영석밴드",
+      "컨파인드 화이트",
+      "규도"
+    ],
+    "price": "₩35,000 (door only)",
+    "ticket_url": null,
+    "genres": [
+      "rock"
+    ],
+    "notes": "No advance booking; pay cash at the door, ticketing opens about 1 hour before. Minors must leave by 22:00.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "handle": "hongdaeff",
+        "url": "https://www.instagram.com/p/Dhm4fgNp2je/",
+        "posted": "2026-12-31T18:15:32+09:00"
+      }
+    ],
+    "id": "3b0a7f81905d",
+    "first_seen": "2027-01-01T10:50:07+09:00",
+    "updated": "2027-01-01T10:50:07+09:00"
   },
   {
     "date": "2027-01-23",

@@ -1,409 +1,47 @@
 {
-  "generated": "2026-12-31T10:33:48.968176+09:00",
-  "count": 42,
+  "generated": "2027-01-01T10:50:07.210068+09:00",
+  "count": 37,
   "events": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "doors": null,
       "start": "18:00",
-      "title": "Goodbye 2026 New Year's Eve Concert",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "The Mows",
-        "HETEETH",
-        "Adios Audio",
-        "Crackshot",
-        "Wiretap In My Ear",
-        "Skipjack",
-        "Eddie",
-        "Sodef"
-      ],
-      "lineup_ko": [
-        "모우들",
-        "해티스",
-        "아디오스오디오",
-        "크랙샷",
-        "내귀에도청장치",
-        "스킵잭"
-      ],
-      "price": "₩40,000 (door only)",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "punk",
-        "dj"
-      ],
-      "notes": "Door sales only, no advance booking; tickets start 1 hour before showtime. Minors must leave by 22:00.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dg_jWxLRiPH/",
-          "posted": "2026-12-16T11:40:28+09:00"
-        },
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/Dhkxg1RBL4-/",
-          "posted": "2026-12-30T22:38:04+09:00"
-        }
-      ],
-      "id": "e5333119830b",
-      "first_seen": "2026-12-17T10:44:49+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": null,
-      "start": "19:00",
-      "title": "Farewell 2026! Year-End Jazz Special",
-      "title_ko": "연말 스페셜 재즈 & 새해 카운트다운",
+      "title": "2027 New Year Jazz Special",
+      "title_ko": "2027 새해 첫 재즈 스페셜 라이브",
       "venue": "Subriot",
       "venue_ko": "서브라이엇 HBC",
       "venue_handle": "subriot_hbc",
       "area": "Haebangchon",
       "city": "Seoul",
       "lineup": [
-        "Blue Messengers",
-        "Gritty Kitty",
-        "H.F.G Band"
+        "Beauty and the Beast",
+        "Freeflow",
+        "Jung Seungbin Dixieland Family"
       ],
       "lineup_ko": [
-        "블루 메신저스",
-        "그리티 키티",
-        "H.F.G 밴드"
+        "뷰티 앤 더 비스트",
+        "프리플로우",
+        "정승빈 DIXIELAND FAMILY"
       ],
       "price": "Free",
       "ticket_url": null,
       "genres": [
         "jazz",
-        "funk",
-        "r&b/soul"
+        "r&b/soul",
+        "funk"
       ],
-      "notes": "Free entry, pay after the show. Reservations: 010-7454-4005 (English); fills up early on New Year's Eve.",
+      "notes": "Free entry, pay after the show. Reservations recommended: 010-7454-4005 (English).",
       "confidence": 0.95,
       "sources": [
         {
           "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DhkXk3Jo_LW/",
-          "posted": "2026-12-30T18:49:22+09:00"
+          "url": "https://www.instagram.com/p/DhmcPLrANqH/",
+          "posted": "2026-12-31T14:08:35+09:00"
         }
       ],
-      "id": "fc852094a9d9",
-      "first_seen": "2026-12-31T10:33:48+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": "19:00",
-      "start": "19:30",
-      "title": "1969 Countdown Party",
-      "title_ko": "1969 카운트다운 파티",
-      "venue": "Channel 1969",
-      "venue_ko": "채널1969",
-      "venue_handle": "channel1969.seoul",
-      "area": "Yeonnam",
-      "city": "Seoul",
-      "lineup": [
-        "1969 ALL STARS",
-        "Gyojeong",
-        "Wonho and the Time Machine",
-        "Ssykeul",
-        "1969 Choir",
-        "Hodori and Kkamjjeum",
-        "1969 All Stars DJs"
-      ],
-      "lineup_ko": [
-        "1969 올스타즈",
-        "교정",
-        "원호와타임머신",
-        "씨클",
-        "1969 합창단",
-        "호도리와 깜쯔",
-        "1969 올스타즈 디제이"
-      ],
-      "price": "₩10,000",
-      "ticket_url": null,
-      "genres": [
-        "rock",
-        "dj"
-      ],
-      "notes": "New Year's Eve countdown party; full details not yet posted.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/reel/DhSaophPTq5/",
-          "posted": "2026-12-23T20:01:45+09:00"
-        },
-        {
-          "handle": "channel1969.seoul",
-          "url": "https://www.instagram.com/p/DhcQKYxjsn0/",
-          "posted": "2026-12-27T15:10:40+09:00"
-        }
-      ],
-      "id": "ccfca0b7199c",
-      "first_seen": "2026-12-24T10:16:12+09:00",
-      "updated": "2026-12-28T09:49:51+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": "19:30",
-      "start": "20:00",
-      "title": "Nilo Year End Solo Concert 'Our Season : Stay'",
-      "title_ko": "닐로 연말 단독 콘서트 'Our Season : Stay'",
-      "venue": "Rolling Hall",
-      "venue_ko": "롤링홀",
-      "venue_handle": "rollinghall",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Nilo"
-      ],
-      "lineup_ko": [
-        "닐로"
-      ],
-      "price": "₩60,000",
-      "ticket_url": "https://buly.kr/APyANyh",
-      "genres": [
-        "singer-songwriter",
-        "pop"
-      ],
-      "notes": "Tickets via Melon Ticket; sales open 8 PM on 16 Nov.",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/reel/DfyV0nyjQcz/",
-          "posted": "2026-11-16T12:00:43+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/DfgUQY_kZhM/",
-          "posted": "2026-11-09T12:00:37+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/reel/DghcLmbjvvb/",
-          "posted": "2026-12-04T19:00:56+09:00"
-        },
-        {
-          "handle": "rollinghall",
-          "url": "https://www.instagram.com/p/Dhkfq-gnuaa/",
-          "posted": "2026-12-30T20:00:08+09:00"
-        }
-      ],
-      "id": "f47d485a5bdd",
-      "first_seen": "2026-11-24T08:35:31+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": null,
-      "start": "20:00",
-      "title": "New Year's Eve Jazz Party: Goodbye 2026, Hello 2027!",
-      "title_ko": "윤혜진과 브라더스",
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Yoon Hyejin & Brothers",
-        "Yoon Hyejin",
-        "Baek Hyoeun",
-        "Paul JB Lee",
-        "Jeong Sugin",
-        "Park Hyeonjae",
-        "Choi Muhyeon",
-        "Yoon Hyejin and Brothers",
-        "Jung Sukin",
-        "Park Hyunjae",
-        "Choi Muhyun"
-      ],
-      "lineup_ko": [
-        "윤혜진과 브라더스",
-        "윤혜진",
-        "백효은",
-        "Paul JB Lee",
-        "정숙인",
-        "박현재",
-        "최무현"
-      ],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and bank deposit; outside snacks allowed (₩5,000 charge per 2 people). Ends 22:00.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhNZMMryZhl/",
-          "posted": "2026-12-21T20:40:59+09:00"
-        },
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhloKd-Se7s/",
-          "posted": "2026-12-31T06:33:36+09:00"
-        }
-      ],
-      "id": "e8d4227408e9",
-      "first_seen": "2026-12-22T11:36:39+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": "20:00",
-      "start": "21:00",
-      "title": "Marshall Live from 월하정인 (Moonlit Lovers)",
-      "title_ko": "마샬 라이브 프롬 월하정인",
-      "venue": "Morene Sukha",
-      "venue_ko": "모래내 극락",
-      "venue_handle": "morene__sukha",
-      "area": "West Seoul",
-      "city": "Seoul",
-      "lineup": [
-        "DJ Jino",
-        "CHS",
-        "From Midnight Tokyo (Tiger Disco / Hasegawa Yohei)"
-      ],
-      "lineup_ko": [
-        "DJ Jino",
-        "CHS",
-        "From Midnight Tokyo"
-      ],
-      "price": "₩60,000",
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "hip-hop",
-        "electronic"
-      ],
-      "notes": "Tickets open 1 Dec 8PM via Linktree; standing, first come. No door sales if sold out. Minors only with guardian; ID check; 1 drink required.",
-      "confidence": 0.85,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DgKYZthGEnp/",
-          "posted": "2026-11-25T20:04:56+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DhP2Sa-zkLR/",
-          "posted": "2026-12-22T19:35:27+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhR0sAkoxV-/",
-          "posted": "2026-12-23T13:58:11+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhXEQhQo6IK/",
-          "posted": "2026-12-25T14:50:26+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhhzL3io530/",
-          "posted": "2026-12-29T18:52:54+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhhhMfsI1dy/",
-          "posted": "2026-12-29T16:15:42+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhktJuQIw-3/",
-          "posted": "2026-12-30T21:57:54+09:00"
-        },
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhkSbHsIxGd/",
-          "posted": "2026-12-30T18:04:21+09:00"
-        }
-      ],
-      "id": "99d24e87d1ab",
-      "first_seen": "2026-11-26T06:54:47+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": null,
-      "start": null,
-      "title": "Marshall Live from Wolhajeongin – New Year's Eve finale",
-      "title_ko": "Marshall Live from 월하정인",
-      "venue": "Moraenae Geungnak",
-      "venue_ko": "모래내 극락",
-      "venue_handle": null,
-      "area": null,
-      "city": "Seoul",
-      "lineup": [
-        "CHS",
-        "DJ Jino",
-        "From Midnight Tokyo"
-      ],
-      "lineup_ko": [],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "electronic"
-      ],
-      "notes": "Final night of the Dec 4–31 winter series; runs past midnight into 2027. Check the venue's Instagram for tickets and times.",
-      "confidence": 0.8,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/reel/DhfL4sbTHC5/",
-          "posted": "2026-12-28T18:31:46+09:00"
-        }
-      ],
-      "id": "ff0414823b66",
-      "first_seen": "2026-12-29T12:32:42+09:00",
-      "updated": "2026-12-29T12:32:42+09:00"
-    },
-    {
-      "date": "2026-12-31",
-      "doors": null,
-      "start": null,
-      "title": "Marshall Live from Wolhajeongin: Sharaenae Geungnak",
-      "title_ko": "모래내 극락",
-      "venue": "Wolhajeongin",
-      "venue_ko": "월하정인",
-      "venue_handle": null,
-      "area": null,
-      "city": "Seoul",
-      "lineup": [
-        "CHS",
-        "DJ Jino",
-        "From Midnight Tokyo"
-      ],
-      "lineup_ko": [],
-      "price": null,
-      "ticket_url": null,
-      "genres": [
-        "dj",
-        "electronic"
-      ],
-      "notes": "New Year's Eve finale of the Morae-nae Geungnak series; check the venue's Instagram for tickets.",
-      "confidence": 0.6,
-      "sources": [
-        {
-          "handle": "morene__sukha",
-          "url": "https://www.instagram.com/p/DhUd7zhoy3R/",
-          "posted": "2026-12-24T14:37:05+09:00"
-        }
-      ],
-      "id": "8cc0d4941b91",
-      "first_seen": "2026-12-25T10:11:11+09:00",
-      "updated": "2026-12-25T10:11:11+09:00"
+      "id": "ad7657fe01c0",
+      "first_seen": "2027-01-01T10:50:07+09:00",
+      "updated": "2027-01-01T10:50:07+09:00"
     },
     {
       "date": "2027-01-01",
@@ -447,6 +85,39 @@
       "id": "c5a89386554e",
       "first_seen": "2026-12-28T09:49:51+09:00",
       "updated": "2026-12-28T09:49:51+09:00"
+    },
+    {
+      "date": "2027-01-01",
+      "doors": null,
+      "start": "20:00",
+      "title": "Happy New Year: Yan Kim Trio",
+      "title_ko": null,
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Yan Kim Trio"
+      ],
+      "lineup_ko": [],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/DhnScKYyGbi/",
+          "posted": "2026-12-31T22:02:15+09:00"
+        }
+      ],
+      "id": "ce9aa77d7de2",
+      "first_seen": "2027-01-01T10:50:07+09:00",
+      "updated": "2027-01-01T10:50:07+09:00"
     },
     {
       "date": "2027-01-02",
@@ -649,11 +320,21 @@
           "handle": "ssmadang_live",
           "url": "https://www.instagram.com/reel/DhklIuvx-f6/",
           "posted": "2026-12-30T20:48:28+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/p/DhmpN38gds8/",
+          "posted": "2026-12-31T16:02:00+09:00"
+        },
+        {
+          "handle": "ssmadang_live",
+          "url": "https://www.instagram.com/reel/DhmNp40OdMD/",
+          "posted": "2026-12-31T12:01:27+09:00"
         }
       ],
       "id": "3868493d687b",
       "first_seen": "2026-12-12T07:02:28+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
+      "updated": "2027-01-01T10:50:07+09:00"
     },
     {
       "date": "2027-01-02",
@@ -749,13 +430,15 @@
         "Daedong",
         "LIF",
         "Cactus",
-        "Choi Chunmok Band (BandCMC)"
+        "Choi Chunmok Band (BandCMC)",
+        "Soombee"
       ],
       "lineup_ko": [
         "대동",
         "리프",
         "칵투스",
-        "최춘목 밴드"
+        "최춘목 밴드",
+        "숨비"
       ],
       "price": "₩30,000",
       "ticket_url": null,
@@ -770,11 +453,16 @@
           "handle": "hongdaeff",
           "url": "https://www.instagram.com/p/DhjpuQ4xWVl/",
           "posted": "2026-12-30T12:11:50+09:00"
+        },
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/DhmKEy6BreZ/",
+          "posted": "2026-12-31T11:32:56+09:00"
         }
       ],
       "id": "b5502af7c4c2",
       "first_seen": "2026-12-31T10:33:48+09:00",
-      "updated": "2026-12-31T10:33:48+09:00"
+      "updated": "2027-01-01T10:50:07+09:00"
     },
     {
       "date": "2027-01-03",
@@ -1474,6 +1162,49 @@
       "id": "4dec6ab36d7d",
       "first_seen": "2026-12-27T09:28:39+09:00",
       "updated": "2026-12-27T09:28:39+09:00"
+    },
+    {
+      "date": "2027-01-22",
+      "doors": "17:30",
+      "start": "18:30",
+      "title": "Live Forever",
+      "title_ko": null,
+      "venue": "Club FF",
+      "venue_ko": "클럽 FF",
+      "venue_handle": "hongdaeff",
+      "area": "Hongdae",
+      "city": "Seoul",
+      "lineup": [
+        "Welcome to Chocholand",
+        "Dayangsung",
+        "KYSB",
+        "Confined White",
+        "KYUDO"
+      ],
+      "lineup_ko": [
+        "웰컴투 초초랜드",
+        "다양성",
+        "김영석밴드",
+        "컨파인드 화이트",
+        "규도"
+      ],
+      "price": "₩35,000 (door only)",
+      "ticket_url": null,
+      "genres": [
+        "rock"
+      ],
+      "notes": "No advance booking; pay cash at the door, ticketing opens about 1 hour before. Minors must leave by 22:00.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "hongdaeff",
+          "url": "https://www.instagram.com/p/Dhm4fgNp2je/",
+          "posted": "2026-12-31T18:15:32+09:00"
+        }
+      ],
+      "id": "3b0a7f81905d",
+      "first_seen": "2027-01-01T10:50:07+09:00",
+      "updated": "2027-01-01T10:50:07+09:00"
     },
     {
       "date": "2027-01-22",

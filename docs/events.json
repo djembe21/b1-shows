@@ -1,124 +1,7 @@
 {
-  "generated": "2027-01-01T10:50:07.210068+09:00",
+  "generated": "2027-01-02T10:52:47.989741+09:00",
   "count": 37,
   "events": [
-    {
-      "date": "2027-01-01",
-      "doors": null,
-      "start": "18:00",
-      "title": "2027 New Year Jazz Special",
-      "title_ko": "2027 새해 첫 재즈 스페셜 라이브",
-      "venue": "Subriot",
-      "venue_ko": "서브라이엇 HBC",
-      "venue_handle": "subriot_hbc",
-      "area": "Haebangchon",
-      "city": "Seoul",
-      "lineup": [
-        "Beauty and the Beast",
-        "Freeflow",
-        "Jung Seungbin Dixieland Family"
-      ],
-      "lineup_ko": [
-        "뷰티 앤 더 비스트",
-        "프리플로우",
-        "정승빈 DIXIELAND FAMILY"
-      ],
-      "price": "Free",
-      "ticket_url": null,
-      "genres": [
-        "jazz",
-        "r&b/soul",
-        "funk"
-      ],
-      "notes": "Free entry, pay after the show. Reservations recommended: 010-7454-4005 (English).",
-      "confidence": 0.95,
-      "sources": [
-        {
-          "handle": "subriot_hbc",
-          "url": "https://www.instagram.com/p/DhmcPLrANqH/",
-          "posted": "2026-12-31T14:08:35+09:00"
-        }
-      ],
-      "id": "ad7657fe01c0",
-      "first_seen": "2027-01-01T10:50:07+09:00",
-      "updated": "2027-01-01T10:50:07+09:00"
-    },
-    {
-      "date": "2027-01-01",
-      "doors": "17:30",
-      "start": "18:30",
-      "title": "Fresh",
-      "title_ko": null,
-      "venue": "Club FF",
-      "venue_ko": "클럽 FF",
-      "venue_handle": "hongdaeff",
-      "area": "Hongdae",
-      "city": "Seoul",
-      "lineup": [
-        "Sitzar",
-        "Abel",
-        "garoindle",
-        "The Smir",
-        "Dirty Shoe"
-      ],
-      "lineup_ko": [
-        "시저",
-        "아벨",
-        "가로인들",
-        "더 스미어",
-        "더티슈"
-      ],
-      "price": "₩30,000",
-      "ticket_url": null,
-      "genres": [
-        "rock"
-      ],
-      "notes": "Door sales only, no advance booking; doors ticketing about 1 hour before. Minors must leave by 22:00.",
-      "confidence": 0.93,
-      "sources": [
-        {
-          "handle": "hongdaeff",
-          "url": "https://www.instagram.com/p/DhdKEt5JRWm/",
-          "posted": "2026-12-27T23:44:00+09:00"
-        }
-      ],
-      "id": "c5a89386554e",
-      "first_seen": "2026-12-28T09:49:51+09:00",
-      "updated": "2026-12-28T09:49:51+09:00"
-    },
-    {
-      "date": "2027-01-01",
-      "doors": null,
-      "start": "20:00",
-      "title": "Happy New Year: Yan Kim Trio",
-      "title_ko": null,
-      "venue": "SoundDog Jazz",
-      "venue_ko": "사운드독",
-      "venue_handle": "sounddog_jazz",
-      "area": "Huam-dong",
-      "city": "Seoul",
-      "lineup": [
-        "Yan Kim Trio"
-      ],
-      "lineup_ko": [],
-      "price": "₩20,000",
-      "ticket_url": null,
-      "genres": [
-        "jazz"
-      ],
-      "notes": "Reserve by text 010-5368-2584 and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "handle": "sounddog_jazz",
-          "url": "https://www.instagram.com/p/DhnScKYyGbi/",
-          "posted": "2026-12-31T22:02:15+09:00"
-        }
-      ],
-      "id": "ce9aa77d7de2",
-      "first_seen": "2027-01-01T10:50:07+09:00",
-      "updated": "2027-01-01T10:50:07+09:00"
-    },
     {
       "date": "2027-01-02",
       "doors": null,
@@ -195,7 +78,7 @@
     },
     {
       "date": "2027-01-02",
-      "doors": null,
+      "doors": "16:20",
       "start": "17:00",
       "title": "Bad Boy Ballad: SFC.JGR 1st Concert (Rolling 32nd Anniversary)",
       "title_ko": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연",
@@ -207,7 +90,8 @@
       "lineup": [
         "SFC.JGR",
         "KIRIN",
-        "Lov3rboi"
+        "Lov3rboi",
+        "Sergeant Jaguar"
       ],
       "lineup_ko": [
         "재규어 중사",
@@ -232,11 +116,16 @@
           "handle": "rollinghall",
           "url": "https://www.instagram.com/reel/DgeHZb7FYhd/",
           "posted": "2026-12-03T12:01:15+09:00"
+        },
+        {
+          "handle": "rollinghall",
+          "url": "https://www.instagram.com/p/DhppQj-TnlC/",
+          "posted": "2027-01-01T20:00:07+09:00"
         }
       ],
       "id": "184c36f08f9d",
       "first_seen": "2026-11-27T06:51:34+09:00",
-      "updated": "2026-12-04T07:39:33+09:00"
+      "updated": "2027-01-02T10:52:47+09:00"
     },
     {
       "date": "2027-01-02",
@@ -348,10 +237,14 @@
       "area": "Haebangchon",
       "city": "Seoul",
       "lineup": [
-        "Jeon Jaegon Quartet feat. Kim Oki, Tak Kyungju, Park Sanghyun"
+        "Jeon Jaegon Quartet feat. Kim Oki, Tak Kyungju, Park Sanghyun",
+        "Jeon Jegon Quartet (feat. Kim Oki, Tak Gyeongju, Park Sanghyeon)",
+        "Jeon Jegon Quartet"
       ],
       "lineup_ko": [
-        "전재곤 퀄텟 (FEAT. 김오키, 탁경주, 박상현)"
+        "전재곤 퀄텟 (FEAT. 김오키, 탁경주, 박상현)",
+        "전제곤 퀄텟 (FEAT. 김오키, 탁경주, 박상현)",
+        "전제곤 퀄텟"
       ],
       "price": "Free",
       "ticket_url": null,
@@ -365,11 +258,104 @@
           "handle": "subriot_hbc",
           "url": "https://www.instagram.com/p/DhXs5-kiZAU/",
           "posted": "2026-12-25T20:45:43+09:00"
+        },
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhrNxlNgHU5/",
+          "posted": "2027-01-02T10:38:25+09:00"
+        },
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhpuiUgCXeM/",
+          "posted": "2027-01-01T20:46:18+09:00"
         }
       ],
       "id": "2349eab62c8b",
       "first_seen": "2026-12-26T10:00:06+09:00",
-      "updated": "2026-12-26T10:00:06+09:00"
+      "updated": "2027-01-02T10:52:47+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
+      "start": "20:00",
+      "title": "Jacky Kim + Kang Jaehoon Trio",
+      "title_ko": "재키킴 + 강재훈 Trio",
+      "venue": "SoundDog Jazz",
+      "venue_ko": "사운드독",
+      "venue_handle": "sounddog_jazz",
+      "area": "Huam-dong",
+      "city": "Seoul",
+      "lineup": [
+        "Jacky Kim",
+        "Kang Jaehoon",
+        "Park Jingyo",
+        "Kim Sangsu"
+      ],
+      "lineup_ko": [
+        "재키킴",
+        "강재훈",
+        "박진교",
+        "김상수"
+      ],
+      "price": "₩20,000",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Reserve by text 010-5368-2584 and bank deposit. Outside snacks allowed (₩5,000 charge per 2 people).",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dhp2sLqyq-_/",
+          "posted": "2027-01-01T21:57:30+09:00"
+        }
+      ],
+      "id": "73e2e98d1075",
+      "first_seen": "2027-01-02T10:52:47+09:00",
+      "updated": "2027-01-02T10:52:47+09:00"
+    },
+    {
+      "date": "2027-01-02",
+      "doors": null,
+      "start": "20:00",
+      "title": "Jazz Live Show",
+      "title_ko": null,
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Choi Wonseok Quartet",
+        "Hong Minjun Trio"
+      ],
+      "lineup_ko": [
+        "최원석 QUARTET",
+        "홍민준 트리오"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reserve on 010-7454-4005 (English); seats assigned in booking order.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhrNxlNgHU5/",
+          "posted": "2027-01-02T10:38:25+09:00"
+        },
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhpuiUgCXeM/",
+          "posted": "2027-01-01T20:46:18+09:00"
+        }
+      ],
+      "id": "27633c0fcbf7",
+      "first_seen": "2027-01-02T10:52:47+09:00",
+      "updated": "2027-01-02T10:52:47+09:00"
     },
     {
       "date": "2027-01-03",
@@ -467,6 +453,42 @@
     {
       "date": "2027-01-03",
       "doors": null,
+      "start": "19:00",
+      "title": "2027 New Year Special Jazz Live Show",
+      "title_ko": null,
+      "venue": "Subriot",
+      "venue_ko": "서브라이엇 HBC",
+      "venue_handle": "subriot_hbc",
+      "area": "Haebangchon",
+      "city": "Seoul",
+      "lineup": [
+        "Seo Gyuseong Group",
+        "JHM Electric Fusion Band"
+      ],
+      "lineup_ko": [
+        "서규성 Group"
+      ],
+      "price": "Free",
+      "ticket_url": null,
+      "genres": [
+        "jazz"
+      ],
+      "notes": "Free entry, pay after the show. Reservations recommended: 010-7454-4005 (English).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "handle": "subriot_hbc",
+          "url": "https://www.instagram.com/p/DhpuiUgCXeM/",
+          "posted": "2027-01-01T20:46:18+09:00"
+        }
+      ],
+      "id": "a8d5ac3c8d40",
+      "first_seen": "2027-01-02T10:52:47+09:00",
+      "updated": "2027-01-02T10:52:47+09:00"
+    },
+    {
+      "date": "2027-01-03",
+      "doors": null,
       "start": "21:00",
       "title": "EMO NIGHT",
       "title_ko": null,
@@ -517,7 +539,9 @@
         "JK Kim"
       ],
       "lineup_ko": [
-        "김종국"
+        "김종국",
+        "랜디 잉그램",
+        "션 펜틀랜드"
       ],
       "price": "₩35,000",
       "ticket_url": null,
@@ -525,17 +549,22 @@
         "jazz"
       ],
       "notes": "Reserve by text or WhatsApp and pay by bank transfer. Outside snacks allowed (₩5,000 charge per 2 people).",
-      "confidence": 0.9,
+      "confidence": 0.93,
       "sources": [
         {
           "handle": "sounddog_jazz",
           "url": "https://www.instagram.com/p/DhShwe7Sb_A/",
           "posted": "2026-12-23T20:32:04+09:00"
+        },
+        {
+          "handle": "sounddog_jazz",
+          "url": "https://www.instagram.com/p/Dho-a51vmEZ/",
+          "posted": "2027-01-01T13:45:48+09:00"
         }
       ],
       "id": "d6e075541e6a",
       "first_seen": "2026-12-24T10:16:12+09:00",
-      "updated": "2026-12-24T10:16:12+09:00"
+      "updated": "2027-01-02T10:52:47+09:00"
     },
     {
       "date": "2027-01-08",
